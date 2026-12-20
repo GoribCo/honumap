@@ -1,0 +1,15 @@
+name: { en: Inuit, bn: ইনুইট }
+local_name: ᐃᓄᐃᑦ
+group: americas
+shape:
+  - tier: language-area
+    atlas: [1450, 6397, 1465, 6416, 4435, 5330]
+description:
+  en: |
+    The Inuit live in the Arctic: in Greenland, northern Canada and Alaska. They traditionally lived by hunting seals, whales and caribou.
+
+    The atlas has gaps in western Canada.
+  bn: |
+    ইনুইটরা থাকেন উত্তর মেরু অঞ্চলে: গ্রিনল্যান্ড, উত্তর কানাডা ও আলাস্কায়। ঐতিহ্যগতভাবে তাঁরা সিল, তিমি ও ক্যারিবু হরিণ শিকার করে বাঁচতেন।
+
+    পশ্চিম কানাডার কিছু অংশ উৎস মানচিত্রে নেই।

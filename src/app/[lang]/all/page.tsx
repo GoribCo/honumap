@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { alternates } from '@/components/Document'
 import TextPage from '@/components/TextPage'
-import { getCategories, getDict, getItems, getSite } from '@/lib/content'
+import { byGroup, getCategories, getDict, getItems, getSite } from '@/lib/content'
 
 type Props = { params: Promise<{ lang: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -20,7 +20,8 @@ export default async function Page({ params }: Props) {
         {getCategories(lang).map(c => (
           <section key={c.id}>
             <h2 className="mb-2 text-2xl font-bold"><Link href={`/${lang}/${c.id}/`} className="hover:underline">{c.name}</Link></h2>
-            <ul>{items.filter(i => i.category === c.id).map(i => <li key={i.id}><Link href={i.url} className="inline-block py-1.5 text-leaf hover:underline">{i.name}</Link></li>)}</ul>
+            {byGroup(c, items).map(g => <div key={g.id} className="mb-3">{g.name && <h3 className="mt-3 font-bold text-dim">{g.name}</h3>}
+            <ul>{g.items.map(i => <li key={i.id}><Link href={i.url} className="inline-block py-1.5 text-leaf hover:underline">{i.name}</Link></li>)}</ul></div>)}
           </section>
         ))}
       </div>

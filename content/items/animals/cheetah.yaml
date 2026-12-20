@@ -1,0 +1,15 @@
+name: { en: Cheetah, bn: চিতা }
+local_name: Acinonyx jubatus
+group: cats
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435270, countries: [ZA, KE, TZ, BJ, NA, BW, IR, ZM, UG, ZW, DZ, NE, ET, MZ, MW], size: 3 }
+description:
+  en: |
+    The cheetah is the fastest animal on land. It lives in open country in Africa, and a very small number survive in Iran.
+
+    Cheetahs died out in India around 1950. Since 2022 India has brought some from Africa; they are not on this map.
+  bn: |
+    চিতা ডাঙার দ্রুততম প্রাণী। থাকে আফ্রিকার খোলা অঞ্চলে; ইরানেও খুব অল্প কয়েকটি টিকে আছে।
+
+    ভারতে চিতা ১৯৫০ সালের দিকে বিলুপ্ত হয়ে যায়। ২০২২ সাল থেকে আফ্রিকা থেকে কয়েকটি আনা হয়েছে; সেগুলো এই মানচিত্রে নেই।

@@ -1,0 +1,11 @@
+name: { en: English oak, bn: ইংলিশ ওক }
+local_name: Quercus robur
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2878688, within: [-12, 36, 60, 65], size: 3, min: 2 }
+description:
+  en: |
+    The English oak grows in most of Europe. It can live for many hundreds of years, and hundreds of kinds of insects live on it.
+  bn: |
+    ইংলিশ ওক জন্মায় ইউরোপের বেশির ভাগ জায়গায়। কয়েক শ বছর বাঁচতে পারে, আর এর ওপর নির্ভর করে শত শত প্রজাতির পোকা।

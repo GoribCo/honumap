@@ -1,0 +1,15 @@
+name: { en: King cobra, bn: শঙ্খচূড় }
+local_name: Ophiophagus hannah
+group: reptiles
+shape:
+  - tier: sightings
+    gbif: { taxon: 2469850, within: [68, -11, 127, 33], size: 3 }
+description:
+  en: |
+    The king cobra is the longest venomous snake in the world, up to more than five metres. It lives in forests from India to the Philippines and eats mostly other snakes.
+
+    New research divides it into several species; they are shown together here.
+  bn: |
+    শঙ্খচূড় পৃথিবীর সবচেয়ে লম্বা বিষধর সাপ, পাঁচ মিটারেরও বেশি হতে পারে। ভারত থেকে ফিলিপাইন পর্যন্ত নানা বনে থাকে এবং মূলত অন্য সাপ খায়।
+
+    নতুন গবেষণায় একে কয়েকটি প্রজাতিতে ভাগ করা হয়েছে; এখানে সব একসঙ্গে দেখানো হয়েছে।

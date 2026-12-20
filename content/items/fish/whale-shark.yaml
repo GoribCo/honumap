@@ -1,0 +1,15 @@
+name: { en: Whale shark, bn: তিমি হাঙর }
+local_name: Rhincodon typus
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2417522, within: [-180, -45, 180, 45], size: 2 }
+description:
+  en: |
+    The whale shark is the largest fish in the world, and a harmless one: it filters plankton and small fish from the water.
+
+    It lives in warm seas all around the world.
+  bn: |
+    তিমি হাঙর পৃথিবীর সবচেয়ে বড় মাছ, অথচ নিরীহ: পানি ছেঁকে প্ল্যাঙ্কটন ও ছোট মাছ খায়।
+
+    সারা পৃথিবীর উষ্ণ সাগরে থাকে।

@@ -1,0 +1,15 @@
+name: { en: Great white shark, bn: বড় সাদা হাঙর }
+local_name: Carcharodon carcharias
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2420694, within: [-180, -60, 180, 62], size: 2 }
+description:
+  en: |
+    The great white shark is the largest hunting fish, up to about six metres long. It lives in cool and mild seas, off southern Australia, South Africa and California among other places.
+
+    Scientists follow many of them with transmitters, which explains the records far out at sea.
+  bn: |
+    বড় সাদা হাঙর সবচেয়ে বড় শিকারি মাছ, লম্বায় প্রায় ছয় মিটার পর্যন্ত। ঠান্ডা ও নাতিশীতোষ্ণ সাগরে থাকে, যেমন দক্ষিণ অস্ট্রেলিয়া, দক্ষিণ আফ্রিকা ও ক্যালিফোর্নিয়ার কাছে।
+
+    বিজ্ঞানীরা যন্ত্র লাগিয়ে অনেক হাঙরকে অনুসরণ করেন, তাই দূর সাগরের তথ্যও আছে।

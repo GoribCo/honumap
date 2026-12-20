@@ -1,0 +1,15 @@
+name: { en: Teak, bn: সেগুন }
+local_name: Tectona grandis
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 2925649, countries: [IN, TH, MM, LA], size: 3 }
+description:
+  en: |
+    Teak comes from India, Myanmar, Thailand and Laos. Its oily wood lasts in water and weather, so it was used to build ships.
+
+    It is planted in many other countries, which are not on this map.
+  bn: |
+    সেগুনের আদি নিবাস ভারত, মিয়ানমার, থাইল্যান্ড ও লাওস। তেলতেলে কাঠ পানি ও রোদবৃষ্টিতে টেকে, তাই জাহাজ বানাতে ব্যবহার হতো।
+
+    আরও অনেক দেশে লাগানো হয়; সেগুলো এই মানচিত্রে নেই।

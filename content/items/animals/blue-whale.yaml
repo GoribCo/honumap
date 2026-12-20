@@ -1,0 +1,15 @@
+name: { en: Blue whale, bn: নীল তিমি }
+local_name: Balaenoptera musculus
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440735, within: [-180, -80, 180, 85], size: 2 }
+description:
+  en: |
+    The blue whale is the largest animal that has ever lived, up to about 30 metres long. It swims in almost all oceans and eats tiny krill.
+
+    Most records come from coasts where many people watch whales.
+  bn: |
+    নীল তিমি পৃথিবীর ইতিহাসের সবচেয়ে বড় প্রাণী, লম্বায় প্রায় ৩০ মিটার পর্যন্ত। প্রায় সব মহাসাগরেই ঘোরে, আর খায় ছোট্ট ক্রিল।
+
+    বেশির ভাগ তথ্য এসেছে সেসব উপকূল থেকে, যেখানে অনেকে তিমি দেখতে যান।

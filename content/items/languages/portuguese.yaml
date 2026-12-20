@@ -1,5 +1,6 @@
 name: { en: Portuguese, bn: পর্তুগিজ }
 local_name: Português
+group: europe
 shape:
   - tier: native
     atlas: [port1283]
@@ -7,7 +8,7 @@ shape:
     official: [port1283]
 facts:
   - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 267 million, bn: প্রায় ২৬ কোটি ৭০ লাখ }
+    value: { en: about 269 million, bn: প্রায় ২৬ কোটি ৯০ লাখ }
 description:
   en: |
     Most speakers of Portuguese live in Brazil, not in Portugal.

@@ -1,0 +1,11 @@
+name: { en: Odia, bn: ওড়িয়া }
+local_name: ଓଡ଼ିଆ
+group: south-asia
+shape:
+  - tier: native
+    atlas: [oriy1255]
+description:
+  en: |
+    Odia is the language of Odisha in eastern India. It is a close relative of Bangla and Assamese.
+  bn: |
+    ওড়িয়া পূর্ব ভারতের ওড়িশার ভাষা। বাংলা ও অসমিয়ার সঙ্গে এর নিকট সম্পর্ক আছে।

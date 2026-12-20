@@ -1,0 +1,11 @@
+name: { en: Hippopotamus, bn: জলহস্তী }
+local_name: Hippopotamus amphibius
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 2441247, within: [-18, -35, 52, 20], size: 3 }
+description:
+  en: |
+    Hippos live in the rivers and lakes of Africa. They stay in the water during the day and come out at night to eat grass.
+  bn: |
+    জলহস্তী থাকে আফ্রিকার নদী ও হ্রদে। দিনে পানিতে থাকে, রাতে ঘাস খেতে ডাঙায় ওঠে।

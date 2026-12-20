@@ -1,0 +1,15 @@
+name: { en: Blue gum, bn: ব্লু গাম ইউক্যালিপটাস }
+local_name: Eucalyptus globulus
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3176787, within: [136, -44, 154, -28], size: 4 }
+description:
+  en: |
+    The blue gum is a eucalyptus from Tasmania and south-eastern Australia. Its leaves give eucalyptus oil.
+
+    It grows fast and has been planted from Portugal to the Andes; the map shows only Australia.
+  bn: |
+    ব্লু গাম তাসমানিয়া ও দক্ষিণ-পূর্ব অস্ট্রেলিয়ার ইউক্যালিপটাস। এর পাতা থেকে ইউক্যালিপটাস তেল হয়।
+
+    দ্রুত বাড়ে বলে পর্তুগাল থেকে আন্দিজ পর্যন্ত লাগানো হয়েছে; মানচিত্রে শুধু অস্ট্রেলিয়া আছে।

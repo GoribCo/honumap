@@ -1,0 +1,15 @@
+name: { en: Bald eagle, bn: সাদামাথা ইগল }
+local_name: Haliaeetus leucocephalus
+group: prey
+shape:
+  - tier: sightings
+    gbif: { taxon: 2480446, within: [-180, 20, -50, 73], size: 3, min: 2 }
+description:
+  en: |
+    The bald eagle is the national bird of the United States. It lives near water in most of North America and eats mainly fish.
+
+    It nearly disappeared in the 20th century, partly because of the poison DDT, and has come back.
+  bn: |
+    সাদামাথা ইগল যুক্তরাষ্ট্রের জাতীয় পাখি। উত্তর আমেরিকার বেশির ভাগ জায়গায় পানির কাছে থাকে এবং মূলত মাছ খায়।
+
+    বিশ শতকে এটি প্রায় হারিয়ে যাচ্ছিল, তার একটি কারণ ডিডিটি বিষ; এখন আবার সংখ্যা বেড়েছে।

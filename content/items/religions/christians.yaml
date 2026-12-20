@@ -1,0 +1,14 @@
+name: { en: Christians, bn: খ্রিষ্টান }
+shape:
+  - tier: majority
+    regions: [AD, AO, AI, AG, AR, AM, AW, AT, BS, BB, BY, BZ, BM, BO, BW, BR, BG, BI, CM, CA, CV, KY, CF, CL, CO, CR, HR, CU, CY, DK, DM, DO, EC, SV, GQ, SZ, ET, FJ, FI, GA, GE, GH, GR, GL, GD, GT, GY, HT, HN, HU, IS, IE, IT, JM, KE, KI, LV, LS, LR, LI, LT, LU, MG, MW, MT, MH, MX, MD, MC, ME, MZ, NA, NR, NI, MK, 'NO', PW, PA, PG, PY, PE, PH, PL, PT, PR, RO, RU, RW, KN, LC, VC, WS, SM, ST, RS, SC, SK, SI, SB, ZA, SS, ES, SE, CH, TZ, TL, TO, TT, UG, UA, US, UY, VU, VE, ZM, ZW, CD, CG, FM, IN-NL, IN-MZ, IN-ML]
+    detail: 4000
+description:
+  en: |
+    The map marks the countries where Christians are more than half of the people: most of the Americas, much of Europe and the southern half of Africa. In India, Nagaland, Mizoram and Meghalaya are marked.
+
+    In Germany, Britain, France and Australia fewer than half now say in surveys or censuses that they are Christian, but Christians are still the largest religious group there.
+  bn: |
+    যেসব দেশে অর্ধেকের বেশি মানুষ খ্রিষ্টান, মানচিত্রে সেগুলো দেখানো হয়েছে: দুই আমেরিকার বেশির ভাগ, ইউরোপের বড় অংশ এবং আফ্রিকার দক্ষিণার্ধ। ভারতে নাগাল্যান্ড, মিজোরাম ও মেঘালয় চিহ্নিত।
+
+    জার্মানি, ব্রিটেন, ফ্রান্স ও অস্ট্রেলিয়ায় জরিপ বা আদমশুমারিতে এখন অর্ধেকের কম মানুষ নিজেদের খ্রিষ্টান বলেন, তবু সেখানে খ্রিষ্টানরাই সবচেয়ে বড় ধর্মীয় গোষ্ঠী।

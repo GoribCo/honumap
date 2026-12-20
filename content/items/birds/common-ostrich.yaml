@@ -1,0 +1,15 @@
+name: { en: Common ostrich, bn: উটপাখি }
+local_name: Struthio camelus
+group: flightless
+shape:
+  - tier: sightings
+    gbif: { taxon: 2495150, countries: [ZA, KE, NA, TZ, BW, ZW, UG, SZ, ET, MZ, TD, ZM, NE, SS, CM, SN, AO, CF, SD, ML, BF, NG], size: 3 }
+description:
+  en: |
+    The ostrich is the largest bird. It cannot fly, but it runs at up to about 70 kilometres an hour.
+
+    It lives in the open country of Africa. Some records may be of birds from farms.
+  bn: |
+    উটপাখি সবচেয়ে বড় পাখি। উড়তে পারে না, কিন্তু ঘণ্টায় প্রায় ৭০ কিলোমিটার বেগে দৌড়াতে পারে।
+
+    আফ্রিকার খোলা অঞ্চলে থাকে। কিছু তথ্য খামারের পাখিরও হতে পারে।

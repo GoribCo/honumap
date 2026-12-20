@@ -1,0 +1,15 @@
+name: { en: Quechua, bn: কেচুয়া }
+local_name: Runakuna
+group: americas
+shape:
+  - tier: language-area
+    atlas: [2141, 403, 2061, 59, 2303, 982, 3141, 3146, 6620, 1034, 1991, 3331, 5225]
+description:
+  en: |
+    Quechua-speaking peoples live in the Andes, mostly in Peru, Bolivia and Ecuador. Quechua was the language of the Inca Empire.
+
+    The potato was first grown in this region.
+  bn: |
+    কেচুয়াভাষী জনগোষ্ঠীগুলো থাকে আন্দিজ পর্বতমালায়, মূলত পেরু, বলিভিয়া ও ইকুয়েডরে। ইনকা সাম্রাজ্যের ভাষা ছিল কেচুয়া।
+
+    আলুর চাষ প্রথম শুরু হয়েছিল এই অঞ্চলেই।

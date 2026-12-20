@@ -1,10 +1,8 @@
 name: { en: Bengalis, bn: বাঙালি }
+group: south-asia
 shape:
   - tier: language-area
     atlas: [beng1280, chit1275, sylh1242]
-note:
-  en: There is no open map of this people that a site with ads may use. The map shows the area of their language instead, which is close but not the same.
-  bn: এই জনগোষ্ঠীর এমন উন্মুক্ত মানচিত্র নেই, যা বিজ্ঞাপনসহ সাইটে ব্যবহার করা যায়। তাই এখানে তাঁদের ভাষার এলাকা দেখানো হয়েছে; এটি কাছাকাছি, কিন্তু হুবহু এক নয়।
 description:
   en: |
     Bengalis are the people of Bengal, the region around the delta of the Ganges and the Brahmaputra. Today it is divided between Bangladesh and India.

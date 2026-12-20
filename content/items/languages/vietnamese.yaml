@@ -1,0 +1,20 @@
+name: { en: Vietnamese, bn: ভিয়েতনামি }
+local_name: Tiếng Việt
+group: east-asia
+shape:
+  - tier: native
+    atlas: [viet1252]
+  - tier: official
+    official: [viet1252]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 97 million, bn: প্রায় ৯ কোটি ৭০ লাখ }
+description:
+  en: |
+    Vietnamese is spoken in Vietnam. The tone of a syllable changes its meaning, and the marks above and below the letters show the tone.
+
+    The atlas has a gap on the central coast, where most people speak Vietnamese at home too.
+  bn: |
+    ভিয়েতনামি চলে ভিয়েতনামে। সুর বদলালে শব্দের অর্থ বদলে যায়; অক্ষরের ওপরে-নিচের চিহ্ন সেই সুর বোঝায়।
+
+    উৎস মানচিত্রে মধ্য উপকূলে একটা ফাঁক আছে; সেখানেও বেশির ভাগ মানুষ ঘরে ভিয়েতনামি বলেন।

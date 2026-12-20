@@ -1,0 +1,11 @@
+name: { en: Silver birch, bn: সিলভার বার্চ }
+local_name: Betula pendula
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 5331916, within: [-12, 36, 110, 72], size: 3, min: 2 }
+description:
+  en: |
+    The silver birch, with its white bark, grows in most of Europe and far into Siberia. It is often the first tree to grow on empty land.
+  bn: |
+    সাদা বাকলের সিলভার বার্চ জন্মায় ইউরোপের বেশির ভাগ জায়গায় এবং সাইবেরিয়ার অনেক ভেতর পর্যন্ত। ফাঁকা জমিতে প্রায়ই এটিই প্রথম গজায়।

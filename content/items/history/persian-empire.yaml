@@ -1,0 +1,17 @@
+name: { en: Persian Empire (Achaemenid), bn: পারস্য সাম্রাজ্য (হাখমানেশি) }
+shape:
+  - tier: historical
+    url: https://raw.githubusercontent.com/AWMC/geodata/master/Cultural-Data/political_shading/persian_extent/extent_of_the_persian_empire.geojson
+    source: awmc
+facts:
+  - label: { en: Year shown, bn: মানচিত্রের সময় }
+    value: { en: about 500 BCE, bn: আনুমানিক ৫০০ খ্রিষ্টপূর্বাব্দ }
+description:
+  en: |
+    Cyrus the Great founded the Persian Empire around 550 BCE. Under Darius I it reached from the Balkans and Egypt to the Indus.
+
+    Alexander of Macedon conquered it about two hundred years later. Put both on the map to compare them.
+  bn: |
+    খ্রিষ্টপূর্ব ৫৫০ সালের দিকে মহান কুরুশ পারস্য সাম্রাজ্য গড়েন। প্রথম দারিয়ুসের সময় এটি বলকান ও মিসর থেকে সিন্ধু নদ পর্যন্ত ছড়ায়।
+
+    প্রায় দুই শ বছর পরে মেসিডোনিয়ার আলেকজান্ডার এটি জয় করেন। তুলনা করতে দুটিই মানচিত্রে রাখুন।

@@ -1,0 +1,15 @@
+name: { en: Ganges river dolphin, bn: শুশুক }
+local_name: Platanista gangetica
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440764, countries: [IN, BD, NP], within: [77.5, 20, 97, 31], size: 3 }
+description:
+  en: |
+    This dolphin lives only in fresh water, in the rivers of the Ganges and Brahmaputra in India, Bangladesh and Nepal. It is nearly blind and finds its way with sound.
+
+    Few open records exist, so the real area is larger than the map shows.
+  bn: |
+    শুশুক শুধু মিঠাপানিতে থাকে: ভারত, বাংলাদেশ ও নেপালে গঙ্গা ও ব্রহ্মপুত্রের নদীগুলোতে। চোখে প্রায় দেখে না, শব্দের সাহায্যে পথ চেনে।
+
+    উন্মুক্ত তথ্য কম, তাই আসল এলাকা মানচিত্রের চেয়ে বড়।

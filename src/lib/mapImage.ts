@@ -56,8 +56,10 @@ function mapSvg([w, s, e, n]: Bounds, shapes: { d: string; opacity: number }[], 
     shapes.map(p => `<path d="${p.d}" fill="${COLORS[0]}" fill-opacity="${p.opacity}" stroke="${COLORS[0]}" stroke-opacity="${p.opacity + 0.2}" stroke-width="${1.2 / k}"/>`).join('')}</g>`
 }
 
-const png = async (body: string) => new Response(new Uint8Array(await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">${body}</svg>`), { unlimited: true }).png({ palette: true }).toBuffer()),
-  { headers: { 'Content-Type': 'image/png' } })
+const render = (body: string) => sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">${body}</svg>`), { unlimited: true })
+const image = (data: Buffer, type: string) => new Response(new Uint8Array(data), { headers: { 'Content-Type': type } })
+/** PNG for shared links: not every app shows WebP there. */
+const png = async (body: string) => image(await render(body).png({ palette: true }).toBuffer(), 'image/png')
 
 const shapesOf = (id: string) => readShape(id).features.map(f => ({ d: outline(f), opacity: f.properties.tier === 'official' ? 0.25 : 0.62 }))
 const logo = (x: number, y: number, size: number) => `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 64 64">${file('public/logo.svg').toString().replace(/^<svg[^>]*>|<\/svg>\s*$/g, '')}</svg>`
@@ -65,7 +67,7 @@ const logo = (x: number, y: number, size: number) => `<svg x="${x}" y="${y}" wid
 /** The map alone, for the item pages. */
 export function itemPicture(id: string) {
   const item = getItems(defaultLang()).find(i => i.id === id)!
-  return png(mapSvg(item.bounds, shapesOf(id)))
+  return render(mapSvg(item.bounds, shapesOf(id))).webp({ quality: 78 }).toBuffer().then(b => image(b, 'image/webp'))
 }
 /** The map with the name of the item on top, for shared links. */
 export function itemCard(id: string, lang: string) {

@@ -1,0 +1,20 @@
+name: { en: Swahili, bn: সোয়াহিলি }
+local_name: Kiswahili
+group: africa
+shape:
+  - tier: native
+    atlas: [swah1253]
+  - tier: official
+    official: [swah1253]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 95 million, bn: প্রায় ৯ কোটি ৫০ লাখ }
+description:
+  en: |
+    Swahili comes from the coast and islands of East Africa. Today many millions of people there use it as a second language, and it is official in several countries.
+
+    Trade across the Indian Ocean brought many Arabic words into it.
+  bn: |
+    সোয়াহিলির জন্ম পূর্ব আফ্রিকার উপকূল ও দ্বীপে। আজ সেখানকার কোটি কোটি মানুষ এটিকে দ্বিতীয় ভাষা হিসেবে ব্যবহার করেন, আর কয়েকটি দেশে এটি সরকারি ভাষা।
+
+    ভারত মহাসাগরের বাণিজ্যের কারণে এতে অনেক আরবি শব্দ এসেছে।

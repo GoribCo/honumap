@@ -1,0 +1,14 @@
+name: { en: Muslims, bn: মুসলমান }
+shape:
+  - tier: majority
+    regions: [AF, AL, DZ, AZ, BH, BD, BA, BN, BF, TD, KM, DJ, EG, GM, GN, ID, IR, IQ, JO, KZ, XK, KW, KG, LB, LY, MY, MV, ML, MR, MA, NE, OM, PK, PS, QA, SA, SN, SL, SO, SD, SY, TJ, TN, TR, TM, AE, UZ, EH, YE, IN-JK, IN-LD]
+    detail: 4000
+description:
+  en: |
+    The map marks the countries where Muslims are more than half of the people, from Morocco to Indonesia, which has more Muslims than any other country. In India, Jammu and Kashmir and Lakshadweep are marked.
+
+    More Muslims live in India than in most of the marked countries, although they are fewer than half of its people. Nigeria, where about half are Muslim, is not marked, nor is Eritrea, where estimates differ.
+  bn: |
+    যেসব দেশে অর্ধেকের বেশি মানুষ মুসলমান, মানচিত্রে সেগুলো দেখানো হয়েছে: মরক্কো থেকে ইন্দোনেশিয়া, যেখানে মুসলমানের সংখ্যা সবচেয়ে বেশি। ভারতে জম্মু ও কাশ্মীর এবং লাক্ষাদ্বীপ চিহ্নিত।
+
+    ভারতে মুসলমানেরা অর্ধেকের কম, তবু চিহ্নিত বেশির ভাগ দেশের চেয়ে সেখানে বেশি মুসলমান থাকেন। নাইজেরিয়ায় প্রায় অর্ধেক মুসলমান, তাই সেটি চিহ্নিত নয়; ইরিত্রিয়াও নয়, কারণ সেখানে হিসাব নিয়ে মতভেদ আছে।

@@ -1,11 +1,12 @@
 name: { en: Indonesian, bn: ইন্দোনেশীয় }
 local_name: Bahasa Indonesia
+group: east-asia
 shape:
   - tier: official
     official: [indo1316]
 facts:
   - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 252 million, bn: প্রায় ২৫ কোটি ২০ লাখ }
+    value: { en: about 255 million, bn: প্রায় ২৫ কোটি ৫০ লাখ }
 description:
   en: |
     Indonesian is the shared language of Indonesia. It developed from Malay.

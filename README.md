@@ -27,7 +27,11 @@ npm run build    # the finished site, in out/
 2. `npm run shapes` makes its map shape in `public/shapes/`.
 3. `npm run dev` to look at it, then commit both files. The menu, the search, the pages and the sitemap follow by themselves.
 
-`draft: true` in an item shows it in `npm run dev` only.
+`draft: true` in an item shows it in `npm run dev` only. An item without a shape is left out there, and `npm run check` names it.
+
+Groups (Big cats, Europe …) are in `categories.yaml`. When a type has groups, each of its items needs a `group:`.
+
+The `tierNote.…` texts in `ui.yaml` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
 
 ### Shapes
 
@@ -51,6 +55,7 @@ shape:
 ```
 
 - `gbif`: `taxon` is the number in the address of the species on gbif.org. `countries` or `within: [west, south, east, north]` keep zoos and gardens out. `size` is the size of the hexagons, from 2 (large) to 5 (small). `min` is the number of records a hexagon needs.
+  `taxon: [1, 2]` puts several species together. Always look at the new map: zoo animals and planted trees are common mistakes.
 - `detail: 5000` next to a source makes a smaller file with less detail (metres).
 - After a change: `npm run shapes -- {id}`. Everything again: `npm run shapes -- --all`.
 - Use only sources that allow commercial use, because the site may have ads. GeoEPR and the IUCN range maps do **not**.
@@ -64,6 +69,10 @@ Add it to `languages:` in `content/site.yaml`, then add a line for it to the tex
 Push to `main` on GitHub, then choose **Settings → Pages → Source: GitHub Actions**. `.github/workflows/deploy.yml` checks, builds and publishes on every push. A mistake in `content/` stops it, and the old version stays online.
 
 Own domain: set it in **Settings → Pages → Custom domain** and run the workflow again. All addresses follow.
+
+## How far it grows
+
+Tested with 1,112 items: the build takes about a minute, the list stays quick, and the site is about 400 MB. GitHub Pages allows 1 GB, so plan another host before about 2,500 items.
 
 ## Ads
 

@@ -1,0 +1,15 @@
+name: { en: Clownfish, bn: ক্লাউনফিশ }
+local_name: Amphiprion ocellaris
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 5212106, within: [75, -25, 140, 32], size: 3 }
+description:
+  en: |
+    The clownfish lives between the stinging arms of sea anemones, which do not hurt it. It is found on the reefs of South-East Asia, northern Australia and southern Japan.
+
+    All of them are born male; the largest of a group becomes the female.
+  bn: |
+    ক্লাউনফিশ থাকে সাগরকুসুমের হুল ফোটানো বাহুর মধ্যে, যা এর কোনো ক্ষতি করে না। দক্ষিণ-পূর্ব এশিয়া, উত্তর অস্ট্রেলিয়া ও দক্ষিণ জাপানের প্রবালপ্রাচীরে পাওয়া যায়।
+
+    সবাই জন্মায় পুরুষ হয়ে; দলের সবচেয়ে বড়টি স্ত্রী হয়ে যায়।

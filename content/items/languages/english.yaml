@@ -1,5 +1,6 @@
 name: { en: English, bn: ইংরেজি }
 local_name: English
+group: europe
 shape:
   - tier: native
     atlas: [stan1293]

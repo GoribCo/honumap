@@ -1,0 +1,14 @@
+name: { en: Korean, bn: কোরীয় }
+local_name: 한국어
+group: east-asia
+shape:
+  - tier: native
+    atlas: [kore1280]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 82 million, bn: প্রায় ৮ কোটি ২০ লাখ }
+description:
+  en: |
+    Korean is the language of both North and South Korea. Its alphabet, Hangul, was made in the 15th century under King Sejong.
+  bn: |
+    উত্তর ও দক্ষিণ কোরিয়া, দুই দেশেরই ভাষা কোরীয়। এর বর্ণমালা হাঙ্গুল তৈরি হয়েছিল পনেরো শতকে, রাজা সেজংয়ের সময়।

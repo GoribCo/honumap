@@ -1,0 +1,11 @@
+name: { en: Snowy owl, bn: তুষার প্যাঁচা }
+local_name: Bubo scandiacus
+group: prey
+shape:
+  - tier: sightings
+    gbif: { taxon: 5959143, within: [-180, 30, 180, 84], size: 2, min: 2 }
+description:
+  en: |
+    The snowy owl breeds on the treeless plains of the Arctic. In some winters many fly far south, so the map also shows places where it is only a guest.
+  bn: |
+    তুষার প্যাঁচা ডিম পাড়ে উত্তর মেরু অঞ্চলের গাছহীন প্রান্তরে। কোনো কোনো শীতে অনেকে বহু দক্ষিণে উড়ে আসে, তাই মানচিত্রে এমন জায়গাও আছে যেখানে এটি শুধুই অতিথি।

@@ -1,0 +1,15 @@
+name: { en: Monkey puzzle, bn: মাঙ্কি পাজল }
+local_name: Araucaria araucana
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2684984, countries: [CL, AR], within: [-74, -41, -70, -36.5], size: 4 }
+description:
+  en: |
+    The monkey puzzle grows in the Andes of Chile and Argentina. Its branches are covered with hard, sharp leaves; even a honuman would think twice before climbing it.
+
+    The Pehuenche people of the Andes eat its large seeds.
+  bn: |
+    মাঙ্কি পাজল জন্মায় চিলি ও আর্জেন্টিনার আন্দিজে। ডাল শক্ত, ধারালো পাতায় ঢাকা; এ গাছে চড়তে হনুমানও দুবার ভাববে।
+
+    আন্দিজের পেহুয়েনচে জনগোষ্ঠী এর বড় বীজ খায়।

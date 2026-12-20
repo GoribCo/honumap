@@ -1,0 +1,15 @@
+name: { en: Leopard, bn: চিতাবাঘ }
+local_name: Panthera pardus
+group: cats
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219436, countries: [IN, ZA, KE, TZ, NP, BW, LK, NA, ZM, IR, UG, BJ, CI, ID, TH, MY, ZW, CF, CN, RU, BT, PK, BD, MW, MZ, ET, RW, GA, CM, CG, CD, AO, SZ, OM], size: 3 }
+description:
+  en: |
+    The leopard has the widest home of all big cats, from southern Africa to the Russian Far East. It lives in forests, mountains and savannas, and even at the edge of large cities such as Mumbai.
+
+    In Bangla the name chitabagh is often mixed up with the cheetah, which is another animal.
+  bn: |
+    বড় বিড়ালদের মধ্যে চিতাবাঘের এলাকাই সবচেয়ে বড়, দক্ষিণ আফ্রিকা থেকে রাশিয়ার দূরপ্রাচ্য পর্যন্ত। বন, পাহাড় ও সাভানায় থাকে, এমনকি মুম্বাইয়ের মতো বড় শহরের ধারেও।
+
+    চিতাবাঘ আর চিতা এক প্রাণী নয়, যদিও নাম দুটি প্রায়ই গুলিয়ে যায়।

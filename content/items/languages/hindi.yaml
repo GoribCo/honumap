@@ -1,5 +1,6 @@
 name: { en: Hindi, bn: হিন্দি }
 local_name: हिन्दी
+group: south-asia
 shape:
   - tier: native
     atlas: [hind1269]
@@ -7,7 +8,7 @@ shape:
     official: [hind1269]
 facts:
   - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 609 million, bn: প্রায় ৬১ কোটি }
+    value: { en: about 611 million, bn: প্রায় ৬১ কোটি ১০ লাখ }
 description:
   en: |
     Hindi is spoken across northern and central India. Nearby languages such as Bhojpuri, Awadhi and Haryanvi are close to it, and where Hindi ends is a matter of debate.

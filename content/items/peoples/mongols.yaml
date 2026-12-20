@@ -1,0 +1,15 @@
+name: { en: Mongols, bn: মঙ্গোল }
+local_name: Монголчууд
+group: east-asia
+shape:
+  - tier: language-area
+    atlas: [2664, 5012, 4669, 467, 2674, 2686, 1261, 6772, 1516, 1444, 6730, 4086, 2687, 635]
+description:
+  en: |
+    Mongols live in Mongolia and in Inner Mongolia in China. Part of them still move with their herds and live in round felt tents.
+
+    In the 13th century their empire was the largest connected land empire in history.
+  bn: |
+    মঙ্গোলরা থাকেন মঙ্গোলিয়ায় এবং চীনের অন্তর্দেশীয় মঙ্গোলিয়ায়। তাঁদের একাংশ এখনো পশুপালের সঙ্গে ঘুরে বেড়ান এবং পশমি কাপড়ের গোল তাঁবুতে থাকেন।
+
+    তেরো শতকে তাঁদের সাম্রাজ্য ছিল ইতিহাসের সবচেয়ে বড় একটানা স্থলসাম্রাজ্য।

@@ -1,9 +1,10 @@
 name: { en: Atlantic bluefin tuna, bn: আটলান্টিক ব্লুফিন টুনা }
 local_name: Thunnus thynnus
 search: [tuna]
+group: sea
 shape:
   - tier: sightings
-    gbif: { taxon: 2373980, within: [-98, 0, 36, 72], size: 2 }
+    gbif: { taxon: 2373980, within: [-98, 0, 36, 72], size: 2, min: 2 }
 description:
   en: |
     The Atlantic bluefin is one of the largest and fastest bony fish. It crosses the Atlantic Ocean and breeds in the Mediterranean Sea and the Gulf of Mexico.

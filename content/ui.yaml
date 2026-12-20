@@ -23,6 +23,7 @@ pick.all: { en: Everything, bn: সব }
 pick.allOf: { en: 'All: {name}', bn: 'সব: {name}' }
 pick.search: { en: 'Search: Bangla, tiger, hilsa', bn: 'খুঁজুন: বাংলা, বাঘ, ইলিশ' }
 pick.searchIn: { en: 'Search in {name}', bn: '{name} খুঁজুন' }
+pick.more: { en: 'Show {n} more', bn: 'আরও {n}টি দেখান' }
 pick.clear: { en: Clear the search, bn: লেখা মুছুন }
 pick.none: { en: The honuman looked everywhere. No luck., bn: হনুমান সব জায়গায় খুঁজেছে। পায়নি। }
 pick.noneHint: { en: Try another word or choose Everything., bn: অন্য শব্দ লিখুন, অথবা “সব” বেছে নিন। }
@@ -65,6 +66,16 @@ tier.majority: { en: More than half of the people, bn: অর্ধেকের 
 tier.historical: { en: Area in that year, bn: ওই সময়ের এলাকা }
 tier.sightings: { en: Seen and recorded here, bn: এখানে দেখা গেছে ও নথিভুক্ত }
 tier.area: { en: Area, bn: এলাকা }
+# What a reader must know about such a map. Shown on the page of an item that has no `note:` of its own.
+tierNote.language-area:
+  en: There is no open map of this people that a site with ads may use. The map shows the area of their language instead, which is close but not the same.
+  bn: এই জনগোষ্ঠীর এমন উন্মুক্ত মানচিত্র নেই, যা বিজ্ঞাপনসহ সাইটে ব্যবহার করা যায়। তাই এখানে তাঁদের ভাষার এলাকা দেখানো হয়েছে; এটি কাছাকাছি, কিন্তু হুবহু এক নয়।
+tierNote.majority:
+  en: Whole countries and states are marked, by census results or estimates. Inside them live many people of other religions or of none, and many followers of this religion live outside them.
+  bn: আদমশুমারি বা অনুমান অনুযায়ী পুরো দেশ ও রাজ্য চিহ্নিত করা হয়েছে। এর ভেতরে অন্য ধর্মের মানুষ এবং কোনো ধর্ম না মানা মানুষও থাকেন, আর এই ধর্মের অনেকে এর বাইরেও থাকেন।
+tierNote.sightings:
+  en: The map marks places where somebody has seen and recorded it since 1980. In an empty place it may also live, but nobody has shared a record. A few records can be wrong.
+  bn: ১৯৮০ সাল থেকে যেখানে কেউ দেখে তথ্য জমা দিয়েছেন, মানচিত্রে সেই জায়গাগুলো আছে। ফাঁকা জায়গাতেও থাকতে পারে, শুধু কেউ তথ্য দেননি। অল্প কিছু তথ্য ভুলও হতে পারে।
 
 ad.label: { en: Advertisement, bn: বিজ্ঞাপন }
 notFound.title: { en: The honuman looked everywhere. This page is not here., bn: হনুমান সব জায়গায় খুঁজেছে। এই পাতাটি নেই। }

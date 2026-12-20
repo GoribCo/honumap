@@ -1,0 +1,15 @@
+name: { en: Loop-root mangrove, bn: ঝানা গরান }
+local_name: Rhizophora mucronata
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3086527, within: [28, -30, 180, 32], size: 3 }
+description:
+  en: |
+    This mangrove stands in salt water on tall, arching roots. It grows on muddy coasts from East Africa to the Pacific, also in the Sundarbans.
+
+    Mangrove forests protect the coast from storms and shelter young fish.
+  bn: |
+    এই গাছ উঁচু, বাঁকানো ঠেসমূলের ওপর লোনা পানিতে দাঁড়িয়ে থাকে। পূর্ব আফ্রিকা থেকে প্রশান্ত মহাসাগর পর্যন্ত কাদাময় উপকূলে জন্মায়, সুন্দরবনেও আছে।
+
+    ম্যানগ্রোভ বন উপকূলকে ঝড় থেকে বাঁচায় এবং মাছের পোনাকে আশ্রয় দেয়।

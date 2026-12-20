@@ -1,0 +1,11 @@
+name: { en: Sugar maple, bn: সুগার ম্যাপল }
+local_name: Acer saccharum
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 3189859, within: [-100, 30, -58, 52], size: 3 }
+description:
+  en: |
+    The sugar maple grows in the east of Canada and the United States. Maple syrup is boiled from its sap, and in autumn its leaves turn orange and red.
+  bn: |
+    সুগার ম্যাপল জন্মায় কানাডা ও যুক্তরাষ্ট্রের পূর্বাঞ্চলে। এর রস জ্বাল দিয়ে ম্যাপল সিরাপ হয়, আর শরতে পাতা কমলা ও লাল হয়ে যায়।

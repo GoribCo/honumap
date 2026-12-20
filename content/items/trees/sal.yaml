@@ -1,0 +1,15 @@
+name: { en: Sal, bn: শাল }
+local_name: Shorea robusta
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3189684, countries: [IN, NP, BD], within: [75, 17, 98, 32], size: 3 }
+description:
+  en: |
+    The sal forms large forests from the foot of the Himalaya to central India. In Bangladesh it grows in the forests of Madhupur and Bhawal.
+
+    Plates are made from its leaves.
+  bn: |
+    শাল হিমালয়ের পাদদেশ থেকে মধ্য ভারত পর্যন্ত বড় বড় বন গড়ে। বাংলাদেশে আছে মধুপুর ও ভাওয়ালের বনে।
+
+    এর পাতা দিয়ে থালা বানানো হয়।

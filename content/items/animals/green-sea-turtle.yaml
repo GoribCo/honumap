@@ -1,0 +1,15 @@
+name: { en: Green sea turtle, bn: সবুজ সামুদ্রিক কাছিম }
+local_name: Chelonia mydas
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2442225, within: [-180, -45, 180, 50], size: 2, min: 3 }
+description:
+  en: |
+    Green sea turtles live in warm seas all around the world. The females come back to the beaches where they hatched to lay their eggs.
+
+    Adults eat mostly sea grass and algae.
+  bn: |
+    সবুজ সামুদ্রিক কাছিম থাকে সারা পৃথিবীর উষ্ণ সাগরে। যে সৈকতে জন্ম, ডিম পাড়তে স্ত্রী কাছিম সেখানেই ফিরে আসে।
+
+    বড় কাছিমেরা মূলত সামুদ্রিক ঘাস ও শৈবাল খায়।

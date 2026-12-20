@@ -1,0 +1,14 @@
+name: { en: Telugu, bn: তেলুগু }
+local_name: తెలుగు
+group: south-asia
+shape:
+  - tier: native
+    atlas: [telu1262]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 96 million, bn: প্রায় ৯ কোটি ৬০ লাখ }
+description:
+  en: |
+    Telugu is spoken mainly in two states of India, Andhra Pradesh and Telangana. It belongs to the Dravidian languages, like Tamil and Kannada.
+  bn: |
+    তেলুগু মূলত ভারতের দুই রাজ্য অন্ধ্রপ্রদেশ ও তেলেঙ্গানায় চলে। তামিল ও কন্নড়ের মতো এটিও দ্রাবিড় ভাষা।

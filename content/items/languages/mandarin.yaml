@@ -1,5 +1,6 @@
 name: { en: Mandarin Chinese, bn: ম্যান্ডারিন চীনা }
 local_name: 普通话
+group: east-asia
 shape:
   - tier: native
     atlas: [mand1415, 1460, 5570] # the numbers: south-western and Jiang-Huai dialects

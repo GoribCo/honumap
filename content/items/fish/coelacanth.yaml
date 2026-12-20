@@ -1,0 +1,15 @@
+name: { en: Coelacanth, bn: সিলাকান্থ }
+local_name: Latimeria chalumnae
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2441273, countries: [TZ, KM, MZ, ZA, KE, MG], size: 3 }
+description:
+  en: |
+    Scientists knew the coelacanth only from fossils and thought it had died out with the dinosaurs. Then, in 1938, a fishing boat in South Africa caught one.
+
+    It lives in deep water off the south-east coast of Africa. A second species lives in Indonesia.
+  bn: |
+    বিজ্ঞানীরা সিলাকান্থকে চিনতেন শুধু জীবাশ্ম থেকে; ভাবতেন, ডাইনোসরের সঙ্গেই এটি বিলুপ্ত। তারপর ১৯৩৮ সালে দক্ষিণ আফ্রিকার এক মাছধরা নৌকায় একটি ধরা পড়ে।
+
+    থাকে আফ্রিকার দক্ষিণ-পূর্ব উপকূলের গভীর পানিতে। আরেকটি প্রজাতি আছে ইন্দোনেশিয়ায়।

@@ -1,0 +1,15 @@
+name: { en: Navajo, bn: নাভাহো }
+local_name: Diné
+group: americas
+shape:
+  - tier: language-area
+    atlas: [nava1243]
+description:
+  en: |
+    The Navajo, who call themselves Diné, live in the south-west of the United States. The Navajo Nation is the largest reservation in the country.
+
+    In the Second World War, Navajo soldiers sent secret messages in their language.
+  bn: |
+    নাভাহোরা নিজেদের বলেন দিনে; তাঁরা থাকেন যুক্তরাষ্ট্রের দক্ষিণ-পশ্চিমে। নাভাহো নেশন দেশটির সবচেয়ে বড় সংরক্ষিত আদিবাসী এলাকা।
+
+    দ্বিতীয় বিশ্বযুদ্ধে নাভাহো সৈনিকেরা নিজেদের ভাষায় গোপন বার্তা পাঠাতেন।

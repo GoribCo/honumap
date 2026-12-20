@@ -1,0 +1,11 @@
+name: { en: Zulu, bn: জুলু }
+local_name: isiZulu
+group: africa
+shape:
+  - tier: native
+    atlas: [zulu1248]
+description:
+  en: |
+    Zulu is spoken in the east of South Africa, and more people there have it as their home language than any other. It is known for its click sounds.
+  bn: |
+    জুলু চলে দক্ষিণ আফ্রিকার পূর্বাঞ্চলে; দেশটিতে সবচেয়ে বেশি মানুষের ঘরের ভাষা এটিই। জিহ্বার “ক্লিক” ধ্বনির জন্য ভাষাটি পরিচিত।

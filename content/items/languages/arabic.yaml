@@ -1,5 +1,6 @@
 name: { en: Arabic, bn: আরবি }
 local_name: العربية
+group: west-asia
 shape:
   - tier: native
     atlas: [alge1239, alge1240, arab1395, baha1259, chad1249, egyp1253, gulf1241, hadr1236, hija1235, liby1240, najd1235, oman1239, sana1295, suda1236,

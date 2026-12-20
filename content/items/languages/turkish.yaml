@@ -1,0 +1,16 @@
+name: { en: Turkish, bn: তুর্কি }
+local_name: Türkçe
+group: west-asia
+shape:
+  - tier: native
+    atlas: [nucl1301]
+  - tier: official
+    official: [nucl1301]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 94 million, bn: প্রায় ৯ কোটি ৪০ লাখ }
+description:
+  en: |
+    Turkish is the language of Turkey and of northern Cyprus. Since 1928 it has been written in Latin letters instead of Arabic ones.
+  bn: |
+    তুর্কি তুরস্ক ও উত্তর সাইপ্রাসের ভাষা। ১৯২৮ সাল থেকে এটি আরবি হরফের বদলে লাতিন হরফে লেখা হয়।

@@ -1,0 +1,15 @@
+name: { en: Snow leopard, bn: তুষার চিতা }
+local_name: Panthera uncia
+group: cats
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435238, countries: [IN, MN, KG, NP, PK, UZ, CN, TJ, AF, RU, BT, KZ], size: 3 }
+description:
+  en: |
+    The snow leopard lives in the high mountains of Central and South Asia. Its thick grey fur hides it among rocks and snow, so people rarely see it.
+
+    Few open records exist, so the real area is much larger than the map shows.
+  bn: |
+    তুষার চিতা থাকে মধ্য ও দক্ষিণ এশিয়ার উঁচু পাহাড়ে। ঘন ধূসর লোমের কারণে পাথর ও বরফের মধ্যে একে প্রায় দেখাই যায় না।
+
+    উন্মুক্ত তথ্য কম, তাই আসল এলাকা মানচিত্রের চেয়ে অনেক বড়।

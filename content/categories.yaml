@@ -1,9 +1,22 @@
 # The types in the top bar, in this order. The name is the folder in content/items/.
 # `groups` is optional: with groups, each item in the folder needs a `group:`.
-languages:
+languages: # groups: the part of the world that the language comes from
   name: { en: Languages, bn: ভাষা }
+  groups:
+    south-asia: { en: South Asia, bn: দক্ষিণ এশিয়া }
+    east-asia: { en: East and South-East Asia, bn: পূর্ব ও দক্ষিণ-পূর্ব এশিয়া }
+    west-asia: { en: West and Central Asia, bn: পশ্চিম ও মধ্য এশিয়া }
+    europe: { en: Europe, bn: ইউরোপ }
+    africa: { en: Africa, bn: আফ্রিকা }
 peoples:
   name: { en: Peoples, bn: জাতিগোষ্ঠী }
+  groups:
+    south-asia: { en: South Asia, bn: দক্ষিণ এশিয়া }
+    east-asia: { en: East and South-East Asia, bn: পূর্ব ও দক্ষিণ-পূর্ব এশিয়া }
+    west-asia: { en: West and Central Asia, bn: পশ্চিম ও মধ্য এশিয়া }
+    europe: { en: Europe, bn: ইউরোপ }
+    africa: { en: Africa, bn: আফ্রিকা }
+    americas: { en: The Americas and the Arctic, bn: দুই আমেরিকা ও উত্তর মেরু }
 religions:
   name: { en: Religions, bn: ধর্ম }
 history:
@@ -12,10 +25,26 @@ animals:
   name: { en: Animals, bn: প্রাণী }
   groups:
     cats: { en: Big cats, bn: বড় বিড়াল }
-    monkeys: { en: Monkeys, bn: বানর ও হনুমান }
+    monkeys: { en: Monkeys and apes, bn: বানর, হনুমান ও বনমানুষ }
+    large: { en: Plant-eaters, bn: তৃণভোজী }
+    bears: { en: Bears, bn: ভালুক }
+    water: { en: In rivers and seas, bn: নদী ও সাগরের প্রাণী }
+    reptiles: { en: Snakes and crocodiles, bn: সাপ ও কুমির }
 birds:
   name: { en: Birds, bn: পাখি }
+  groups:
+    land: { en: 'Towns, fields and forests', bn: 'শহর, মাঠ ও বন' }
+    water: { en: Water birds, bn: জলের পাখি }
+    prey: { en: 'Eagles, owls and vultures', bn: 'ইগল, প্যাঁচা ও শকুন' }
+    flightless: { en: Birds that cannot fly, bn: উড়তে না পারা পাখি }
 fish:
   name: { en: Fish, bn: মাছ }
+  groups:
+    rivers: { en: Rivers, bn: নদীর মাছ }
+    both: { en: Between river and sea, bn: নদী ও সাগর দুটোরই }
+    sea: { en: Sea, bn: সাগরের মাছ }
 trees:
   name: { en: Trees, bn: গাছ }
+  groups:
+    warm: { en: Warm lands, bn: উষ্ণ অঞ্চল }
+    cool: { en: Cool lands, bn: শীতল অঞ্চল }

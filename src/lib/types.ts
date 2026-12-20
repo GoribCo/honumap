@@ -16,7 +16,6 @@ export interface Item {
   name: string
   localName: string
   intro: string // the first paragraph
-  note: string
   facts: Fact[]
   tiers: Tier[]
   places: Place[]
@@ -24,7 +23,7 @@ export interface Item {
   words: string // what the search looks at: names in every language and the `search` words
   url: string // /en/languages/bangla/
 }
-export interface ItemPage extends Item { description: string[]; sources: Source[]; date: string }
+export interface ItemPage extends Item { description: string[]; note: string; sources: Source[]; date: string }
 export interface OwnAd { id: string; title: string; text: string; button: string; image: string; link: string; categories: string[]; from: string; until: string }
 export interface Page { title: string; description: string; sections: { heading: string; text: string }[] }
 /** The colours of the things on the map, in the order in which they were chosen. Easy to tell apart with colour blindness (Okabe-Ito). */

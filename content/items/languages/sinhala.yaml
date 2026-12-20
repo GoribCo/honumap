@@ -1,0 +1,13 @@
+name: { en: Sinhala, bn: সিংহলি }
+local_name: සිංහල
+group: south-asia
+shape:
+  - tier: native
+    atlas: [sinh1246]
+  - tier: official
+    official: [sinh1246]
+description:
+  en: |
+    Sinhala is the language of most people in Sri Lanka. It is related to the languages of northern India, not to its neighbour Tamil.
+  bn: |
+    শ্রীলঙ্কার বেশির ভাগ মানুষের ভাষা সিংহলি। এর সম্পর্ক উত্তর ভারতের ভাষাগুলোর সঙ্গে, প্রতিবেশী তামিলের সঙ্গে নয়।

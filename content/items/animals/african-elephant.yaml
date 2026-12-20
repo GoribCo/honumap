@@ -1,0 +1,15 @@
+name: { en: African elephant, bn: আফ্রিকান হাতি }
+local_name: Loxodonta africana
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435350, countries: [ZA, BJ, KE, TZ, UG, NA, BW, ZW, ZM, MW, LR, CI, GH, RW, MZ, SZ, NE, CM, ET, BF, TG, NG, TD, CF, CD, GA, CG, AO, ML, SS, ER, SO, GN, SL, SN], size: 3 }
+description:
+  en: |
+    The African elephant is the largest animal on land. It lives in savannas and forests south of the Sahara.
+
+    Some of the records from West and Central Africa may be of the forest elephant, which is now seen as a species of its own.
+  bn: |
+    আফ্রিকান হাতি ডাঙার সবচেয়ে বড় প্রাণী। থাকে সাহারার দক্ষিণের সাভানা ও বনে।
+
+    পশ্চিম ও মধ্য আফ্রিকার কিছু তথ্য বন-হাতির হতে পারে, যাকে এখন আলাদা প্রজাতি ধরা হয়।

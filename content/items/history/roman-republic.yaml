@@ -1,0 +1,18 @@
+name: { en: Roman Republic, bn: রোমান প্রজাতন্ত্র }
+local_name: Res publica Romana
+shape:
+  - tier: historical
+    url: https://raw.githubusercontent.com/AWMC/geodata/master/Cultural-Data/political_shading/roman_empire_bce_60/roman_empire_bce_60.geojson
+    source: awmc
+facts:
+  - label: { en: Year shown, bn: মানচিত্রের সময় }
+    value: { en: 60 BCE, bn: ৬০ খ্রিষ্টপূর্বাব্দ }
+description:
+  en: |
+    In 60 BCE Rome had no emperor yet. It already ruled much of the Mediterranean, but not Egypt, and Caesar had not yet conquered Gaul.
+
+    Compare it with the Roman Empire of 117 CE.
+  bn: |
+    ৬০ খ্রিষ্টপূর্বাব্দে রোমে তখনো কোনো সম্রাট ছিলেন না। ভূমধ্যসাগরের বড় অংশ তখনই রোমের অধীনে, তবে মিসর নয়; আর সিজার তখনো গল জয় করেননি।
+
+    ১১৭ খ্রিষ্টাব্দের রোমান সাম্রাজ্যের সঙ্গে তুলনা করে দেখুন।

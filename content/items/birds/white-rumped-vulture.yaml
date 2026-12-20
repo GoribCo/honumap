@@ -1,0 +1,15 @@
+name: { en: White-rumped vulture, bn: বাংলা শকুন }
+local_name: Gyps bengalensis
+group: prey
+shape:
+  - tier: sightings
+    gbif: { taxon: 2480383, countries: [IN, NP, KH, MM, PK, LA, BD, TH, BT, VN], size: 3 }
+description:
+  en: |
+    This vulture was once very common in South Asia. In the 1990s almost all of them died, poisoned by the cattle medicine diclofenac in the dead animals they ate.
+
+    The medicine is now banned for cattle in India, Nepal, Pakistan and Bangladesh. The map shows records since 1980, so the vulture has gone from some of these places.
+  bn: |
+    একসময় দক্ষিণ এশিয়ায় এই শকুন সর্বত্র দেখা যেত। ১৯৯০-এর দশকে প্রায় সব মারা যায়: মরা গরুর শরীরে থাকা ডাইক্লোফেনাক ওষুধের বিষে।
+
+    ভারত, নেপাল, পাকিস্তান ও বাংলাদেশে গবাদিপশুর জন্য ওষুধটি এখন নিষিদ্ধ। মানচিত্রে ১৯৮০ সাল থেকে পাওয়া তথ্য আছে, তাই এর কিছু জায়গায় শকুন আর নেই।

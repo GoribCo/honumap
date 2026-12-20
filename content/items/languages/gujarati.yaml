@@ -1,0 +1,14 @@
+name: { en: Gujarati, bn: গুজরাটি }
+local_name: ગુજરાતી
+group: south-asia
+shape:
+  - tier: native
+    atlas: [guja1252]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 62 million, bn: প্রায় ৬ কোটি ২০ লাখ }
+description:
+  en: |
+    Gujarati is the language of Gujarat in western India. It was the mother tongue of Mahatma Gandhi.
+  bn: |
+    গুজরাটি পশ্চিম ভারতের গুজরাটের ভাষা। মহাত্মা গান্ধীর মাতৃভাষা ছিল গুজরাটি।

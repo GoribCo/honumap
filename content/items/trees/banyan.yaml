@@ -1,0 +1,15 @@
+name: { en: Banyan, bn: বট }
+local_name: Ficus benghalensis
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 5361919, countries: [IN, PK, BD, LK, NP], size: 3 }
+description:
+  en: |
+    The banyan lets roots down from its branches; they grow into new trunks, so one tree can look like a small forest. It is the national tree of India.
+
+    Its scientific name, benghalensis, means “from Bengal”.
+  bn: |
+    বটের ডাল থেকে ঝুরি নামে, আর তা বেড়ে নতুন কাণ্ড হয়; তাই একটি গাছকেই ছোট বনের মতো দেখায়। বট ভারতের জাতীয় গাছ।
+
+    এর বৈজ্ঞানিক নাম ‘বেঙ্গালেনসিস’-এর অর্থ “বাংলার”।

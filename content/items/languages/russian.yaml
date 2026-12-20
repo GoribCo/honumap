@@ -1,5 +1,6 @@
 name: { en: Russian, bn: রুশ }
 local_name: Русский
+group: europe
 shape:
   - tier: native
     atlas: [russ1263]
@@ -9,7 +10,7 @@ shape:
     detail: 5000 # metres; a higher number makes a smaller file
 facts:
   - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 253 million, bn: প্রায় ২৫ কোটি ৩০ লাখ }
+    value: { en: about 210 million, bn: প্রায় ২১ কোটি }
 description:
   en: |
     Russian is spoken across Russia and by many people in neighbouring countries that were part of the Soviet Union.

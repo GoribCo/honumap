@@ -1,0 +1,15 @@
+name: { en: Olive, bn: জলপাই (অলিভ) }
+local_name: Olea europaea
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 5415040, within: [-20, 27, 45, 46], size: 3, min: 2 }
+description:
+  en: |
+    The olive tree grows around the Mediterranean Sea, where people have grown it for thousands of years. Some trees are more than a thousand years old.
+
+    It is not the jolpai of Bengal, which is a different tree, Elaeocarpus.
+  bn: |
+    অলিভ গাছ জন্মায় ভূমধ্যসাগরের চারপাশে; মানুষ সেখানে হাজার হাজার বছর ধরে এর চাষ করছে। কিছু গাছের বয়স হাজার বছরেরও বেশি।
+
+    বাংলার টক জলপাই আলাদা গাছ, নাম ইলিওকার্পাস।

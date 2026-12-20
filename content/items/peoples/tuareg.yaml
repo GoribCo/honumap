@@ -1,0 +1,15 @@
+name: { en: Tuareg, bn: তুয়ারেগ }
+local_name: Imuhar
+group: africa
+shape:
+  - tier: language-area
+    atlas: [taha1241, 5704]
+description:
+  en: |
+    The Tuareg are a Berber people of the Sahara and the Sahel. For centuries their camel caravans crossed the desert with salt and other goods.
+
+    Among the Tuareg it is the men who cover their faces, with a long indigo cloth.
+  bn: |
+    তুয়ারেগরা সাহারা ও সাহেল অঞ্চলের একটি বারবার জনগোষ্ঠী। কয়েক শতাব্দী ধরে তাঁদের উটের কাফেলা লবণ ও নানা পণ্য নিয়ে মরুভূমি পাড়ি দিয়েছে।
+
+    তুয়ারেগ সমাজে মুখ ঢাকেন পুরুষেরা, লম্বা নীল কাপড়ে।

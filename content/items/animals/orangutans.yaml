@@ -1,0 +1,15 @@
+name: { en: Orangutans, bn: ওরাংওটাং }
+local_name: Pongo
+group: monkeys
+shape:
+  - tier: sightings
+    gbif: { taxon: [5219532, 5707420], countries: [ID, MY], size: 4 }
+description:
+  en: |
+    Orangutans live only on two islands, Borneo and Sumatra. They spend almost their whole life in the trees.
+
+    The name is Malay and means “person of the forest”.
+  bn: |
+    ওরাংওটাং থাকে শুধু দুটি দ্বীপে, বোর্নিও ও সুমাত্রায়। জীবনের প্রায় পুরোটাই এরা গাছে কাটায়।
+
+    নামটি মালয় ভাষার, অর্থ “বনের মানুষ”।

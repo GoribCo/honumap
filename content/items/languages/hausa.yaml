@@ -1,0 +1,14 @@
+name: { en: Hausa, bn: হাউসা }
+local_name: Hausa
+group: africa
+shape:
+  - tier: native
+    atlas: [haus1257]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 94 million, bn: প্রায় ৯ কোটি ৪০ লাখ }
+description:
+  en: |
+    Hausa is spoken in northern Nigeria and southern Niger. It is also a language of trade in much of West Africa.
+  bn: |
+    হাউসা চলে উত্তর নাইজেরিয়া ও দক্ষিণ নাইজারে। পশ্চিম আফ্রিকার বড় অংশে এটি বাণিজ্যের ভাষাও।

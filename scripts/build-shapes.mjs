@@ -80,7 +80,7 @@ const read = {
    * with a million records costs no more than a rare one. `size` is the H3 cell size, from 2 (large) to 5 (small).
    */
   async gbif({ taxon, countries = [], within = [-180, -85, 180, 85], since = 1980, size = 3, min = 1 }) {
-    const query = new URLSearchParams([['srs', 'EPSG:4326'], ['bin', 'square'], ['squareSize', size > 4 ? 8 : 16], ['taxonKey', taxon],
+    const query = new URLSearchParams([['srs', 'EPSG:4326'], ['bin', 'square'], ['squareSize', size > 4 ? 8 : 16], ...[taxon].flat().map(k => ['taxonKey', k]),
       ['license', 'CC0_1_0'], ['license', 'CC_BY_4_0'], ['hasGeospatialIssue', 'false'], ['year', `${since},${new Date().getFullYear()}`],
       ...countries.map(c => ['country', c])])
     const z = size > 4 ? 5 : 4

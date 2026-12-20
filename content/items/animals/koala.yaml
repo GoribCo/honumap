@@ -1,0 +1,15 @@
+name: { en: Koala, bn: কোয়ালা }
+local_name: Phascolarctos cinereus
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440012, within: [134, -40, 154, -15], size: 3, min: 3 }
+description:
+  en: |
+    Koalas live in the eucalyptus forests of eastern Australia. They eat almost nothing but eucalyptus leaves and sleep most of the day.
+
+    People also brought them to places such as Kangaroo Island; those are on the map too.
+  bn: |
+    কোয়ালা থাকে পূর্ব অস্ট্রেলিয়ার ইউক্যালিপটাস বনে। ইউক্যালিপটাসের পাতা ছাড়া প্রায় কিছুই খায় না, আর দিনের বেশির ভাগ সময় ঘুমায়।
+
+    ক্যাঙারু আইল্যান্ডের মতো কিছু জায়গায় মানুষ এদের নিয়ে গেছে; সেগুলোও মানচিত্রে আছে।

@@ -1,0 +1,15 @@
+name: { en: Atlantic cod, bn: আটলান্টিক কড }
+local_name: Gadus morhua
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 8084280, within: [-78, 35, 60, 82], size: 3, min: 2 }
+description:
+  en: |
+    The Atlantic cod lives in the cold water of the North Atlantic and the Baltic Sea. For centuries dried and salted cod fed Europe.
+
+    Off Newfoundland so many were caught that the cod fishery had to close in 1992.
+  bn: |
+    আটলান্টিক কড থাকে উত্তর আটলান্টিক ও বাল্টিক সাগরের ঠান্ডা পানিতে। কয়েক শতাব্দী ধরে শুকনো ও লবণ দেওয়া কড ইউরোপের খাবার জুগিয়েছে।
+
+    নিউফাউন্ডল্যান্ডের কাছে এত বেশি ধরা হয়েছিল যে ১৯৯২ সালে সেখানে কড ধরা বন্ধ করতে হয়।

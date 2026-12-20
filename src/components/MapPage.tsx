@@ -5,7 +5,7 @@ import type { Item } from '@/lib/types'
 
 /** The map, with only the part of each item that the map needs. */
 export default function MapPage({ lang }: { lang: string }) {
-  const items: Item[] = getItems(lang).map(({ description: _d, sources: _s, date: _t, ...item }) => item)
+  const items: Item[] = getItems(lang).map(({ description: _d, sources: _s, date: _t, note: _n, ...item }) => item)
   const { name, start, max } = getSite(lang)
   return <MapApp site={{ name, start, max }} home={homeOf(lang)} items={items} categories={getCategories(lang)} ads={getAds(lang)} />
 }

@@ -1,0 +1,14 @@
+name: { en: Amharic, bn: আমহারিক }
+local_name: አማርኛ
+group: africa
+shape:
+  - tier: native
+    atlas: [amha1245]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 78 million, bn: প্রায় ৭ কোটি ৮০ লাখ }
+description:
+  en: |
+    Amharic comes from the highlands of Ethiopia and is used across the country. It is related to Arabic and Hebrew and has its own script, in which each sign is a syllable.
+  bn: |
+    আমহারিকের উৎস ইথিওপিয়ার উঁচু অঞ্চল, চলে সারা দেশেই। এটি আরবি ও হিব্রুর আত্মীয়; এর নিজস্ব লিপিতে প্রতিটি চিহ্ন একটি অক্ষরধ্বনি বোঝায়।

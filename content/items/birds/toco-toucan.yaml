@@ -1,0 +1,15 @@
+name: { en: Toco toucan, bn: টোকো টুকান }
+local_name: Ramphastos toco
+group: land
+shape:
+  - tier: sightings
+    gbif: { taxon: 2478765, within: [-75, -35, -35, 8], size: 3 }
+description:
+  en: |
+    The toco toucan is the largest toucan. It lives in South America, mostly in open woods and savannas.
+
+    Its huge orange beak is light, and it gives off heat when the bird is too warm.
+  bn: |
+    টোকো টুকান সবচেয়ে বড় টুকান। থাকে দক্ষিণ আমেরিকায়, মূলত খোলা বন ও সাভানায়।
+
+    এর বিশাল কমলা ঠোঁট আসলে হালকা; গরম লাগলে ঠোঁট দিয়েই শরীরের তাপ ছাড়ে।

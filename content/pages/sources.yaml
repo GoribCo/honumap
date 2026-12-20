@@ -11,9 +11,15 @@ sections:
   - heading: { en: Numbers of speakers, bn: ভাষীর সংখ্যা }
     text:
       en: |
-        The numbers of speakers are rounded figures of Ethnologue (2025), as quoted in the [list of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers).
+        The numbers of speakers are rounded figures of Ethnologue (2026), as quoted in the [list of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers).
       bn: |
-        ভাষীর সংখ্যা এথনোলগের (২০২৫) আনুমানিক হিসাব, [মোট ভাষীর সংখ্যা অনুযায়ী ভাষার তালিকায়](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) যেমন আছে।
+        ভাষীর সংখ্যা এথনোলগের (২০২৬) আনুমানিক হিসাব, [মোট ভাষীর সংখ্যা অনুযায়ী ভাষার তালিকায়](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) যেমন আছে।
+  - heading: { en: Religions, bn: ধর্ম }
+    text:
+      en: |
+        A country is marked when the lists of [Islam](https://en.wikipedia.org/wiki/Islam_by_country), [Christianity](https://en.wikipedia.org/wiki/Christianity_by_country) or [Buddhism](https://en.wikipedia.org/wiki/Buddhism_by_country) by country give more than 50 percent. The states of India follow the census of 2011. Where the lists disagree, nothing is marked.
+      bn: |
+        দেশ অনুযায়ী [ইসলাম](https://en.wikipedia.org/wiki/Islam_by_country), [খ্রিষ্টধর্ম](https://en.wikipedia.org/wiki/Christianity_by_country) বা [বৌদ্ধধর্মের](https://en.wikipedia.org/wiki/Buddhism_by_country) তালিকায় ৫০ শতাংশের বেশি হলে দেশটি চিহ্নিত করা হয়েছে। ভারতের রাজ্যগুলো ২০১১ সালের আদমশুমারি অনুযায়ী। তালিকায় অমিল থাকলে কিছু চিহ্নিত করা হয়নি।
   - heading: { en: Base map, bn: মূল মানচিত্র }
     text:
       en: |

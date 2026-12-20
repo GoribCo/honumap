@@ -1,0 +1,16 @@
+name: { en: German, bn: জার্মান }
+local_name: Deutsch
+group: europe
+shape:
+  - tier: native
+    atlas: [stan1295]
+  - tier: official
+    official: [stan1295]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 133 million, bn: প্রায় ১৩ কোটি ৩০ লাখ }
+description:
+  en: |
+    German is spoken in Germany, Austria and much of Switzerland, and in smaller areas of the countries around them. Nouns are always written with a capital letter.
+  bn: |
+    জার্মান চলে জার্মানি, অস্ট্রিয়া ও সুইজারল্যান্ডের বড় অংশে, আর আশপাশের দেশের ছোট ছোট এলাকায়। এই ভাষায় সব বিশেষ্য বড় হাতের অক্ষরে শুরু হয়।

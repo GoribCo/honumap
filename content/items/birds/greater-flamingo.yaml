@@ -1,0 +1,15 @@
+name: { en: Greater flamingo, bn: বড় ফ্লেমিঙ্গো }
+local_name: Phoenicopterus roseus
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 4352332, within: [-20, -36, 92, 48], size: 3 }
+description:
+  en: |
+    The greater flamingo stands in shallow salt lakes and lagoons of Africa, southern Europe, the Middle East and South Asia.
+
+    Its pink colour comes from its food, small shrimps and algae.
+  bn: |
+    বড় ফ্লেমিঙ্গো থাকে আফ্রিকা, দক্ষিণ ইউরোপ, মধ্যপ্রাচ্য ও দক্ষিণ এশিয়ার অগভীর লোনা হ্রদ ও জলাভূমিতে।
+
+    এর গোলাপি রং আসে খাবার থেকে: ছোট চিংড়ি ও শৈবাল।

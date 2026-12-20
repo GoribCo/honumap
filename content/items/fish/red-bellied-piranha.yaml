@@ -1,0 +1,11 @@
+name: { en: Red-bellied piranha, bn: লাল-পেট পিরানহা }
+local_name: Pygocentrus nattereri
+group: rivers
+shape:
+  - tier: sightings
+    gbif: { taxon: 2352479, within: [-81, -36, -34, 10], size: 3 }
+description:
+  en: |
+    The red-bellied piranha lives in the rivers of South America, in the Amazon and Paraná basins. It has sharp teeth, but it also eats plants and dead animals and is seldom a danger to people.
+  bn: |
+    লাল-পেট পিরানহা থাকে দক্ষিণ আমেরিকার আমাজন ও পারানা অববাহিকার নদীতে। দাঁত ধারালো হলেও এরা উদ্ভিদ ও মরা প্রাণীও খায়, মানুষের জন্য কদাচিৎ বিপজ্জনক।

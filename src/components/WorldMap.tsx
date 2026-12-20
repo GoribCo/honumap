@@ -109,6 +109,17 @@ export default function WorldMap({ shown, start, label, onReady, onMove, onPick,
         zoomBy: d => m.easeTo({ zoom: m.getZoom() + d, duration: calm() ? 0 : 250 }),
         fit: ([w, s, e, n]) => {
           popup.current?.remove()
+          if (now.current.view === 'globe') {
+            // fitBounds of MapLibre lands beside wide areas on the globe
+            const p = padding()
+            const free = Math.min(m.getContainer().clientWidth - p.left - p.right, m.getContainer().clientHeight - p.top - p.bottom)
+            // Never smaller than a whole globe that fills the free part
+            const zoom = Math.min(8, Math.log2((Math.max(free, 200) / 512) * Math.max(Math.PI, 360 / Math.max(e - w, (n - s) * 1.4, 1))))
+            const center: [number, number] = [(w + e) / 2, Math.max(-60, Math.min(60, (s + n) / 2))]
+            // Seen from far away, a shift to the free part would turn the globe to its other side
+            const offset: [number, number] = zoom > 4 ? [(p.left - p.right) / 2, (p.top - p.bottom) / 2] : [0, 0]
+            return void m.easeTo({ center, zoom, offset, animate: !calm(), duration: 900 })
+          }
           // Mercator cannot show the poles
           const wide = innerWidth < 768 ? { maxZoom: 7 } : { maxZoom: 8 }
           m.fitBounds([[w, Math.max(s, -75)], [e, Math.min(n, 78)]], { padding: padding(), ...wide, animate: !calm(), duration: 900 })

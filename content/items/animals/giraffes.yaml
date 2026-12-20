@@ -1,0 +1,15 @@
+name: { en: Giraffes, bn: জিরাফ }
+local_name: Giraffa
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 7716694, within: [-18, -35, 52, 20], size: 3 }
+description:
+  en: |
+    Giraffes are the tallest animals. They live in the savannas of Africa and eat leaves that no other animal can reach.
+
+    A giraffe has seven neck bones, as many as a human.
+  bn: |
+    জিরাফ সবচেয়ে লম্বা প্রাণী। আফ্রিকার সাভানায় থাকে এবং এমন উঁচু ডালের পাতা খায়, যা আর কোনো প্রাণী নাগাল পায় না।
+
+    জিরাফের গলায় হাড় সাতটি, মানুষের সমান।

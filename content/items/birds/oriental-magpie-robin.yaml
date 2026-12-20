@@ -1,6 +1,7 @@
 name: { en: Oriental magpie-robin, bn: দোয়েল }
 local_name: Copsychus saularis
 search: [doel, doyel]
+group: land
 shape:
   - tier: sightings
     gbif: { taxon: 2492680, within: [60, -12, 128, 38], size: 3, min: 3 }

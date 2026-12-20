@@ -1,0 +1,11 @@
+name: { en: Polish, bn: পোলিশ }
+local_name: Polski
+group: europe
+shape:
+  - tier: native
+    atlas: [poli1260]
+description:
+  en: |
+    Polish is the language of Poland. It is a Slavic language like Russian, but it is written in Latin letters.
+  bn: |
+    পোলিশ পোল্যান্ডের ভাষা। রুশের মতো এটিও স্লাভীয় ভাষা, তবে লেখা হয় লাতিন হরফে।

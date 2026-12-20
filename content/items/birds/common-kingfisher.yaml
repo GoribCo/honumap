@@ -1,0 +1,11 @@
+name: { en: Common kingfisher, bn: পাতি মাছরাঙা }
+local_name: Alcedo atthis
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2475532, within: [-12, -12, 160, 64], size: 3, min: 2 }
+description:
+  en: |
+    The common kingfisher lives by clear, slow water from Ireland to Japan and Indonesia. It dives from a branch to catch small fish.
+  bn: |
+    পাতি মাছরাঙা থাকে পরিষ্কার, ধীর পানির ধারে, আয়ারল্যান্ড থেকে জাপান ও ইন্দোনেশিয়া পর্যন্ত। ডাল থেকে ঝাঁপ দিয়ে ছোট মাছ ধরে।

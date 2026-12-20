@@ -30,7 +30,8 @@ export default async function Page({ params }: Props) {
   const items = getItems(lang)
   const item = items.find(i => i.id === slug)!
   const category = getCategories(lang).find(c => c.id === page)!
-  const others = items.filter(i => i.category === page && i.id !== slug).slice(0, 8)
+  // Others of the same group first
+  const others = items.filter(i => i.category === page && i.id !== slug).sort((a, b) => Number(b.group === item.group) - Number(a.group === item.group)).slice(0, 8)
   const onMap = `${homeOf(lang)}?show=${slug}`
   const heading = 'mb-2 mt-8 text-2xl font-bold'
   return (
@@ -44,7 +45,7 @@ export default async function Page({ params }: Props) {
       {item.localName && item.localName !== item.name && <p className="mt-1 text-xl text-dim">{item.localName}</p>}
 
       <Link href={onMap} className="group relative mt-6 block">
-        <img src={asset(`/picture/${slug}.png`)} alt={t('item.mapOf', { name: item.name })} width="1200" height="630" className="w-full rounded-xl border border-line" />
+        <img src={asset(`/picture/${slug}.webp`)} alt={t('item.mapOf', { name: item.name })} width="1200" height="630" className="w-full rounded-xl border border-line" />
         <span className="absolute bottom-4 end-4 rounded-lg bg-fill px-5 py-2.5 font-bold text-white shadow-lg group-hover:opacity-90">{t('item.open')}</span>
       </Link>
       <ul aria-label={t('item.legend')} className="mt-3 flex flex-wrap gap-x-6 gap-y-1">

@@ -1,0 +1,15 @@
+name: { en: Atlantic salmon, bn: আটলান্টিক স্যামন }
+local_name: Salmo salar
+group: both
+shape:
+  - tier: sightings
+    gbif: { taxon: 7595433, within: [-75, 38, 60, 72], size: 3 }
+description:
+  en: |
+    The Atlantic salmon hatches in rivers, grows up in the sea and returns to the same river to lay its eggs, much like the hilsa in Bengal.
+
+    It lives on both sides of the North Atlantic. Some records may be of fish that escaped from farms.
+  bn: |
+    আটলান্টিক স্যামন জন্মায় নদীতে, বড় হয় সাগরে, আর ডিম পাড়তে ফিরে আসে সেই নদীতেই, অনেকটা বাংলার ইলিশের মতো।
+
+    উত্তর আটলান্টিকের দুই পাশেই থাকে। কিছু তথ্য খামার থেকে পালানো মাছের হতে পারে।

@@ -1,0 +1,13 @@
+name: { en: Dutch, bn: ওলন্দাজ }
+local_name: Nederlands
+group: europe
+shape:
+  - tier: native
+    atlas: [dutc1256]
+  - tier: official
+    official: [dutc1256]
+description:
+  en: |
+    Dutch is spoken in the Netherlands, in the north of Belgium and in Suriname in South America. Afrikaans in southern Africa grew out of it.
+  bn: |
+    ওলন্দাজ চলে নেদারল্যান্ডস, বেলজিয়ামের উত্তরাংশ এবং দক্ষিণ আমেরিকার সুরিনামে। আফ্রিকার দক্ষিণের আফ্রিকানস ভাষা এ থেকেই এসেছে।
