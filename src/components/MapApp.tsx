@@ -121,19 +121,21 @@ export default function MapApp({ site, home, items, categories, ads }: {
       {/* What is on the map, and the chosen one in detail. At the bottom on phones, on the left on big screens */}
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex flex-col gap-2 md:inset-x-auto md:bottom-8 md:start-3 md:top-20 md:w-90">
         <section aria-label={item?.name ?? t('map.shown')} className="card pointer-events-auto flex max-h-[55dvh] flex-col rounded-b-none md:max-h-full md:rounded-b-xl">
-          <div className="flex items-center gap-2 border-b border-line p-2">
-            <ul aria-label={t('map.shown')} className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto md:flex-wrap">
+          {/* Big screens: names use the whole width and Share follows the last one. Phones: names scroll beside Share.
+              A very long name is shortened, so that its remove button always stays in view */}
+          <div className="flex items-center gap-2 border-b border-line p-2 md:flex-wrap md:gap-1.5">
+            <ul aria-label={t('map.shown')} className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto md:contents">
               {!shown.length && <li className="px-2 py-1.5 text-dim">{t('map.empty')}</li>}
               {shown.map(s => (
-                <li key={s.item.id} className={`flex shrink-0 items-center rounded-full border ${s.item.id === active ? 'border-ink' : 'border-line'}`}>
-                  <button type="button" aria-pressed={s.item.id === active} onClick={() => setActive(s.item.id)} className="flex min-h-9 items-center gap-2 ps-3 pe-1">
-                    <span className="h-3 w-3 rounded-full" style={{ background: s.color }} />{s.item.name}
+                <li key={s.item.id} className={`flex max-w-[80%] shrink-0 items-center md:max-w-full rounded-full border ${s.item.id === active ? 'border-ink' : 'border-line'}`}>
+                  <button type="button" aria-pressed={s.item.id === active} onClick={() => setActive(s.item.id)} title={s.item.name} className="flex min-h-9 min-w-0 items-center gap-2 ps-3 pe-1">
+                    <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: s.color }} /><span className="truncate">{s.item.name}</span>
                   </button>
-                  <button type="button" aria-label={t('map.remove', { name: s.item.name })} onClick={() => toggle(s.item.id)} className="flex h-9 w-8 items-center justify-center rounded-full hover:bg-soft"><Icon name="close" size={14} /></button>
+                  <button type="button" aria-label={t('map.remove', { name: s.item.name })} onClick={() => toggle(s.item.id)} className="flex h-9 w-8 shrink-0 items-center justify-center rounded-full hover:bg-soft"><Icon name="close" size={14} /></button>
                 </li>
               ))}
             </ul>
-            {shown.length > 0 && <button type="button" onClick={share} className="flex min-h-10 shrink-0 items-center gap-2 rounded-lg bg-fill px-3 font-bold text-white hover:opacity-90"><Icon name="share" size={18} /><span className="max-sm:sr-only">{t('share.button')}</span></button>}
+            {shown.length > 0 && <button type="button" onClick={share} className="flex min-h-10 shrink-0 items-center gap-2 rounded-lg bg-fill px-3 font-bold text-white hover:opacity-90 md:ms-auto"><Icon name="share" size={18} /><span className="max-sm:sr-only">{t('share.button')}</span></button>}
           </div>
 
           {item && (
