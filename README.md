@@ -22,7 +22,7 @@ npm run build    # the finished site, in out/
 | `content/tours/{id}.yaml` | A guided tour: steps with a text, what to show and where to look |
 | `content/photos.yaml` | The photo of each animal, bird, fish and tree, written by `npm run photos` |
 | `content/sounds.yaml` | A spoken word for each language, completed by `npm run sounds` |
-| `content/ads.yaml` | Your own ads |
+| `content/ads.yaml` | Your own ads; their pictures are in `content/ads/` |
 
 ### Add an item
 
@@ -114,7 +114,7 @@ With 188 items in three languages the site is about 145 MB, so roughly 0.7 MB fo
 
 ## Ads
 
-**Your own:** put the picture in `public/ads/` and fill in `content/ads.yaml`. They appear in the panel on the map and on item pages, and take turns by day.
+**Your own:** put the picture in `content/ads/` and fill in `content/ads.yaml`. They appear in the panel on the map and on item pages, and take turns by day.
 
 **Google AdSense** (on text pages only, never over the map; needs your own domain):
 

@@ -108,7 +108,8 @@ for (const [id, ad] of Object.entries(ads)) {
   const where = `content/ads.yaml: ${id}`
   localized(where, 'title', ad.title)
   if (!/^https:\/\//.test(ad.link ?? '')) errors.push(`${where}: link must start with https://`)
-  if (!ad.image || !fs.existsSync(path.join(root, 'public/ads', ad.image))) errors.push(`${where}: no picture public/ads/${ad.image ?? ''}`)
+  if (!ad.image || !fs.existsSync(path.join(contentDir, 'ads', ad.image))) errors.push(`${where}: no picture content/ads/${ad.image ?? ''}`)
+  else if (!/\.(svg|png|jpe?g|webp|avif|gif)$/i.test(ad.image)) errors.push(`${where}: ${ad.image} is not a picture the site can show (svg, png, jpg, webp, avif, gif)`)
   for (const k of ['from', 'until']) if (ad[k] && !/^\d{4}-\d{2}-\d{2}$/.test(ad[k])) errors.push(`${where}: ${k} must be a date such as 2027-12-31`)
   for (const c of ad.categories ?? []) if (!categories[c]) errors.push(`${where}: "${c}" is not in categories.yaml`)
 }

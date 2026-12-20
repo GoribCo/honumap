@@ -1,4 +1,4 @@
-# Your own ads: a picture with a button. The picture lies in public/ads/.
+# Your own ads: a picture with a button. The picture lies in content/ads/, next to this file.
 example:
   draft: true # remove this line to show the ad
   image: example.svg
