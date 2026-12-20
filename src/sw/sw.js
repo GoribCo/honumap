@@ -14,8 +14,8 @@ function cacheFor(url) {
   if (url.origin !== location.origin || !url.pathname.startsWith(`${BASE}/`)) return ''
   const path = url.pathname.slice(BASE.length)
   if (path.startsWith('/_next/static/')) return STATIC
-  if (/^\/(shapes|picture|ads)\//.test(path)) return CONTENT
-  if (/^\/maplibre\/|^\/[^/]+\.(png|svg|ico)$/.test(path)) return SITE
+  if (/^\/(shapes|picture|photos|sounds|ads)\//.test(path)) return CONTENT
+  if (/^\/maplibre\/|^\/[^/]+\.(png|svg|ico|json)$/.test(path)) return SITE
   return ''
 }
 
@@ -63,7 +63,7 @@ self.addEventListener('install', event => event.waitUntil((async () => {
     for (const r of await (await caches.open(name)).keys()) if (r.url.endsWith('/')) opened.push(new URL(r.url).pathname)
   const done = new Set()
   await each(new Set([...PAGES.map(p => BASE + p), ...opened.slice(-50)]), p => savePage(p, done))
-  await each(['/maplibre/maplibre-gl-worker.mjs', '/maplibre/maplibre-gl-shared.mjs', '/logo.svg'], async p => save(SITE, BASE + p, await fetch(BASE + p)))
+  await each(['/maplibre/maplibre-gl-worker.mjs', '/maplibre/maplibre-gl-shared.mjs', '/logo.svg', '/here.json'], async p => save(SITE, BASE + p, await fetch(BASE + p)))
   await each(PICTURES, async p => save(CONTENT, BASE + p, await fetch(BASE + p)))
   await self.skipWaiting()
 })()))

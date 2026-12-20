@@ -1,0 +1,553 @@
+# Photos of Wikimedia Commons, written by `npm run photos`. To change a photo, change its `file:` and run `npm run photos -- {id}`.
+african-elephant:
+  file: 178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg
+  author: Giles Laurent
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+  width: 1200
+  height: 800
+asian-elephant:
+  file: Elephas maximus (Bandipur).jpg
+  author: Yathin S Krishnappa
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg
+  width: 1200
+  height: 800
+baboons:
+  file: Papio anubis (Serengeti, 2009).jpg
+  author: Yathin S Krishnappa
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Papio_anubis_(Serengeti,_2009).jpg
+  width: 1200
+  height: 1800
+bengal-tiger:
+  file: Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg
+  author: Tisha Mukherjee
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg
+  width: 1200
+  height: 800
+blue-whale:
+  file: Anim1755 - Flickr - NOAA Photo Library.jpg
+  author: NOAA Photo Library
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg
+  width: 1200
+  height: 800
+cheetah:
+  file: Cheetah (Acinonyx jubatus) female 2.jpg
+  author: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg
+  width: 1200
+  height: 800
+ganges-river-dolphin:
+  file: Ganges River Dolphin cropped.jpg
+  author: Kukil Gogoi
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Ganges_River_Dolphin_cropped.jpg
+  width: 474
+  height: 394
+gharial:
+  file: Gharial san diego.jpg
+  author: Bo Link from Knoxville, TN, USA
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Gharial_san_diego.jpg
+  width: 960
+  height: 1280
+giraffes:
+  file: Giraffen.jpg
+  author: John Walker
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Giraffen.jpg
+  width: 1200
+  height: 1065
+gray-langur:
+  file: MNP Grey Languer.JPG
+  author: Marcus334
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:MNP_Grey_Languer.JPG
+  width: 1200
+  height: 1600
+green-sea-turtle:
+  file: Green sea turtle (Chelonia mydas) Moorea.jpg
+  author: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg
+  width: 1200
+  height: 800
+hippopotamus:
+  file: Hippo (Hippopotamus amphibius) (16485955207).jpg
+  author: Bernard DUPONT from FRANCE
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg
+  width: 1200
+  height: 800
+jaguar:
+  file: Onça-pintada-PE Encontro das Águas-Thiagomarcelcampi(001).jpg
+  author: Thiagomarcelcampi
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:On%C3%A7a-pintada-PE_Encontro_das_%C3%81guas-Thiagomarcelcampi(001).jpg
+  width: 1200
+  height: 800
+king-cobra:
+  file: Ophiophagus hannah 381373252.jpg
+  author: Max Tibby
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg
+  width: 1200
+  height: 900
+koala:
+  file: Koala climbing tree.jpg
+  author: Diliff
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg
+  width: 1132
+  height: 1113
+lion:
+  file: Lion in masai mara.jpg
+  author: Sumit.pamnani at English Wikipedia
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg
+  width: 1200
+  height: 900
+orangutans:
+  file: Bornean, Sumatran & Tapanuli orangs (horizontal).jpg
+  author: Eric Kilby, Aiwok, Tim Laman
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Bornean,_Sumatran_%26_Tapanuli_orangs_(horizontal).jpg
+  width: 1200
+  height: 453
+polar-bear:
+  file: Polar Bear - Alaska (cropped).jpg
+  author: Alan Wilson
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg
+  width: 563
+  height: 565
+rhesus-macaque:
+  file: Female and juvenile rhesus macaque at Galtaji, Jaipur, Rajasthan, India.jpg
+  author: Yann Forget
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Female_and_juvenile_rhesus_macaque_at_Galtaji,_Jaipur,_Rajasthan,_India.jpg
+  width: 1200
+  height: 1748
+sloth-bear:
+  file: SlothBear.jpg
+  author: Saumitra Newalkar
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:SlothBear.jpg
+  width: 1200
+  height: 900
+snow-leopard:
+  file: Uncia uncia.jpg
+  author: Bernard Landgraf
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg
+  width: 533
+  height: 800
+atlantic-puffin:
+  file: Puffin (Fratercula arctica).jpg
+  author: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg
+  width: 1200
+  height: 1200
+bald-eagle:
+  file: Bald Eagle (Haliaeetus leucocephalus) Kachemak Bay, Alaska.jpg
+  author: Andy Morffew from Itchen Abbas, Hampshire, UK
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg
+  width: 1200
+  height: 1387
+brown-kiwi:
+  file: Apteryx mantelli -Rotorua, North Island, New Zealand-8a.jpg
+  author: The.Rohit
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Apteryx_mantelli_-Rotorua,_North_Island,_New_Zealand-8a.jpg
+  width: 1200
+  height: 900
+common-ostrich:
+  file: North African Ostrich - Masai Ostrich (Struthio camelus massaicus) - Flickr - Lip Kee.jpg
+  author: Lip Kee from Singapore, Republic of Singapore
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:North_African_Ostrich_-_Masai_Ostrich_(Struthio_camelus_massaicus)_-_Flickr_-_Lip_Kee.jpg
+  width: 800
+  height: 640
+emperor-penguin:
+  file: Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg
+  author: Ian Duffy from UK
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg
+  width: 872
+  height: 1400
+greater-flamingo:
+  file: Flamant rose Thyna009.jpg
+  author: El Golli Mohamed
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009.jpg
+  width: 1200
+  height: 1600
+house-sparrow:
+  file: House sparrow male in Prospect Park (53532).jpg
+  author: Rhododendrites
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg
+  width: 1200
+  height: 933
+indian-peafowl:
+  file: Indian Peacock in Tholpetty Wildlife Sanctuary 01.JPG
+  author: Praveenp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG
+  width: 1200
+  height: 751
+sarus-crane:
+  file: Sarus crane (Grus antigone).jpg
+  author: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Sarus_crane_(Grus_antigone).jpg
+  width: 1200
+  height: 1800
+snowy-owl:
+  file: Bubo scandiacus male Muskegon.jpg
+  author: Bill Bouton from San Luis Obispo, CA, USA
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg
+  width: 1024
+  height: 768
+toco-toucan:
+  file: 006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg
+  author: Giles Laurent
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
+  width: 1200
+  height: 800
+atlantic-bluefin-tuna:
+  file: Bluefin-big.jpg
+  author: Unknown authorUnknown author
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg
+  width: 1200
+  height: 791
+atlantic-cod:
+  file: Atlantic cod.jpg
+  author: Wikimedia Commons
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Atlantic_cod.jpg
+  width: 600
+  height: 255
+atlantic-salmon:
+  file: Atlantischer Lachs.jpg
+  author: Hartley, William W.
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg
+  width: 1152
+  height: 518
+coelacanth:
+  file: Latimeria Paris.jpg
+  author: sybarite48
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Latimeria_Paris.jpg
+  width: 1024
+  height: 681
+great-white-shark:
+  file: Carcharodon carcharias.jpg
+  author: Sharkdiver.com
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg
+  width: 1200
+  height: 900
+hilsa:
+  file: Tenualosa ilisha (ইলিশ), taken from Chandpur Fish Market (4).jpg
+  author: Nahid Sultan
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Tenualosa_ilisha_(%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6),_taken_from_Chandpur_Fish_Market_(4).jpg
+  width: 1200
+  height: 900
+rohu:
+  file: Rohu at Giant Hypermarket Kota Damansara 20230203 105829.jpg
+  author: Wiki Farazi
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Rohu_at_Giant_Hypermarket_Kota_Damansara_20230203_105829.jpg
+  width: 1200
+  height: 900
+whale-shark:
+  file: Whale shark Georgia aquarium.jpg
+  author: User:Zac Wolf (original), en:User:Stefan (cropping)
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5
+  page: https://commons.wikimedia.org/wiki/File:Whale_shark_Georgia_aquarium.jpg
+  width: 1200
+  height: 553
+african-baobab:
+  file: Baobab and elephant, Tanzania.jpg
+  author: Ferdinand Reus from Arnhem, Holland
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Baobab_and_elephant,_Tanzania.jpg
+  width: 1200
+  height: 800
+banyan:
+  file: Banyantree.jpg
+  author: Ahoerstemeier
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Banyantree.jpg
+  width: 1200
+  height: 847
+blue-gum:
+  file: Gippsland Blue Gum (6280838477).jpg
+  author: John Tann from Sydney, Australia
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Gippsland_Blue_Gum_(6280838477).jpg
+  width: 1200
+  height: 675
+cedar-of-lebanon:
+  file: Cèdre du Liban Barouk 2005.jpg
+  author: Olivier BEZES
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  page: https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg
+  width: 1200
+  height: 900
+english-oak:
+  file: Paprastasis azuolas.JPG
+  author: Algirdas at Lithuanian Wikipedia
+  license: Public domain
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  page: https://commons.wikimedia.org/wiki/File:Paprastasis_azuolas.JPG
+  width: 522
+  height: 392
+giant-sequoia:
+  file: Grizzly Giant Mariposa Grove.jpg
+  author: Mike Murphy
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg
+  width: 1200
+  height: 2216
+loop-root-mangrove:
+  file: Rhizophora mucronata Propagules.jpg
+  author: self
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Rhizophora_mucronata_Propagules.jpg
+  width: 1200
+  height: 1600
+neem:
+  file: Neem (Azadirachta indica) in Hyderabad W IMG 6976.jpg
+  author: J.M.Garg
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  page: https://commons.wikimedia.org/wiki/File:Neem_(Azadirachta_indica)_in_Hyderabad_W_IMG_6976.jpg
+  width: 682
+  height: 600
+olive:
+  file: El Perelló - Old olive tree.jpg
+  author: Hans Hillewaert
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:El_Perell%C3%B3_-_Old_olive_tree.jpg
+  width: 1200
+  height: 900
+sal:
+  file: A Sal forest in bloom.jpg
+  author: Delonix
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:A_Sal_forest_in_bloom.jpg
+  width: 1200
+  height: 800
+sugar-maple:
+  file: Acer saccharum.jpg
+  author: Bruce Marlin
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5
+  page: https://commons.wikimedia.org/wiki/File:Acer_saccharum.jpg
+  width: 1200
+  height: 1600
+teak:
+  file: Starr 010304-0485 Tectona grandis.jpg
+  author: Forest & Kim Starr
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  page: https://commons.wikimedia.org/wiki/File:Starr_010304-0485_Tectona_grandis.jpg
+  width: 1200
+  height: 900
+chimpanzee:
+  file: 013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg
+  author: Giles Laurent
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg
+  width: 1200
+  height: 800
+gorillas:
+  file: Lowland Gorilla (8973697544).jpg
+  author: Rennett Stowe from USA
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Lowland_Gorilla_(8973697544).jpg
+  width: 1200
+  height: 1296
+indian-rhinoceros:
+  file: Rhinoceros unicornis 12zz.jpg
+  author: David J. Stang
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Rhinoceros_unicornis_12zz.jpg
+  width: 1000
+  height: 700
+leopard:
+  file: Male leopard - Mara.jpg
+  author: Sumeet Moghe
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Male_leopard_-_Mara.jpg
+  width: 1200
+  height: 675
+arctic-tern:
+  file: 2009 07 02 - Arctic tern on Farne Islands - The blue rope demarcates the visitors' path.JPG
+  author: Jamumiwa
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:2009_07_02_-_Arctic_tern_on_Farne_Islands_-_The_blue_rope_demarcates_the_visitors%27_path.JPG
+  width: 1200
+  height: 900
+common-kingfisher:
+  file: Alcedo Atthis.jpg
+  author: Artemy Voikhansky
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg
+  width: 1200
+  height: 900
+harpy-eagle:
+  file: Harpia-harpyja-001.jpg
+  author: Mdf
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Harpia-harpyja-001.jpg
+  width: 1200
+  height: 420
+oriental-magpie-robin:
+  file: Oriental Magpie Robin (Copsychus saularis)- Male at Kolkata I IMG 3003.jpg
+  author: J.M.Garg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Oriental_Magpie_Robin_(Copsychus_saularis)-_Male_at_Kolkata_I_IMG_3003.jpg
+  width: 688
+  height: 600
+white-rumped-vulture:
+  file: Gyps bengalensis PLoS.png
+  author: Goran Ekstrom
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  page: https://commons.wikimedia.org/wiki/File:Gyps_bengalensis_PLoS.png
+  width: 1200
+  height: 1055
+clownfish:
+  file: Clownfisch (Amphiprion ocellaris).jpg
+  author: Raimond Spekking
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Clownfisch_(Amphiprion_ocellaris).jpg
+  width: 1024
+  height: 734
+red-bellied-piranha:
+  file: Gregory Moine - Red bellied Piranha (by).jpg
+  author: Gregory Moine from Niantic, USA
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Gregory_Moine_-_Red_bellied_Piranha_(by).jpg
+  width: 1200
+  height: 797
+argan:
+  file: Argania spinosa.jpg
+  author: MPF
+  license: CC BY 2.5
+  license_url: https://creativecommons.org/licenses/by/2.5
+  page: https://commons.wikimedia.org/wiki/File:Argania_spinosa.jpg
+  width: 1200
+  height: 900
+coast-redwood:
+  file: Sequoia sempervirens Big Basin Redwoods State Park 9.jpg
+  author: Allie_Caulfield from Germany
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_Big_Basin_Redwoods_State_Park_9.jpg
+  width: 1200
+  height: 1800
+monkey-puzzle:
+  file: Araucaria en Parque Nacional Conguillio.jpg
+  author: Vicente Fernández Rioja
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Araucaria_en_Parque_Nacional_Conguillio.jpg
+  width: 1200
+  height: 1800
+silver-birch:
+  file: Betula pendula Finland.jpg
+  author: Percita at Flickr
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg
+  width: 1200
+  height: 900
+red-kangaroo:
+  file: Red Kangaroos at Sturt National Park NSW.jpg
+  author: PotMart186
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg
+  width: 1200
+  height: 800
+house-crow:
+  file: Corvus splendens insolens @ Kuala Lumpur.jpg
+  author: GerifalteDelSabana
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Corvus_splendens_insolens_@_Kuala_Lumpur.jpg
+  width: 1200
+  height: 800

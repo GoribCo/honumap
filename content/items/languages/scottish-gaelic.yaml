@@ -1,0 +1,23 @@
+name: { en: "Scottish Gaelic", bn: "স্কটিশ গেলিক", hi: स्कॉटिश गेलिक }
+local_name: "Gàidhlig"
+group: europe
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [scot1245]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 70,000 in Scotland", bn: "স্কটল্যান্ডে প্রায় ৭০ হাজার", hi: "स्कॉटलैंड में लगभग 70,000" }
+description:
+  en: |
+    Gaelic came from Ireland to Scotland about 1,500 years ago. Today its home is above all in the Outer Hebrides, the islands in the north-west.
+
+    The word “whisky” is Gaelic. It comes from uisge beatha, the water of life.
+  bn: |
+    প্রায় দেড় হাজার বছর আগে গেলিক আয়ারল্যান্ড থেকে স্কটল্যান্ডে আসে। এখন এর মূল ঠিকানা উত্তর-পশ্চিমের দ্বীপপুঞ্জ আউটার হেব্রিডিস।
+
+    “হুইস্কি” শব্দটি গেলিক। এসেছে uisge beatha থেকে, যার মানে জীবনের পানি।
+  hi: |
+    गेलिक लगभग 1,500 साल पहले आयरलैंड से स्कॉटलैंड आई। आज इसका घर सबसे ज़्यादा उत्तर-पश्चिम के द्वीपों, आउटर हेब्रिडीज़, में है।
+
+    “व्हिस्की” शब्द गेलिक का है। यह uisge beatha से बना है, यानी जीवन का पानी।

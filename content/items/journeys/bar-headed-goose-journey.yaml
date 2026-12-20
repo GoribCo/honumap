@@ -1,0 +1,24 @@
+name: { en: "Bar-headed goose: over the Himalayas", bn: "দাগি রাজহাঁস: হিমালয়ের ওপর দিয়ে", hi: "राजहंस (बार-हेडेड गूज़): हिमालय के ऊपर से" }
+local_name: Anser indicus
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[12, 77], [17, 79], [22, 82], [27, 86], [30, 89], [35, 92], [42, 95], [48, 99]]
+description:
+  en: |
+    Bar-headed geese spend the winter in India and raise their young in Tibet and Mongolia. The Himalayas stand in between, so they fly over them.
+
+    They climb with their own wings, mostly at night and in the early morning, when the air is cold and dense. The journey back in autumn goes the same way.
+  bn: |
+    দাগি রাজহাঁস শীত কাটায় ভারতে, আর ছানা বড় করে তিব্বত ও মঙ্গোলিয়ায়। মাঝখানে হিমালয়, তাই তারা তার ওপর দিয়েই উড়ে যায়।
+
+    তারা নিজের ডানার জোরেই ওপরে ওঠে, বেশির ভাগ সময় রাতে ও ভোরে, যখন বাতাস ঠান্ডা ও ঘন থাকে। শরতে একই পথে ফিরে আসে।
+  hi: |
+    ये हंस सर्दियाँ भारत में बिताते हैं और तिब्बत और मंगोलिया में बच्चे पालते हैं। बीच में हिमालय है, तो वे उसके ऊपर से उड़ते हैं।
+
+    वे अपने पंखों के दम पर चढ़ते हैं, ज़्यादातर रात में और तड़के, जब हवा ठंडी और घनी होती है। पतझड़ में वे इसी रास्ते से लौटते हैं।
+studies:
+  - title: "The trans-Himalayan flights of bar-headed geese (Hawkes and others, 2011)"
+    url: https://doi.org/10.1073/pnas.1017295108

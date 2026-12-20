@@ -1,0 +1,28 @@
+name: { en: "Arctic tern: from pole to pole", bn: "সুমেরু পানচিল: মেরু থেকে মেরু", hi: "आर्कटिक टर्न: ध्रुव से ध्रुव तक" }
+local_name: Sterna paradisaea
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[74, -20], [60, -35], [45, -35], [20, -22], [0, -15], [-25, 5], [-45, 10], [-65, 0]]
+      - [[-65, -35], [-45, -25], [-20, -15], [0, -30], [25, -45], [50, -38], [65, -32], [74, -20]]
+facts:
+  - label: { en: 'Distance', bn: 'দূরত্ব', hi: दूरी }
+    value: { en: 'about 71,000 km a year', bn: 'বছরে প্রায় ৭১,০০০ কিলোমিটার', hi: "साल में लगभग 71,000 किमी" }
+description:
+  en: |
+    Every year Arctic terns fly from Greenland to the seas around Antarctica, and back again. No other animal is known to travel so far.
+
+    Small devices on their legs showed that they do not take the shortest way. They follow the winds across the Atlantic, so their way back has the shape of an S.
+  bn: |
+    সুমেরু পানচিল প্রতিবছর গ্রিনল্যান্ড থেকে অ্যান্টার্কটিকার চারপাশের সাগরে উড়ে যায়, আবার ফিরে আসে। আর কোনো প্রাণী এত দূর যায় বলে জানা নেই।
+
+    পায়ে বাঁধা ছোট যন্ত্রে দেখা গেছে, তারা সবচেয়ে সোজা পথ ধরে না। আটলান্টিকের বাতাসের সঙ্গে চলে, তাই ফেরার পথটি ইংরেজি S অক্ষরের মতো।
+  hi: |
+    हर साल आर्कटिक टर्न ग्रीनलैंड से अंटार्कटिका के आसपास के समुद्रों तक उड़ते हैं और लौट आते हैं। इतनी दूर जाने वाला कोई और जानवर मालूम नहीं।
+
+    उनके पैरों में लगे छोटे यंत्रों से पता चला कि वे सबसे छोटा रास्ता नहीं लेते। वे अटलांटिक के ऊपर हवाओं के साथ चलते हैं, इसलिए लौटने का रास्ता S जैसा होता है।
+studies:
+  - title: "Tracking of Arctic terns reveals longest animal migration (Egevang and others, 2010)"
+    url: https://doi.org/10.1073/pnas.0909493107

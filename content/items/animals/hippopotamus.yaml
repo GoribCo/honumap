@@ -1,4 +1,4 @@
-name: { en: Hippopotamus, bn: জলহস্তী }
+name: { en: Hippopotamus, bn: জলহস্তী, hi: दरियाई घोड़ा }
 local_name: Hippopotamus amphibius
 group: large
 shape:
@@ -9,3 +9,5 @@ description:
     Hippos live in the rivers and lakes of Africa. They stay in the water during the day and come out at night to eat grass.
   bn: |
     জলহস্তী থাকে আফ্রিকার নদী ও হ্রদে। দিনে পানিতে থাকে, রাতে ঘাস খেতে ডাঙায় ওঠে।
+  hi: |
+    दरियाई घोड़े अफ़्रीका की नदियों और झीलों में रहते हैं। दिन में ये पानी में रहते हैं और रात को घास चरने बाहर आते हैं।

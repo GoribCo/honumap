@@ -1,4 +1,4 @@
-name: { en: Malayalam, bn: মালয়ালম }
+name: { en: Malayalam, bn: মালয়ালম, hi: मलयालम }
 local_name: മലയാളം
 group: south-asia
 shape:
@@ -9,3 +9,5 @@ description:
     Malayalam is the language of Kerala, on the south-western coast of India. It is closely related to Tamil.
   bn: |
     মালয়ালম ভারতের দক্ষিণ-পশ্চিম উপকূলের কেরালার ভাষা। তামিলের সঙ্গে এর নিকট সম্পর্ক আছে।
+  hi: |
+    मलयालम भारत के दक्षिण-पश्चिमी तट पर केरल की भाषा है। यह तमिल की क़रीबी रिश्तेदार है।

@@ -1,4 +1,4 @@
-name: { en: English, bn: ইংরেজি }
+name: { en: English, bn: ইংরেজি, hi: अंग्रेज़ी }
 local_name: English
 group: europe
 shape:
@@ -9,8 +9,8 @@ shape:
     official: [stan1293]
     detail: 5000 # metres; a higher number makes a smaller file
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 1.5 billion, bn: প্রায় ১৫০ কোটি }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 1.5 billion, bn: প্রায় ১৫০ কোটি, hi: लगभग 1.5 अरब }
 description:
   en: |
     English began in England and spread with the British Empire. Today most people who speak it learned it as a second language.
@@ -20,3 +20,7 @@ description:
     ইংরেজির শুরু ইংল্যান্ডে, পরে ব্রিটিশ সাম্রাজ্যের সঙ্গে ছড়িয়ে পড়ে। আজ যাঁরা ইংরেজি বলেন, তাঁদের বেশির ভাগই এটি দ্বিতীয় ভাষা হিসেবে শিখেছেন।
 
     গাঢ় এলাকায় ইংরেজি দৈনন্দিন জীবনের প্রধান ভাষা। হালকা এলাকার দেশগুলোতে ইংরেজি সরকারি ভাষা, যদিও বেশির ভাগ মানুষ ঘরে অন্য ভাষায় কথা বলেন।
+  hi: |
+    अंग्रेज़ी इंग्लैंड में शुरू हुई और ब्रिटिश साम्राज्य के साथ फैली। आज इसे बोलने वाले ज़्यादातर लोगों ने इसे दूसरी भाषा के रूप में सीखा है।
+
+    गहरे रंग में वे इलाके हैं जहाँ रोज़ के जीवन की मुख्य भाषा अंग्रेज़ी है। हल्का रंग वे देश दिखाता है जहाँ यह राजभाषा है, हालाँकि वहाँ ज़्यादातर लोग घर पर कुछ और बोलते हैं।

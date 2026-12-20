@@ -1,0 +1,27 @@
+name: { en: "Austronesian peoples: over the sea from Taiwan", bn: "অস্ট্রোনেশীয় জাতি: তাইওয়ান থেকে সাগরপথে", hi: "ऑस्ट्रोनेशियाई लोग: ताइवान से समुद्र पार" }
+group: people
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[23.5, 121], [15, 121], [5, 124], [-3, 122], [-5, 135], [-5, 150], [-12, 165], [-17, 178], [-14, 189], [-17.5, 210], [-27, 250.6]]
+      - [[-17.5, 210], [2, 205], [20, 204.5]]
+      - [[-17.5, 210], [-28, 192], [-38, 176]]
+      - [[-3, 122], [-3, 113], [0, 95], [2, 73], [-10, 55], [-18.5, 47]]
+description:
+  en: |
+    About 5,000 years ago farmers and sailors set out from Taiwan. Over many generations their descendants settled the Philippines, Indonesia and the islands of the Pacific as far as Hawaii, New Zealand and Easter Island.
+
+    Others crossed the Indian Ocean to Madagascar. That is why Malagasy, spoken beside Africa, is a relative of Malay and Hawaiian.
+  bn: |
+    প্রায় ৫ হাজার বছর আগে একদল কৃষক ও নাবিক তাইওয়ান থেকে যাত্রা করেন। বহু প্রজন্ম ধরে তাঁদের বংশধরেরা ফিলিপাইন, ইন্দোনেশিয়া ও প্রশান্ত মহাসাগরের দ্বীপগুলোতে বসতি গড়েন; হাওয়াই, নিউজিল্যান্ড ও ইস্টার দ্বীপ পর্যন্ত।
+
+    আরেক দল ভারত মহাসাগর পেরিয়ে মাদাগাস্কারে যান। তাই আফ্রিকার পাশের মালাগাসি ভাষা মালয় ও হাওয়াইয়ান ভাষার আত্মীয়।
+  hi: |
+    लगभग 5,000 साल पहले किसान और नाविक ताइवान से निकले। कई पीढ़ियों में उनके वंशज फ़िलीपींस, इंडोनेशिया और प्रशांत महासागर के द्वीपों पर बसे, हवाई, न्यूज़ीलैंड और ईस्टर द्वीप तक।
+
+    कुछ लोग हिंद महासागर पार करके मेडागास्कर पहुँचे। इसीलिए अफ़्रीका के बग़ल में बोली जाने वाली मालागासी, मलय और हवाईयन की रिश्तेदार है।
+studies:
+  - title: "Language Phylogenies Reveal Expansion Pulses and Pauses in Pacific Settlement (Gray and others, 2009)"
+    url: https://doi.org/10.1126/science.1166858
+search: ["Polynesians", "Hawaii", "Madagascar", "পলিনেশীয়"]

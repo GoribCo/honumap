@@ -1,4 +1,4 @@
-name: { en: Polish, bn: পোলিশ }
+name: { en: Polish, bn: পোলিশ, hi: पोलिश }
 local_name: Polski
 group: europe
 shape:
@@ -9,3 +9,5 @@ description:
     Polish is the language of Poland. It is a Slavic language like Russian, but it is written in Latin letters.
   bn: |
     পোলিশ পোল্যান্ডের ভাষা। রুশের মতো এটিও স্লাভীয় ভাষা, তবে লেখা হয় লাতিন হরফে।
+  hi: |
+    पोलिश पोलैंड की भाषा है। यह रूसी की तरह स्लाव भाषा है, पर लैटिन अक्षरों में लिखी जाती है।

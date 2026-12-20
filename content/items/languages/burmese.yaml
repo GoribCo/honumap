@@ -1,4 +1,4 @@
-name: { en: Burmese, bn: বর্মি }
+name: { en: Burmese, bn: বর্মি, hi: बर्मी }
 local_name: မြန်မာဘာသာ
 group: east-asia
 shape:
@@ -11,3 +11,5 @@ description:
     Burmese is the official language of Myanmar. Its round letters were suited to writing on palm leaves, which straight lines could split.
   bn: |
     বর্মি মিয়ানমারের সরকারি ভাষা। এর গোল গোল অক্ষর তালপাতায় লেখার উপযোগী ছিল, কারণ সোজা দাগে পাতা চিরে যেতে পারত।
+  hi: |
+    बर्मी म्यांमार की राजभाषा है। इसके गोल अक्षर ताड़ के पत्तों पर लिखने के लिए ठीक थे, क्योंकि सीधी लकीरों से पत्ते फट सकते थे।

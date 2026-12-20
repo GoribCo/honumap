@@ -1,14 +1,16 @@
-name: { en: Yoruba, bn: ইয়োরুবা }
+name: { en: Yoruba, bn: ইয়োরুবা, hi: योरूबा }
 local_name: Yorùbá
 group: africa
 shape:
   - tier: native
     atlas: [yoru1245]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 53 million, bn: প্রায় ৫ কোটি ৩০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 53 million, bn: প্রায় ৫ কোটি ৩০ লাখ, hi: लगभग 5.3 करोड़ }
 description:
   en: |
     Yoruba is spoken in the south-west of Nigeria and in Benin. The tone of a syllable changes the meaning of a word.
   bn: |
     ইয়োরুবা চলে নাইজেরিয়ার দক্ষিণ-পশ্চিমে এবং বেনিনে। সুর বদলালে শব্দের অর্থও বদলে যায়।
+  hi: |
+    योरूबा नाइजीरिया के दक्षिण-पश्चिम और बेनिन में बोली जाती है। सुर बदलने से शब्द का मतलब बदल जाता है।

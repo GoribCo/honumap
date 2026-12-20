@@ -1,0 +1,47 @@
+name: { en: Life in the Sundarbans, bn: সুন্দরবনের জীবন, hi: सुंदरबन का जीवन }
+intro:
+  en: The largest mangrove forest in the world, where land and sea take turns twice a day.
+  bn: পৃথিবীর সবচেয়ে বড় ম্যানগ্রোভ বন। দিনে দুবার এখানে ডাঙা আর সাগর জায়গা বদলায়।
+  hi: दुनिया का सबसे बड़ा मैंग्रोव जंगल, जहाँ ज़मीन और समुद्र दिन में दो बार अपनी बारी बदलते हैं।
+cover: bengal-tiger
+steps:
+  - title: { en: Where three rivers meet the sea, bn: যেখানে তিন নদী সাগরে মেশে, hi: जहाँ तीन नदियाँ समुद्र से मिलती हैं }
+    show: [loop-root-mangrove]
+    at: [21.9, 89.2]
+    zoom: 8
+    text:
+      en: The Ganges, the Brahmaputra and the Meghna carry mud from the Himalayas to this coast. Mangroves hold it together with their stilt roots. They can live in salt water, which kills most other trees.
+      bn: গঙ্গা, ব্রহ্মপুত্র ও মেঘনা হিমালয় থেকে পলি এনে এই উপকূলে ফেলে। শ্বাসমূল ও ঠেসমূল দিয়ে ম্যানগ্রোভ সেই পলি ধরে রাখে। নোনা পানিতে বেশির ভাগ গাছ মরে যায়, এরা বাঁচে।
+      hi: गंगा, ब्रह्मपुत्र और मेघना हिमालय की मिट्टी इस तट तक लाती हैं। मैंग्रोव अपनी खंभे जैसी जड़ों से उसे थामे रखते हैं। वे खारे पानी में जी सकते हैं, जिसमें ज़्यादातर दूसरे पेड़ मर जाते हैं।
+  - title: { en: Tigers that swim, bn: সাঁতারু বাঘ, hi: तैरने वाले बाघ }
+    show: [loop-root-mangrove, bengal-tiger]
+    at: [21.9, 89.2]
+    zoom: 7.5
+    text:
+      en: The Sundarbans are the only mangrove forest where tigers live. They swim from island to island, and they hunt deer and wild boar on the mudflats.
+      bn: ম্যানগ্রোভ বনের মধ্যে শুধু সুন্দরবনেই বাঘ থাকে। তারা সাঁতরে এক দ্বীপ থেকে আরেক দ্বীপে যায়, আর কাদাচরে হরিণ ও বুনো শূকর শিকার করে।
+      hi: सुंदरबन अकेला मैंग्रोव जंगल है जहाँ बाघ रहते हैं। वे एक द्वीप से दूसरे द्वीप तक तैरते हैं और कीचड़ भरे किनारों पर हिरन और जंगली सूअर का शिकार करते हैं।
+  - title: { en: The blind dolphin, bn: প্রায় অন্ধ শুশুক, hi: अंधी डॉल्फ़िन }
+    show: [ganges-river-dolphin]
+    at: [23.5, 89.5]
+    zoom: 6
+    text:
+      en: The river water is so full of mud that eyes are of little use. The Ganges river dolphin has almost lost its sight and finds fish by sound.
+      bn: নদীর পানি এত ঘোলা যে চোখ তেমন কাজে লাগে না। গাঙ্গেয় শুশুক প্রায় দেখতেই পায় না, শব্দ দিয়ে মাছ খুঁজে নেয়।
+      hi: नदी का पानी इतना मटमैला है कि आँखें ज़्यादा काम नहीं आतीं। गंगा डॉल्फ़िन की नज़र लगभग जा चुकी है, वह आवाज़ से मछली ढूँढती है।
+  - title: { en: The fish that comes from the sea, bn: সাগর থেকে আসা মাছ, hi: समुद्र से आने वाली मछली }
+    show: [hilsa-journey]
+    at: [22.4, 89.8]
+    zoom: 6.5
+    text:
+      en: In the monsoon hilsa swim up the rivers to lay their eggs. Thousands of fishing families wait for them, and so does every kitchen in Bengal.
+      bn: বর্ষায় ডিম পাড়তে ইলিশ নদী বেয়ে উজানে আসে। হাজারো জেলে পরিবার তার অপেক্ষায় থাকে, আর থাকে বাংলার প্রতিটি রান্নাঘর।
+      hi: मानसून में हिलसा अंडे देने नदियों में ऊपर आती है। मछुआरों के हज़ारों परिवार उसकी राह देखते हैं, और बंगाल की हर रसोई भी।
+  - title: { en: The people beside the forest, bn: বনের পাশের মানুষ, hi: जंगल के किनारे के लोग }
+    show: [bangla]
+    at: [22.8, 89.3]
+    zoom: 6.3
+    text:
+      en: Millions of people live along the edge of the forest. They fish, collect honey and farm behind earth walls. When a cyclone comes, the forest takes the first blow and protects them.
+      bn: বনের কিনারা ধরে লাখ লাখ মানুষের বাস। তাঁরা মাছ ধরেন, মধু সংগ্রহ করেন, মাটির বাঁধের আড়ালে চাষ করেন। ঘূর্ণিঝড় এলে প্রথম ধাক্কাটা বন নেয়, মানুষ বাঁচে।
+      hi: लाखों लोग जंगल के किनारे रहते हैं। वे मछली पकड़ते हैं, शहद जुटाते हैं और मिट्टी के बाँधों के पीछे खेती करते हैं। चक्रवात आता है तो पहली चोट जंगल झेलता है और उन्हें बचाता है।

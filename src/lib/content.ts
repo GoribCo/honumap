@@ -2,7 +2,7 @@ import type * as GeoJSON from 'geojson'
 import fs from 'fs'
 import path from 'path'
 import { parse } from 'yaml'
-import type { Bounds, Category, Dict, ItemPage, OwnAd, Page, Source, Text } from './types'
+import type { Bounds, Category, Dict, ItemPage, OwnAd, Page, Photo, Sound, Source, Text, Tour } from './types'
 import config from '@/config'
 
 // Every loader of content/. Runs at build time only.
@@ -19,10 +19,11 @@ const load = <T>(file: string): T => {
 }
 
 interface RawItem {
-  name: Text; local_name?: string; group?: string; draft?: boolean; description: Text; note?: Text; search?: string[]
-  shape: ({ tier: string; source?: string; gbif?: { taxon: number | number[] } } & Record<string, unknown>)[]
+  name: Text; local_name?: string; group?: string; at_risk?: string; draft?: boolean; description: Text; note?: Text; search?: string[]
+  shape: ({ tier: string; source?: string; gbif?: { taxon: number | number[] }; cliopatria?: { year: number } } & Record<string, unknown>)[]
   places?: { name: Text; at: [number, number] }[]
   facts?: { label: Text; value: Text }[]
+  studies?: { title: string; url: string }[]
 }
 interface RawSite { name: string; tagline: Text; description: Text; languages: Text; start: string[]; max_shown: number; email?: string }
 
@@ -40,7 +41,7 @@ export const getDict = (lang: string): Dict => Object.fromEntries(Object.entries
 
 const rawCategories = () => load<Record<string, { name: Text; cover?: string; groups?: Record<string, Text> }>>('categories.yaml')
 
-export const readShape = (id: string) => JSON.parse(fs.readFileSync(path.join(shapes, `${id}.geojson`), 'utf-8')) as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon, { tier: string }>
+export const readShape = (id: string) => JSON.parse(fs.readFileSync(path.join(shapes, `${id}.geojson`), 'utf-8')) as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon | GeoJSON.LineString, { tier: string; from?: number; to?: number }>
 
 const boundsCache = new Map<string, { at: number; b: Bounds }>()
 function boundsOf(id: string): Bounds {
@@ -49,10 +50,20 @@ function boundsOf(id: string): Bounds {
   if (known?.at === at) return known.b
   const b: Bounds = [180, 90, -180, -90]
   for (const f of readShape(id).features)
-    for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates)
-      for (const [x, y] of poly[0]) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y) }
+    for (const points of f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.type === 'Polygon' ? [f.geometry.coordinates[0]] : f.geometry.coordinates.map(p => p[0]))
+      for (const [x, y] of points) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y) }
   boundsCache.set(id, { at, b })
   return b
+}
+const yearsCache = new Map<string, ItemPage['years']>()
+/** The years of a shape whose borders change over time. */
+function yearsOf(id: string, start?: number): ItemPage['years'] {
+  if (start === undefined) return null
+  if (!yearsCache.has(id)) {
+    const parts = readShape(id).features.map(f => f.properties)
+    yearsCache.set(id, { from: Math.min(...parts.map(p => p.from!)), to: Math.max(...parts.map(p => p.to!)) - 1, start })
+  }
+  return yearsCache.get(id)!
 }
 
 const paragraphs = (s: string) => s.trim().split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' '))
@@ -60,6 +71,18 @@ const paragraphs = (s: string) => s.trim().split(/\n\s*\n/).map(p => p.replace(/
 export function getSources(): (Source & { id: string })[] {
   return Object.entries(load<Record<string, { name: string; url: string; license: string; license_url: string }>>('sources.yaml'))
     .map(([id, s]) => ({ id, name: s.name, url: s.url, license: s.license, licenseUrl: s.license_url }))
+}
+
+/** Written by scripts/fetch-photos.mjs. */
+function photoOf(id: string): Photo | null {
+  const p = load<Record<string, { author: string; license: string; license_url: string; page: string; width: number; height: number }>>('photos.yaml')[id]
+  return p ? { id, author: p.author, license: p.license, licenseUrl: p.license_url, page: p.page, width: p.width, height: p.height } : null
+}
+
+/** Written by hand and by scripts/fetch-sounds.mjs. */
+function soundOf(id: string, lang: string): Sound | null {
+  const s = load<Record<string, { says: string; means?: Text; author?: string; license: string; license_url: string; page: string }>>('sounds.yaml')[id]
+  return s?.author ? { id, says: s.says, means: tr(s.means, lang), author: s.author, license: s.license, licenseUrl: s.license_url, page: s.page } : null
 }
 
 const itemsCache = new Map<string, ItemPage[]>()
@@ -91,15 +114,20 @@ function readItems(lang: string): ItemPage[] {
         tiers: [...new Set(raw.shape.map(s => s.tier))],
         places: (raw.places ?? []).map(p => ({ name: tr(p.name, lang), at: p.at })),
         bounds: boundsOf(id),
+        years: yearsOf(id, raw.shape[0].cliopatria?.year),
         words: [...Object.values(raw.name), raw.local_name ?? '', ...(raw.search ?? [])].join(' '),
         url: `/${lang}/${category}/${id}/`,
+        photo: photoOf(id),
+        sound: soundOf(id, lang),
+        risk: raw.at_risk ? `risk.${category === 'languages' ? 'language.' : ''}${raw.at_risk}` : '',
         sources: raw.shape.flatMap(s => {
-          const key = s.source ?? ['atlas', 'official', 'gbif', 'regions', 'url', 'file'].find(k => k in s)
+          const key = s.source ?? ['atlas', 'official', 'gbif', 'regions', 'url', 'file', 'route', 'cliopatria'].find(k => k in s)
           const source = sources.find(x => x.id === key)
           if (!source) return []
           // The records themselves, so that everybody who made them can be found and credited
           return [s.gbif ? { ...source, url: `https://www.gbif.org/occurrence/search?${[s.gbif.taxon].flat().map(k => `taxon_key=${k}`).join('&')}&license=CC0_1_0&license=CC_BY_4_0` } : source]
-        }).filter((s, i, all) => all.findIndex(x => x.url === s.url) === i),
+        }).concat(raw.at_risk ? sources.filter(s => s.id === (category === 'languages' ? 'glottolog' : 'esa')) : []).filter((s, i, all) => all.findIndex(x => x.url === s.url) === i),
+        studies: raw.studies ?? [],
         date: fs.statSync(path.join(folder, f)).mtime.toISOString().slice(0, 10),
       }]
     }).sort((a, b) => a.name.localeCompare(b.name, lang))
@@ -116,7 +144,15 @@ export function getCategories(lang: string): Category[] {
   })).filter(c => c.count)
 }
 /** The small part of each item that the lists outside the map need. */
-export const getRows = (lang: string) => getItems(lang).map(({ id, category, group, name, localName, words, url }) => ({ id, category, group, name, localName, words, url }))
+export const getRows = (lang: string) => getItems(lang).map(({ id, category, group, name, localName, words, risk, url }) => ({ id, category, group, name, localName, words, risk, url }))
+
+/** The ready-made tours of content/tours/. */
+export function getTours(lang: string): Tour[] {
+  return fs.readdirSync(path.join(dir, 'tours')).filter(f => f.endsWith('.yaml')).map(f => {
+    const raw = load<{ name: Text; intro: Text; cover: string; steps: { title: Text; text: Text; show: string[]; at: [number, number]; zoom: number }[] }>(`tours/${f}`)
+    return { id: f.slice(0, -5), name: tr(raw.name, lang), intro: tr(raw.intro, lang), cover: raw.cover, steps: raw.steps.map(s => ({ ...s, title: tr(s.title, lang), text: tr(s.text, lang) })) }
+  })
+}
 
 export const adsOn = Boolean(config.ads.client)
 

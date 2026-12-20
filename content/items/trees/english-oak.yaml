@@ -1,4 +1,4 @@
-name: { en: English oak, bn: ইংলিশ ওক }
+name: { en: English oak, bn: ইংলিশ ওক, hi: बलूत (इंग्लिश ओक) }
 local_name: Quercus robur
 group: cool
 shape:
@@ -9,3 +9,5 @@ description:
     The English oak grows in most of Europe. It can live for many hundreds of years, and hundreds of kinds of insects live on it.
   bn: |
     ইংলিশ ওক জন্মায় ইউরোপের বেশির ভাগ জায়গায়। কয়েক শ বছর বাঁচতে পারে, আর এর ওপর নির্ভর করে শত শত প্রজাতির পোকা।
+  hi: |
+    यह बलूत यूरोप के ज़्यादातर हिस्सों में उगता है। यह कई सौ साल जी सकता है, और इस पर सैकड़ों तरह के कीड़े रहते हैं।

@@ -45,7 +45,7 @@ export default function SiteMenu({ siteName, home }: { siteName: string; home: s
   )
 
   const look = (href: string) => ({ 'aria-current': pathname === href ? 'page' as const : undefined, className: `flex min-h-11 items-center rounded-lg px-3 text-lg hover:bg-soft ${pathname === href ? 'bg-soft font-bold' : ''}` })
-  const links = [[`/${lang}/all/`, 'nav.browse'], [`/${lang}/about/`, 'nav.about'], [`/${lang}/sources/`, 'nav.sources'], [`/${lang}/privacy/`, 'nav.privacy']]
+  const links = [[`/${lang}/all/`, 'nav.browse'], [`/${lang}/tours/`, 'tour.title'], [`/${lang}/play/`, 'game.title'], [`/${lang}/about/`, 'nav.about'], [`/${lang}/sources/`, 'nav.sources'], [`/${lang}/privacy/`, 'nav.privacy']]
   return (
     <>
       <button type="button" className="icon-button max-lg:hidden" aria-label={t('nav.menu')} aria-haspopup="dialog" onClick={() => dialog.current?.showModal()}><Icon name="menu" size={22} /></button>

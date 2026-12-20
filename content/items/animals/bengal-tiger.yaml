@@ -1,13 +1,14 @@
-name: { en: Royal Bengal tiger, bn: রয়েল বেঙ্গল টাইগার }
+name: { en: Royal Bengal tiger, bn: রয়েল বেঙ্গল টাইগার, hi: रॉयल बंगाल टाइगर }
 local_name: Panthera tigris tigris
 group: cats
 search: [tiger, বাঘ, Sundarbans, সুন্দরবন]
 places:
-  - { name: { en: Sundarbans, bn: সুন্দরবন }, at: [21.95, 89.18] }
-  - { name: { en: Corbett National Park, bn: করবেট জাতীয় উদ্যান }, at: [29.53, 78.77] }
-  - { name: { en: Ranthambore National Park, bn: রণথম্ভোর জাতীয় উদ্যান }, at: [26.02, 76.5] }
-  - { name: { en: Chitwan National Park, bn: চিতওয়ান জাতীয় উদ্যান }, at: [27.5, 84.33] }
-  - { name: { en: Royal Manas National Park, bn: রয়্যাল মানস জাতীয় উদ্যান }, at: [26.8, 90.95] }
+  - { name: { en: Sundarbans, bn: সুন্দরবন, hi: सुंदरबन }, at: [21.95, 89.18] }
+  - { name: { en: Corbett National Park, bn: করবেট জাতীয় উদ্যান, hi: कॉर्बेट राष्ट्रीय उद्यान }, at: [29.53, 78.77] }
+  - { name: { en: Ranthambore National Park, bn: রণথম্ভোর জাতীয় উদ্যান, hi: रणथंभौर राष्ट्रीय उद्यान }, at: [26.02, 76.5] }
+  - { name: { en: Chitwan National Park, bn: চিতওয়ান জাতীয় উদ্যান, hi: चितवन राष्ट्रीय उद्यान }, at: [27.5, 84.33] }
+  - { name: { en: Royal Manas National Park, bn: রয়্যাল মানস জাতীয় উদ্যান, hi: रॉयल मानस राष्ट्रीय उद्यान }, at: [26.8, 90.95] }
+at_risk: endangered
 shape:
   - tier: sightings
     gbif: { taxon: 5219416, countries: [IN, BD, NP, BT], since: 1990, size: 4 }
@@ -20,3 +21,7 @@ description:
     বেঙ্গল টাইগার ভারত, বাংলাদেশ, নেপাল ও ভুটানে থাকে, সবচেয়ে বেশি ভারতে। বাংলাদেশ ও ভারতের ম্যানগ্রোভ বন সুন্দরবনে বাঘ সাঁতরে এক দ্বীপ থেকে আরেক দ্বীপে যায়।
 
     পিনগুলো বাঘের কয়েকটি পরিচিত এলাকা দেখায়। চিহ্নিত এলাকাগুলোর মাঝখানে অনেক জায়গায় কোনো বাঘ নেই।
+  hi: |
+    बंगाल टाइगर भारत, बांग्लादेश, नेपाल और भूटान में रहता है। सबसे ज़्यादा बाघ भारत में हैं। भारत और बांग्लादेश के साझे मैंग्रोव जंगल सुंदरबन में बाघ तैरकर एक द्वीप से दूसरे द्वीप जाते हैं।
+
+    पिन कुछ जाने-माने इलाके दिखाते हैं जहाँ बाघ रहते हैं। चिह्नित इलाकों के बीच अक्सर एक भी बाघ नहीं होता।

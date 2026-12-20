@@ -1,0 +1,18 @@
+name: { en: "British Empire", bn: "ব্রিটিশ সাম্রাজ্য", hi: ब्रिटिश साम्राज्य }
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "(British Empire)", step: 20, year: 1921, also: { name: Commonwealth of Australia, until: 1942 } }
+description:
+  en: |
+    After the First World War the British Empire covered almost a quarter of the land on Earth. It grew with trade, war and settlers, and it moved people across the oceans, many of them by force.
+
+    Bengal came under the East India Company after the battle of Plassey in 1757. India and Pakistan became independent in 1947, and most of the empire followed within twenty-five years. English is spoken around the world because of it.
+  bn: |
+    প্রথম বিশ্বযুদ্ধের পর পৃথিবীর স্থলভাগের প্রায় এক-চতুর্থাংশ ছিল ব্রিটিশ সাম্রাজ্যে। বাণিজ্য, যুদ্ধ ও বসতির মাধ্যমে এটি বাড়ে, আর মানুষকে সাগরের ওপারে নিয়ে যায়, অনেককেই জোর করে।
+
+    ১৭৫৭ সালে পলাশীর যুদ্ধের পর বাংলা চলে যায় ইস্ট ইন্ডিয়া কোম্পানির হাতে। ১৯৪৭ সালে ভারত ও পাকিস্তান স্বাধীন হয়, পরের পঁচিশ বছরে সাম্রাজ্যের বেশির ভাগই। ইংরেজি যে সারা দুনিয়ায় চলে, তার কারণ এটাই।
+  hi: |
+    पहले विश्व युद्ध के बाद ब्रिटिश साम्राज्य धरती की लगभग एक चौथाई ज़मीन पर फैला था। यह व्यापार, युद्ध और बसने वालों के साथ बढ़ा, और इसने लोगों को समुद्र पार पहुँचाया, उनमें से बहुतों को ज़बरदस्ती।
+
+    1757 में प्लासी की लड़ाई के बाद बंगाल ईस्ट इंडिया कंपनी के हाथ में आया। भारत और पाकिस्तान 1947 में आज़ाद हुए, और पच्चीस साल के भीतर साम्राज्य के ज़्यादातर देश भी। दुनिया भर में अंग्रेज़ी इसी वजह से बोली जाती है।

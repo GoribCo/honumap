@@ -24,3 +24,24 @@ awmc:
   url: https://github.com/AWMC/geodata
   license: ODbL 1.0
   license_url: https://opendatacommons.org/licenses/odbl/1-0/
+route:
+  name: Lines drawn for HonuMap after published studies
+  url: https://creativecommons.org/licenses/by/4.0/
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+cliopatria:
+  name: Cliopatria, borders of states from 3400 BCE until today (Seshat Global History Databank), made simpler for this map
+  url: https://github.com/Seshat-Global-History-Databank/cliopatria
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+# The two lists behind `at_risk:`
+glottolog:
+  name: Glottolog, how endangered a language is (Agglomerated Endangerment Status)
+  url: https://glottolog.org/langdoc/status
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+esa:
+  name: Endangered Species Act list of the US Fish & Wildlife Service, which also has many animals of other countries
+  url: https://ecos.fws.gov/ecp/
+  license: Public domain
+  license_url: https://www.usa.gov/government-copyright

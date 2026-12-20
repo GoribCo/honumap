@@ -1,0 +1,24 @@
+name: { en: "Evenki", bn: "ইভেঙ্কি", hi: एवेंकी }
+local_name: "Эвэды̄ турэ̄н"
+group: east-asia
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [even1259, 1583]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 15,000, most of them in China", bn: "প্রায় ১৫ হাজার, বেশির ভাগ চীনে", hi: "लगभग 15,000, ज़्यादातर चीन में" }
+description:
+  en: |
+    The Evenki are hunters and reindeer herders. Their small groups live in the forests of Siberia and northern China, over an area larger than India.
+
+    The word “shaman” comes from a language of this family. Many families have changed to Russian or Chinese.
+  bn: |
+    ইভেঙ্কিরা শিকারি ও বলগা হরিণের রাখাল। সাইবেরিয়া ও উত্তর চীনের বনে ভারতের চেয়ে বড় এলাকা জুড়ে তাঁদের ছোট ছোট দল থাকে।
+
+    “শামান” শব্দটি এই ভাষা পরিবার থেকেই এসেছে। অনেক পরিবার এখন রুশ বা চীনা ভাষায় কথা বলে।
+  hi: |
+    एवेंकी लोग शिकारी और रेनडियर पालने वाले हैं। इनके छोटे-छोटे समूह साइबेरिया और उत्तरी चीन के जंगलों में रहते हैं, भारत से भी बड़े इलाके में।
+
+    “शमन” शब्द इसी परिवार की एक भाषा से आया है। कई परिवार अब रूसी या चीनी बोलने लगे हैं।
+search: ["shaman", "শামান"]

@@ -1,12 +1,9 @@
-name: { en: Roman Empire, bn: রোমান সাম্রাজ্য }
-local_name: Imperium Romanum
+name: { en: "Roman Empire", bn: "রোমান সাম্রাজ্য", hi: रोमन साम्राज्य }
+local_name: "Imperium Romanum"
+group: west
 shape:
   - tier: historical
-    url: https://raw.githubusercontent.com/AWMC/geodata/master/Cultural-Data/political_shading/roman_empire_ce_117_extent/roman_empire_ce_117_extent.geojson
-    source: awmc
-facts:
-  - label: { en: Year shown, bn: মানচিত্রের সময় }
-    value: { en: 117 CE, bn: ১১৭ খ্রিষ্টাব্দ }
+    cliopatria: { name: "Roman Empire", step: 30, year: 117 }
 description:
   en: |
     The Roman Empire was at its largest in 117 CE, when the emperor Trajan died. It reached from Britain to Mesopotamia and surrounded the whole Mediterranean Sea.
@@ -16,3 +13,7 @@ description:
     ১১৭ খ্রিষ্টাব্দে সম্রাট ট্রাজানের মৃত্যুর সময় রোমান সাম্রাজ্য সবচেয়ে বড় ছিল। ব্রিটেন থেকে মেসোপটেমিয়া পর্যন্ত ছড়ানো এই সাম্রাজ্য পুরো ভূমধ্যসাগরকে ঘিরে ছিল।
 
     “রোমান” ছিল নাগরিকত্বের পরিচয়, কোনো এক জাতির নয়। সাম্রাজ্যের সব অংশেই রোমানরা থাকতেন এবং নানা ভাষায় কথা বলতেন।
+  hi: |
+    रोमन साम्राज्य 117 ईसवी में सबसे बड़ा था, जब सम्राट ट्राजन की मौत हुई। यह ब्रिटेन से मेसोपोटामिया तक फैला था और पूरे भूमध्य सागर को घेरे हुए था।
+
+    “रोमन” होना नागरिकता की बात थी, किसी एक क़ौम की नहीं: रोमन साम्राज्य के हर हिस्से में रहते थे और कई भाषाएँ बोलते थे।

@@ -2,9 +2,9 @@
 example:
   draft: true # remove this line to show the ad
   image: example.svg
-  title: { en: Your ad here, bn: আপনার বিজ্ঞাপন এখানে }
-  text: { en: One short sentence about what you offer., bn: কী দিচ্ছেন, এক ছোট বাক্যে। }
-  button: { en: Visit the shop, bn: দোকান দেখুন }
+  title: { en: Your ad here, bn: আপনার বিজ্ঞাপন এখানে, hi: आपका विज्ञापन यहाँ }
+  text: { en: One short sentence about what you offer., bn: 'কী দিচ্ছেন, এক ছোট বাক্যে।', hi: "आप क्या देते हैं, एक छोटे वाक्य में।" }
+  button: { en: Visit the shop, bn: দোকান দেখুন, hi: दुकान देखें }
   link: https://example.com/
   categories: [animals, birds] # optional: only beside these types
   from: 2026-12-20 # optional

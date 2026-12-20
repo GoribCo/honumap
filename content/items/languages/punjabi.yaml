@@ -1,4 +1,4 @@
-name: { en: Punjabi, bn: পাঞ্জাবি }
+name: { en: Punjabi, bn: পাঞ্জাবি, hi: पंजाबी }
 local_name: ਪੰਜਾਬੀ, پنجابی
 group: south-asia
 shape:
@@ -9,3 +9,5 @@ description:
     Punjabi is spoken in the Punjab, a region divided between Pakistan and India. In India it is written in Gurmukhi, in Pakistan in Shahmukhi, a Perso-Arabic script.
   bn: |
     পাঞ্জাবি চলে পাঞ্জাব অঞ্চলে, যা পাকিস্তান ও ভারতের মধ্যে ভাগ হয়ে আছে। ভারতে এটি লেখা হয় গুরুমুখী লিপিতে, পাকিস্তানে শাহমুখী নামের ফারসি-আরবি লিপিতে।
+  hi: |
+    पंजाबी पंजाब में बोली जाती है, जो पाकिस्तान और भारत के बीच बँटा हुआ है। भारत में यह गुरुमुखी में लिखी जाती है, पाकिस्तान में शाहमुखी में, जो फ़ारसी-अरबी लिपि है।

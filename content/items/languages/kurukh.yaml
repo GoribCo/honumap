@@ -1,0 +1,24 @@
+name: { en: "Kurukh (Oraon)", bn: "কুড়ুখ (ওরাওঁ)", hi: कुड़ुख़ (उराँव) }
+local_name: "कुँड़ुख़"
+group: south-asia
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [kuru1301, kuru1302]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 2 million", bn: "প্রায় ২০ লাখ", hi: लगभग 20 लाख }
+description:
+  en: |
+    The Oraon people speak Kurukh in Jharkhand, Chhattisgarh and West Bengal, and in the north of Bangladesh. It is a Dravidian language: its relatives, such as Tamil, live more than a thousand kilometres to the south.
+
+    Many young people change to Hindi, Sadri or Bangla. A script made for the language, Tolong Siki, is now taught in some schools.
+  bn: |
+    ঝাড়খণ্ড, ছত্তিশগড়, পশ্চিমবঙ্গ ও বাংলাদেশের উত্তরে ওরাওঁ জনগোষ্ঠী কুড়ুখ বলেন। এটি দ্রাবিড় ভাষা; তামিলের মতো আত্মীয়রা থাকে হাজার কিলোমিটারেরও বেশি দক্ষিণে।
+
+    তরুণদের অনেকে হিন্দি, সাদরি বা বাংলায় চলে যাচ্ছেন। ভাষাটির জন্য বানানো লিপি তোলোং সিকি এখন কিছু স্কুলে শেখানো হয়।
+  hi: |
+    उराँव लोग झारखंड, छत्तीसगढ़ और पश्चिम बंगाल में तथा बांग्लादेश के उत्तर में कुड़ुख़ बोलते हैं। यह द्रविड़ भाषा है: तमिल जैसी इसकी रिश्तेदार भाषाएँ हज़ार किलोमीटर से भी ज़्यादा दक्षिण में हैं।
+
+    बहुत-से युवा हिन्दी, सादरी या बांग्ला बोलने लगे हैं। इस भाषा के लिए बनी लिपि तोलोंग सिकी अब कुछ स्कूलों में सिखाई जाती है।
+search: ["Oraon", "ওঁরাও"]

@@ -4,11 +4,12 @@ import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import Icon from './Icon'
 import { useI18n } from './I18n'
+import { useFavourites } from '@/lib/favourites'
 import { search, searchIndex } from '@/lib/search'
 import type { Category, Item } from '@/lib/types'
 import { asset } from '@/lib/url'
 
-export type BrowseItem = Pick<Item, 'id' | 'category' | 'group' | 'name' | 'localName' | 'words' | 'url'>
+export type BrowseItem = Pick<Item, 'id' | 'category' | 'group' | 'name' | 'localName' | 'words' | 'risk' | 'url'>
 
 const picture = (id: string) => asset(`/picture/${id}.webp`)
 
@@ -35,8 +36,11 @@ export default function Browse({ items, categories, category }: { items: BrowseI
   const { t, lang } = useI18n()
   const [query, setQuery] = useState('')
   const [group, setGroup] = useState('')
+  const [risky, setRisky] = useState(false) // only what is at risk
   const index = useMemo(() => searchIndex(items), [items])
-  const found = useMemo(() => search(index, query), [index, query])
+  const found = useMemo(() => search(index, query).filter(i => !risky || i.risk), [index, query, risky])
+  const favourites = useFavourites()
+  const liked = category ? [] : items.filter(i => favourites.includes(i.id))
   const typed = !!query.trim()
   const label = category ? t('pick.searchIn', { name: category.name }) : t('pick.search')
   const nameOf = (i: BrowseItem) => (i.localName !== i.name ? i.localName : '')
@@ -50,6 +54,7 @@ export default function Browse({ items, categories, category }: { items: BrowseI
         {query && <button type="button" aria-label={t('pick.clear')} onClick={() => setQuery('')} className="absolute end-0 flex h-11 w-10 items-center justify-center"><Icon name="close" size={16} /></button>}
       </div>
 
+      {items.some(i => i.risk) && <button type="button" aria-pressed={risky} onClick={() => setRisky(r => !r)} className={`mb-4 flex min-h-10 items-center gap-2 rounded-full border px-4 ${risky ? 'border-bad bg-bad font-bold text-white' : 'border-line hover:bg-soft'}`}><Icon name="risk" size={18} />{t('risk.filter')} <span className={risky ? '' : 'text-dim'}>{items.filter(i => i.risk).length.toLocaleString(lang)}</span></button>}
       {category && category.groups.length > 1 && (
         <div className="-mx-4 mb-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">
           {[{ id: '', name: t('pick.all') }, ...category.groups].map(g => (
@@ -64,7 +69,8 @@ export default function Browse({ items, categories, category }: { items: BrowseI
           {g.name && <h2 className="mb-1 text-xl font-bold">{g.name} <span className="text-base font-normal text-dim">{g.items.length.toLocaleString(lang)}</span></h2>}
           <Rows items={g.items} under={nameOf} />
         </section>
-      )) : typed ? <Rows items={found} under={i => categories.find(c => c.id === i.category)!.name} /> : (
+      )) : typed || risky ? <Rows items={found} under={i => (risky ? t(i.risk) : categories.find(c => c.id === i.category)!.name)} /> : <>
+        {liked.length > 0 && <section className="mb-6"><h2 className="mb-1 text-xl font-bold">{t('favourite.list')}</h2><Rows items={liked} under={nameOf} /></section>}
         <ul className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
           {categories.map(c => (
             <li key={c.id}>
@@ -78,8 +84,8 @@ export default function Browse({ items, categories, category }: { items: BrowseI
             </li>
           ))}
         </ul>
-      )}
-      {(category ? !groups.length : typed && !found.length) && <p role="status" className="py-4"><strong className="block">{t('pick.none')}</strong></p>}
+      </>}
+      {(category ? !groups.length : (typed || risky) && !found.length) && <p role="status" className="py-4"><strong className="block">{t('pick.none')}</strong></p>}
     </>
   )
 }

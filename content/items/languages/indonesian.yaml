@@ -1,12 +1,12 @@
-name: { en: Indonesian, bn: ইন্দোনেশীয় }
+name: { en: Indonesian, bn: ইন্দোনেশীয়, hi: इंडोनेशियाई }
 local_name: Bahasa Indonesia
 group: east-asia
 shape:
   - tier: official
     official: [indo1316]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 255 million, bn: প্রায় ২৫ কোটি ৫০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 255 million, bn: প্রায় ২৫ কোটি ৫০ লাখ, hi: लगभग 25.5 करोड़ }
 description:
   en: |
     Indonesian is the shared language of Indonesia. It developed from Malay.
@@ -16,4 +16,8 @@ description:
     ইন্দোনেশীয় পুরো ইন্দোনেশিয়ার যোগাযোগের ভাষা। এর জন্ম মালয় ভাষা থেকে।
 
     জাভানি বা সুন্দানির মতো শত শত স্থানীয় ভাষার পাশাপাশি বেশির ভাগ মানুষ এটি দ্বিতীয় ভাষা হিসেবে শেখেন। তাই পুরো দেশে হালকা রঙ।
+  hi: |
+    इंडोनेशियाई पूरे इंडोनेशिया की साझी भाषा है। यह मलय से बनी है।
+
+    ज़्यादातर लोग इसे दूसरी भाषा के रूप में सीखते हैं, जावाई या सुंडाई जैसी सैकड़ों स्थानीय भाषाओं में से किसी एक के साथ। इसीलिए पूरा देश हल्के रंग में है।
 search: [Malay]

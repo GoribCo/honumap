@@ -1,0 +1,19 @@
+name: { en: "Pala Empire", bn: "পাল সাম্রাজ্য", hi: पाल साम्राज्य }
+group: south-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Pala Empire", step: 30, year: 827 }
+description:
+  en: |
+    The Palas ruled Bengal and Bihar for about four hundred years. The first of them, Gopala, is said to have been chosen by local leaders to end a time of chaos.
+
+    They were Buddhists and paid for great monasteries such as Somapura at Paharpur. Monks from their lands carried Buddhism to Tibet.
+  bn: |
+    পালরা প্রায় চার শ বছর বাংলা ও বিহার শাসন করেন। অরাজকতা থামাতে স্থানীয় নেতারাই নাকি প্রথম পাল রাজা গোপালকে বেছে নিয়েছিলেন।
+
+    তাঁরা ছিলেন বৌদ্ধ। পাহাড়পুরের সোমপুরের মতো বিশাল বিহার তাঁদের টাকায় গড়া। তাঁদের রাজ্যের ভিক্ষুরাই তিব্বতে বৌদ্ধ ধর্ম নিয়ে যান।
+  hi: |
+    पाल राजाओं ने लगभग चार सौ साल बंगाल और बिहार पर राज किया। कहा जाता है कि पहले पाल राजा गोपाल को स्थानीय मुखियाओं ने अराजकता ख़त्म करने के लिए चुना था।
+
+    वे बौद्ध थे और उन्होंने पहाड़पुर के सोमपुर जैसे बड़े विहार बनवाए। उनके इलाके के भिक्षु बौद्ध धर्म को तिब्बत ले गए।
+search: ["Paharpur", "পাহাড়পুর"]

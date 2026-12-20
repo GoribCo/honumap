@@ -1,4 +1,4 @@
-name: { en: Maasai, bn: মাসাই }
+name: { en: Maasai, bn: মাসাই, hi: मसाई }
 local_name: Ilmaasai
 group: africa
 shape:
@@ -9,3 +9,5 @@ description:
     The Maasai live in the savannas of southern Kenya and northern Tanzania. Cattle are at the centre of their life.
   bn: |
     মাসাইরা থাকেন দক্ষিণ কেনিয়া ও উত্তর তানজানিয়ার সাভানায়। গবাদিপশু তাঁদের জীবনের কেন্দ্রে।
+  hi: |
+    मसाई दक्षिणी केन्या और उत्तरी तंज़ानिया के सवाना में रहते हैं। उनके जीवन के केंद्र में मवेशी हैं।

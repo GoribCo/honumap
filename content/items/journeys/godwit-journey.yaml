@@ -1,0 +1,29 @@
+name: { en: "Bar-tailed godwit: across the Pacific without a stop", bn: "দাগিলেজ জৌরালি: না থেমে প্রশান্ত মহাসাগর পার", hi: "बार-टेल्ड गॉडविट: बिना रुके प्रशांत महासागर पार" }
+local_name: Limosa lapponica
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[60, 196], [40, 193], [15, 190], [-10, 185], [-28, 179], [-37, 175]]
+      - [[-37, 175], [-20, 162], [5, 145], [25, 130], [36, 124]]
+      - [[36, 124], [44, 140], [52, 160], [57, 178], [60, 196]]
+facts:
+  - label: { en: 'Longest flight in the study', bn: 'গবেষণায় দীর্ঘতম উড়ান', hi: अध्ययन की सबसे लंबी उड़ान }
+    value: { en: 'about 11,700 km without landing', bn: 'না নেমে প্রায় ১১,৭০০ কিলোমিটার', hi: "बिना उतरे लगभग 11,700 किमी" }
+description:
+  en: |
+    In autumn this wading bird flies from Alaska to New Zealand in one go. It does not eat, drink or land on the way.
+
+    In spring it goes back another way and rests on the mudflats of the Yellow Sea, between China and Korea.
+  bn: |
+    শরতে এই জলচর পাখি আলাস্কা থেকে একটানা উড়ে নিউজিল্যান্ডে যায়। পথে খায় না, পানি পান করে না, নামেও না।
+
+    বসন্তে ফেরে অন্য পথে, আর চীন ও কোরিয়ার মাঝের পীতসাগরের কাদাচরে বিশ্রাম নেয়।
+  hi: |
+    पतझड़ में यह पक्षी अलास्का से न्यूज़ीलैंड तक एक ही बार में उड़ जाता है। रास्ते में न खाता है, न पीता है, न उतरता है।
+
+    वसंत में यह दूसरे रास्ते से लौटता है और चीन और कोरिया के बीच पीले सागर के कीचड़ भरे मैदानों पर आराम करता है।
+studies:
+  - title: "Extreme endurance flights by landbirds crossing the Pacific Ocean (Gill and others, 2008)"
+    url: https://doi.org/10.1098/rspb.2008.1142

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Anek_Bangla, Baloo_Da_2 } from 'next/font/google'
+import { Anek_Bangla, Anek_Devanagari, Baloo_2, Baloo_Da_2 } from 'next/font/google'
 import '@/app/globals.css'
 import config from '@/config'
 import { adsOn, getDict, getLanguages, getSite } from '@/lib/content'
@@ -10,9 +10,11 @@ import JsonLd from './JsonLd'
 import ServiceWorker from './ServiceWorker'
 import ThemeProvider from './ThemeProvider'
 
-// Both families have Latin and Bangla letters. Browsers fetch the Bangla file only for pages with Bangla text
+// Latin and Bangla letters, and the same two families for Devanagari (Hindi). Browsers fetch the file of a script only for pages that use it
 const text = Anek_Bangla({ subsets: ['latin'], variable: '--font-text', display: 'swap' })
 const title = Baloo_Da_2({ subsets: ['latin'], weight: ['700'], variable: '--font-title', display: 'swap' })
+const textHi = Anek_Devanagari({ subsets: ['latin'], variable: '--font-text-hi', display: 'swap', preload: false })
+const titleHi = Baloo_2({ subsets: ['latin'], weight: ['700'], variable: '--font-title-hi', display: 'swap', preload: false })
 
 export function rootMetadata(lang: string): Metadata {
   const site = getSite(lang)
@@ -54,7 +56,7 @@ export default function Document({ lang, children }: { lang: string; children: R
         <script dangerouslySetInnerHTML={{ __html: `addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installPrompt=e;dispatchEvent(new Event('installchange'))});addEventListener('appinstalled',function(){window.installPrompt=null;dispatchEvent(new Event('installchange'))})` }} />
         <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': absUrl('/#site'), name: site.name, url: absUrl('/'), description: site.description, inLanguage: getLanguages().map(l => l.code) }} />
       </head>
-      <body className={`${text.variable} ${title.variable} min-h-dvh bg-page font-sans text-ink antialiased`}>
+      <body className={`${text.variable} ${title.variable} ${textHi.variable} ${titleHi.variable} min-h-dvh bg-page font-sans text-ink antialiased`}>
         <ThemeProvider><I18nProvider lang={lang} dict={getDict(lang)} languages={getLanguages()}>{children}<BottomBar home={homeOf(lang)} /></I18nProvider></ThemeProvider>
         <ServiceWorker />
       </body>

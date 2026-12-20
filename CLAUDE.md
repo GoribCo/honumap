@@ -1,10 +1,10 @@
 # HonuMap
 
-World map of languages, peoples, animals, birds, fish and trees. Static Next.js export, YAML content, GitHub Pages. No server or database. "Honuman" is a joke about the maker and the langur, never about the god Hanuman. `README.md` has the content format, shapes, deployment and ads.
+World map of languages, peoples, history, journeys, animals, birds, fish and trees. Static Next.js export, YAML content, GitHub Pages. No server or database. "Honuman" is a joke about the maker and the langur, never about the god Hanuman; in Hindi write लंगूर. `README.md` has the content format, shapes, deployment and ads.
 
 ## Rules
 
-- Everything an editor may change is in `content/`. Every text exists in all site languages (en, bn). Add a rule to `scripts/check-content.mjs` when a new content mistake becomes possible.
+- Everything an editor may change is in `content/`. Every text exists in all site languages (en, bn, hi). Add a rule to `scripts/check-content.mjs` when a new content mistake becomes possible.
 - Data only from sources that allow commercial use. Name each in `sources.yaml`. Say on the page when an area is a stand-in or has gaps.
 - Nothing over the map but the controls: no Google ads there.
 - Anything new that is stored in the browser or sent to another service goes on the Privacy page in every language.
@@ -19,5 +19,7 @@ World map of languages, peoples, animals, birds, fish and trees. Static Next.js 
 - `src/sw/sw.js` (served by `app/sw.js/route.ts`) makes the site work offline, in the production build only. A new kind of file in `public/` or a new outside address needs a line in its `cacheFor`.
 - `--bar` in `globals.css` is the height of the bottom bar (0 on big screens). Anything fixed to the bottom counts it in.
 - Place names on the map are in English on purpose: MapLibre may not join Bangla letters correctly. Check that before changing it.
+- Shapes whose borders change have features with `from` and `to` (not included). `item.years` is set for them, `WorldMap` filters by `year`, pictures show `years.start`.
+- `content/photos.yaml` and most of `content/sounds.yaml` are written by scripts that run for minutes: do not edit them while one runs.
 - `lib/mapImage.ts` draws the pictures for item pages and shared links with HarfBuzz and sharp.
 - Colours are tokens in `globals.css`; no `dark:` classes. Component classes are in `@layer components`.

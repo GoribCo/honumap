@@ -1,0 +1,24 @@
+name: { en: "Mapudungun", bn: "মাপুদুনগুন", hi: मापुदुंगुन }
+local_name: "Mapudungun"
+group: americas
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [mapu1245]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "some 200,000", bn: "প্রায় ২ লাখ", hi: क़रीब 2 लाख }
+description:
+  en: |
+    The Mapuche of Chile and Argentina speak Mapudungun, the language of the land. They stopped the Incas, and the Spanish could not defeat them for three hundred years.
+
+    In the cities many families have changed to Spanish, but young musicians now sing and rap in Mapudungun.
+  bn: |
+    চিলি ও আর্জেন্টিনার মাপুচে জনগোষ্ঠী বলেন মাপুদুনগুন, মানে মাটির ভাষা। তাঁরা ইনকাদের থামিয়ে দিয়েছিলেন, স্প্যানিশরাও তিন শ বছর তাঁদের হারাতে পারেনি।
+
+    শহরে অনেক পরিবার স্প্যানিশে চলে গেছে, তবে তরুণ শিল্পীরা এখন মাপুদুনগুনে গান ও র‍্যাপ করেন।
+  hi: |
+    चिली और अर्जेंटीना के मापुचे लोग मापुदुंगुन बोलते हैं, यानी धरती की भाषा। उन्होंने इंका लोगों को रोक दिया था, और स्पेनी तीन सौ साल तक उन्हें हरा नहीं पाए।
+
+    शहरों में कई परिवार स्पेनी बोलने लगे हैं, पर युवा कलाकार अब मापुदुंगुन में गाते और रैप करते हैं।
+search: ["Mapuche", "মাপুচে"]

@@ -1,4 +1,4 @@
-name: { en: Spanish, bn: স্প্যানিশ }
+name: { en: Spanish, bn: স্প্যানিশ, hi: स्पेनी }
 local_name: Español
 group: europe
 shape:
@@ -9,8 +9,8 @@ shape:
     official: [stan1288]
     detail: 5000 # metres; a higher number makes a smaller file
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 561 million, bn: প্রায় ৫৬ কোটি ১০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 561 million, bn: প্রায় ৫৬ কোটি ১০ লাখ, hi: लगभग 56.1 करोड़ }
 description:
   en: |
     Spanish comes from Spain and became the main language of most of Latin America after the Spanish conquest.
@@ -20,4 +20,8 @@ description:
     স্প্যানিশের জন্ম স্পেনে। স্পেনীয় বিজয়ের পর এটি লাতিন আমেরিকার বেশির ভাগ দেশের প্রধান ভাষা হয়।
 
     এই এলাকার ভেতরে কেচুয়া, গুয়ারানি ও নাহুয়াতলের মতো আদিবাসী ভাষা এখনো চলে।
+  hi: |
+    स्पेनी स्पेन से आई और स्पेन की जीत के बाद लैटिन अमेरिका के ज़्यादातर हिस्से की मुख्य भाषा बन गई।
+
+    इस इलाके के भीतर केचुआ, गुआरानी और नाहुआत्ल जैसी मूल निवासियों की भाषाएँ आज भी बोली जाती हैं।
 search: [Castilian, Español]

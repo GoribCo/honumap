@@ -1,51 +1,74 @@
-title: { en: Privacy, bn: গোপনীয়তা }
+title: { en: Privacy, bn: গোপনীয়তা, hi: निजता }
 description:
   en: What HonuMap stores and which other services it uses.
   bn: হনুম্যাপ কী জমা রাখে এবং অন্য কোন সেবা ব্যবহার করে।
+  hi: HonuMap क्या जमा रखता है और कौन-सी दूसरी सेवाएँ इस्तेमाल करता है।
 sections:
   - text:
       en: |
         HonuMap has no accounts and no visitor statistics.
       bn: |
         হনুম্যাপে কোনো অ্যাকাউন্ট নেই, দর্শকের কোনো পরিসংখ্যানও রাখা হয় না।
-  - heading: { en: In your browser, bn: আপনার ব্রাউজারে }
+      hi: |
+        HonuMap में न कोई खाता है, न आने वालों के आँकड़े रखे जाते हैं।
+  - heading: { en: In your browser, bn: আপনার ব্রাউজারে, hi: आपके ब्राउज़र में }
     text:
       en: |
-        Your choice of colours and of the flat map or the globe is stored in your own browser. It is not sent to anybody. What was last on the map is kept until you close the tab.
+        Your choice of colours and of the flat map or the globe is stored in your own browser. Your favourites and your result in today's game are stored there too. Nothing of this is sent to anybody. What was last on the map is kept until you close the tab.
 
-        So that the site also opens without internet, your browser keeps its pages and the items and parts of the map that you have looked at. You can remove all of this in your browser by deleting the data of this site.
+        So that the site also opens without internet, your browser keeps its pages and the items, photos, recordings and parts of the map that you have looked at. You can remove all of this in your browser by deleting the data of this site.
 
         If you press “Show my place”, your browser asks for permission first. Your position is used only to move the map on your device.
       bn: |
-        আপনার পছন্দের রং এবং সমতল মানচিত্র বা গোলকের পছন্দ আপনার নিজের ব্রাউজারে জমা থাকে। কাউকে পাঠানো হয় না। মানচিত্রে শেষে কী ছিল, তা ট্যাব বন্ধ করা পর্যন্ত মনে রাখা হয়।
+        আপনার পছন্দের রং এবং সমতল মানচিত্র বা গোলকের পছন্দ আপনার নিজের ব্রাউজারে জমা থাকে। আপনার প্রিয় তালিকা ও আজকের খেলার ফলও সেখানেই থাকে। এর কিছুই কাউকে পাঠানো হয় না। মানচিত্রে শেষে কী ছিল, তা ট্যাব বন্ধ করা পর্যন্ত মনে রাখা হয়।
 
-        ইন্টারনেট ছাড়াও যেন সাইটটি খোলে, সে জন্য আপনার ব্রাউজার সাইটের পাতা এবং আপনি যেসব বিষয় ও মানচিত্রের অংশ দেখেছেন, সেগুলো জমা রাখে। ব্রাউজারে এই সাইটের তথ্য মুছে দিলে সবই মুছে যাবে।
+        ইন্টারনেট ছাড়াও যেন সাইটটি খোলে, সে জন্য আপনার ব্রাউজার সাইটের পাতা এবং আপনি যেসব বিষয়, ছবি, রেকর্ডিং ও মানচিত্রের অংশ দেখেছেন, সেগুলো জমা রাখে। ব্রাউজারে এই সাইটের তথ্য মুছে দিলে সবই মুছে যাবে।
 
         “আমার অবস্থান দেখান” চাপলে ব্রাউজার আগে অনুমতি চায়। আপনার অবস্থান শুধু আপনার ডিভাইসে মানচিত্র সরাতে কাজে লাগে।
-  - heading: { en: Other services, bn: অন্য সেবা }
+      hi: |
+        रंगों की और सपाट नक्शे या ग्लोब की आपकी पसंद आपके अपने ब्राउज़र में रहती है। आपकी पसंदीदा सूची और आज के खेल का नतीजा भी वहीं रहता है। इसमें से कुछ भी किसी को नहीं भेजा जाता। नक्शे पर आख़िर में क्या था, यह टैब बंद करने तक याद रहता है।
+
+        साइट बिना इंटरनेट के भी खुले, इसके लिए आपका ब्राउज़र साइट के पन्ने और वे चीज़ें, तस्वीरें, रिकॉर्डिंग और नक्शे के हिस्से रखता है जो आपने देखे हैं। ब्राउज़र में इस साइट का डेटा मिटाकर आप यह सब हटा सकते हैं।
+
+        “मेरी जगह दिखाएँ” दबाने पर ब्राउज़र पहले इजाज़त माँगता है। आपकी जगह सिर्फ़ आपके डिवाइस पर नक्शा खिसकाने के काम आती है।
+  - heading: { en: Other services, bn: অন্য সেবা, hi: दूसरी सेवाएँ }
     text:
       en: |
-        The site is served by GitHub Pages and the base map by OpenFreeMap. As with every website, they receive your IP address and which files your browser asks for.
+        The site is served by GitHub Pages and the base map by OpenFreeMap. As with every website, they receive your IP address and which files your browser asks for. The photos and recordings are stored on this site itself.
+
+        Another website can show a map of HonuMap inside its own page. Such a map works in the same way, and the rules of the other website apply as well.
       bn: |
-        সাইটটি চলে গিটহাব পেজেসে, মূল মানচিত্র আসে ওপেনফ্রিম্যাপ থেকে। যেকোনো ওয়েবসাইটের মতো তারা আপনার আইপি ঠিকানা এবং ব্রাউজার কোন ফাইল চাইছে, তা পায়।
-  - heading: { en: Ads, bn: বিজ্ঞাপন }
+        সাইটটি চলে গিটহাব পেজেসে, মূল মানচিত্র আসে ওপেনফ্রিম্যাপ থেকে। যেকোনো ওয়েবসাইটের মতো তারা আপনার আইপি ঠিকানা এবং ব্রাউজার কোন ফাইল চাইছে, তা পায়। ছবি ও রেকর্ডিংগুলো এই সাইটেই রাখা আছে।
+
+        অন্য কোনো ওয়েবসাইট নিজের পাতার ভেতরে হনুম্যাপের মানচিত্র দেখাতে পারে। সেটিও একইভাবে চলে, সঙ্গে ওই ওয়েবসাইটের নিয়মও খাটে।
+      hi: |
+        साइट GitHub Pages पर चलती है और मूल नक्शा OpenFreeMap से आता है। हर वेबसाइट की तरह उन्हें आपका आईपी पता और यह जानकारी मिलती है कि आपका ब्राउज़र कौन-सी फ़ाइलें माँग रहा है। तस्वीरें और रिकॉर्डिंग इसी साइट पर रखी हैं।
+
+        कोई दूसरी वेबसाइट अपने पन्ने के भीतर HonuMap का नक्शा दिखा सकती है। ऐसा नक्शा इसी तरह काम करता है, और उस वेबसाइट के नियम भी लागू होते हैं।
+  - heading: { en: Ads, bn: বিজ্ঞাপন, hi: विज्ञापन }
     when: no-ads
     text:
       en: |
         There are no ads on this site.
       bn: |
         এই সাইটে কোনো বিজ্ঞাপন নেই।
-  - heading: { en: Our own ads, bn: আমাদের নিজস্ব বিজ্ঞাপন }
+      hi: |
+        इस साइट पर कोई विज्ञापन नहीं है।
+  - heading: { en: Our own ads, bn: আমাদের নিজস্ব বিজ্ঞাপন, hi: हमारे अपने विज्ञापन }
     when: own-ads
     text:
       en: |
         Some pages show ads that we place ourselves. They are plain pictures with a link and do not track you. After a click, the rules of the other website apply.
       bn: |
         কিছু পাতায় আমাদের নিজেদের বসানো বিজ্ঞাপন আছে। এগুলো শুধু ছবি আর লিংক, আপনাকে অনুসরণ করে না। ক্লিক করার পর অন্য ওয়েবসাইটের নিয়ম চলবে।
-  - heading: { en: Google ads, bn: গুগল বিজ্ঞাপন }
+      hi: |
+        कुछ पन्नों पर ऐसे विज्ञापन हैं जो हम ख़ुद लगाते हैं। वे लिंक वाली सादी तस्वीरें हैं और आप पर नज़र नहीं रखते। क्लिक करने के बाद दूसरी वेबसाइट के नियम लागू होते हैं।
+  - heading: { en: Google ads, bn: গুগল বিজ্ঞাপন, hi: Google के विज्ञापन }
     when: google-ads
     text:
       en: |
         Google and its partners show ads on this site. They use cookies to choose and measure ads, also from your earlier visits to this and other websites. You can switch off personalised ads in the [Google Ads Settings](https://adssettings.google.com). Read [how Google uses data](https://policies.google.com/technologies/partner-sites).
       bn: |
         এই সাইটে গুগল ও তার সহযোগীরা বিজ্ঞাপন দেখায়। বিজ্ঞাপন বাছাই ও পরিমাপের জন্য তারা কুকি ব্যবহার করে, এই সাইট ও অন্য সাইটে আপনার আগের যাওয়া-আসা থেকেও। [গুগল বিজ্ঞাপন সেটিংসে](https://adssettings.google.com) ব্যক্তিগত পছন্দভিত্তিক বিজ্ঞাপন বন্ধ করা যায়। পড়ুন [গুগল কীভাবে তথ্য ব্যবহার করে](https://policies.google.com/technologies/partner-sites)।
+      hi: |
+        इस साइट पर Google और उसके साझेदार विज्ञापन दिखाते हैं। विज्ञापन चुनने और मापने के लिए वे कुकी इस्तेमाल करते हैं, इस और दूसरी वेबसाइटों पर आपके पिछले दौरों से भी। निजी पसंद वाले विज्ञापन आप [Google विज्ञापन सेटिंग](https://adssettings.google.com) में बंद कर सकते हैं। पढ़ें कि [Google डेटा कैसे इस्तेमाल करता है](https://policies.google.com/technologies/partner-sites)।

@@ -1,0 +1,18 @@
+name: { en: "Umayyad Caliphate", bn: "উমাইয়া খিলাফত", hi: उमय्यद ख़िलाफ़त }
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "Umayyad Caliphate", step: 10, year: 735 }
+description:
+  en: |
+    Within a hundred years after the death of the Prophet Muhammad, the Umayyads in Damascus ruled from Spain to the Indus.
+
+    Arabic became the language of government, and with time the mother tongue of many of the lands between Iraq and Morocco. Put Arabic on the map as well to compare.
+  bn: |
+    নবী মুহাম্মদের (সা.) মৃত্যুর এক শ বছরের মধ্যে দামেস্কের উমাইয়ারা স্পেন থেকে সিন্ধু পর্যন্ত শাসন করতেন।
+
+    আরবি হয় শাসনের ভাষা, আর ধীরে ধীরে ইরাক থেকে মরক্কো পর্যন্ত বহু দেশের মাতৃভাষা। তুলনা করতে আরবিকেও মানচিত্রে রাখুন।
+  hi: |
+    पैग़ंबर मुहम्मद की मृत्यु के सौ साल के भीतर दमिश्क़ के उमय्यद स्पेन से सिंधु तक राज करते थे।
+
+    अरबी सरकार की भाषा बनी, और समय के साथ इराक से मोरक्को तक के कई इलाकों की मातृभाषा। तुलना के लिए अरबी को भी नक्शे पर रखें।

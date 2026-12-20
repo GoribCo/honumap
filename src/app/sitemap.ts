@@ -8,7 +8,7 @@ export const dynamic = 'force-static'
 /** Every page in every language, each with its translations. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const codes = getLanguages().map(l => l.code)
-  const pages = ['all', ...PAGES, ...getCategories(defaultLang()).map(c => c.id), ...getItems(defaultLang()).map(i => `${i.category}/${i.id}`)]
+  const pages = ['all', 'play', 'tours', ...PAGES, ...getCategories(defaultLang()).map(c => c.id), ...getItems(defaultLang()).map(i => `${i.category}/${i.id}`)]
   return [homeOf, ...pages.map(p => (l: string) => `/${l}/${p}/`)].flatMap(path => {
     const languages = Object.fromEntries(codes.map(c => [c, absUrl(path(c))]))
     return codes.map(c => ({ url: absUrl(path(c)), alternates: { languages } }))

@@ -5,6 +5,7 @@
 // Large source files are downloaded once into .data/ (not in git). See README → Shapes.
 import fs from 'fs'
 import path from 'path'
+import { execFileSync } from 'child_process'
 import mapshaper from 'mapshaper'
 import { cellToBoundary, cellsToMultiPolygon, latLngToCell } from 'h3-js'
 import { VectorTile } from '@mapbox/vector-tile'
@@ -71,6 +72,19 @@ const read = {
     return list
   },
   async url(url) { return JSON.parse(await cached(url)).features },
+  /** Lines of a journey through the points of the item, as soft curves. East of 180° the numbers go on: 190, 200, … */
+  async route(lines) {
+    return lines.map(points => {
+      const p = points.map(([lat, lng]) => [lng, lat])
+      const at = i => p[Math.max(0, Math.min(p.length - 1, i))]
+      const out = []
+      for (let i = 0; i < p.length - 1; i++) for (let s = 0; s < 12; s++) { // Catmull-Rom
+        const t = s / 12, [a, b, c, d] = [at(i - 1), at(i), at(i + 1), at(i + 2)]
+        out.push([0, 1].map(k => +(0.5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t ** 3)).toFixed(3)))
+      }
+      return { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [...out, at(p.length - 1)] } }
+    })
+  },
   async file(name) {
     const json = JSON.parse(fs.readFileSync(path.join(contentDir, 'shapes', name), 'utf-8'))
     return json.features ?? [{ type: 'Feature', properties: {}, geometry: json.geometry ?? json }]
@@ -115,7 +129,49 @@ const read = {
 
 const collection = list => JSON.stringify({ type: 'FeatureCollection', features: list.map(f => ({ type: 'Feature', properties: {}, geometry: f.geometry })) })
 
+/**
+ * The borders of one state in steps of some years. Each feature is true `from` a year and until before the year `to`.
+ * `also` adds a part that Cliopatria lists as a state of its own, before the year `until`.
+ */
+async function buildTimes(item, { name, step, year, also, detail = 4000 }) {
+  const file = path.join(root, '.data/cliopatria/cliopatria.geojson')
+  if (!fs.existsSync(file)) {
+    console.log('  downloading Cliopatria')
+    fs.mkdirSync(path.dirname(file), { recursive: true })
+    fs.writeFileSync(`${file}.zip`, await get('https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/main/cliopatria.geojson.zip'))
+    execFileSync('unzip', ['-oq', `${file}.zip`, '-d', path.dirname(file)])
+  }
+  loaded.cliopatria ??= JSON.parse(fs.readFileSync(file, 'utf-8')).features
+  const rows = loaded.cliopatria.filter(f => f.properties.Name === name)
+  if (!rows.length) throw new Error(`Cliopatria has no state named "${name}"`)
+  const first = Math.min(...rows.map(r => r.properties.FromYear)), last = Math.max(...rows.map(r => r.properties.ToYear))
+  const times = [...new Set([first, year, ...Array.from({ length: Math.ceil((last - first) / step) }, (_, i) => first + (i + 1) * step)])].filter(t => t <= last).sort((a, b) => a - b)
+  const features = []
+  times.forEach((t, i) => {
+    const row = rows.find(r => r.properties.FromYear <= t && r.properties.ToYear >= t)
+    const to = times[i + 1] ?? last + 1
+    if (!row) return
+    const more = also && t < also.until && loaded.cliopatria.find(r => r.properties.Name === also.name && r.properties.FromYear <= t && r.properties.ToYear >= t)
+    if (features.at(-1)?.row === row && features.at(-1).to === t && features.at(-1).more === more) features.at(-1).to = to
+    else features.push({ row, more, from: t, to })
+  })
+  const input = {}
+  features.forEach((f, i) => { input[`t${i}.json`] = collection([f.row, f.more].filter(Boolean)) })
+  const steps = features.map((f, i) => `-i t${i}.json name=t${i} -simplify interval=${detail} keep-shapes -clean -dissolve2 -each 'tier="${item.data.shape[0].tier}", from=${f.from}, to=${f.to}'`).join(' ')
+  const out = await mapshaper.applyCommands(`${steps} -merge-layers target=${features.map((_, i) => `t${i}`).join(',')} force -o out.json format=geojson precision=0.01`, input)
+  const text = String(out['out.json'])
+  fs.writeFileSync(path.join(shapesDir, `${item.id}.geojson`), text)
+  return Math.round(text.length / 1024)
+}
+
 async function build(item) {
+  if (item.data.shape[0].cliopatria) return buildTimes(item, item.data.shape[0].cliopatria)
+  if (item.data.shape[0].route) {
+    const features = (await read.route(item.data.shape[0].route)).map(f => ({ ...f, properties: { tier: item.data.shape[0].tier } }))
+    const text = JSON.stringify({ type: 'FeatureCollection', features })
+    fs.writeFileSync(path.join(shapesDir, `${item.id}.geojson`), text)
+    return Math.round(text.length / 1024)
+  }
   const input = {}
   const layers = []
   for (const [i, part] of item.data.shape.entries()) {

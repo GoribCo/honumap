@@ -1,4 +1,4 @@
-name: { en: Mandarin Chinese, bn: ম্যান্ডারিন চীনা }
+name: { en: Mandarin Chinese, bn: ম্যান্ডারিন চীনা, hi: मंदारिन चीनी }
 local_name: 普通话
 group: east-asia
 shape:
@@ -7,8 +7,8 @@ shape:
   - tier: official
     official: [mand1415]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 1.2 billion, bn: প্রায় ১২০ কোটি }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 1.2 billion, bn: প্রায় ১২০ কোটি, hi: लगभग 1.2 अरब }
 description:
   en: |
     Mandarin is the language with the most native speakers in the world. Its dialects cover the north and the south-west of China.
@@ -18,4 +18,8 @@ description:
     পৃথিবীতে সবচেয়ে বেশি মানুষের মাতৃভাষা ম্যান্ডারিন। এর উপভাষাগুলো চীনের উত্তর ও দক্ষিণ-পশ্চিমে চলে।
 
     দক্ষিণ-পূর্বে ক্যান্টনিজ (ইউয়ে), উ ও হাক্কার মতো অন্য চীনা ভাষা চলে। মান ম্যান্ডারিন পুরো দেশের সরকারি ভাষা, হালকা রঙে সেটাই দেখানো হয়েছে।
+  hi: |
+    दुनिया में सबसे ज़्यादा लोगों की मातृभाषा मंदारिन है। इसकी बोलियाँ चीन के उत्तर और दक्षिण-पश्चिम में फैली हैं।
+
+    दक्षिण-पूर्व में दूसरी चीनी भाषाएँ बोली जाती हैं, जैसे कैंटोनीज़ (यूए), वू और हक्का। मानक मंदारिन पूरे देश की राजभाषा है, जिसे हल्का रंग दिखाता है।
 search: [China, Putonghua, 中文]

@@ -1,14 +1,16 @@
-name: { en: Japanese, bn: জাপানি }
+name: { en: Japanese, bn: জাপানি, hi: जापानी }
 local_name: 日本語
 group: east-asia
 shape:
   - tier: native
     atlas: [nucl1643]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 126 million, bn: প্রায় ১২ কোটি ৬০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 126 million, bn: প্রায় ১২ কোটি ৬০ লাখ, hi: लगभग 12.6 करोड़ }
 description:
   en: |
     Japanese is spoken in Japan. It is written with Chinese characters together with two scripts of its own, hiragana and katakana.
   bn: |
     জাপানি চলে জাপানে। এটি লেখা হয় চীনা অক্ষরের সঙ্গে নিজস্ব দুটি লিপি হিরাগানা ও কাতাকানা মিলিয়ে।
+  hi: |
+    जापानी जापान में बोली जाती है। इसे चीनी अक्षरों के साथ अपनी दो लिपियों, हिरागाना और काताकाना, में लिखा जाता है।

@@ -1,4 +1,4 @@
-name: { en: Common kingfisher, bn: পাতি মাছরাঙা }
+name: { en: Common kingfisher, bn: পাতি মাছরাঙা, hi: छोटा किलकिला (किंगफ़िशर) }
 local_name: Alcedo atthis
 group: water
 shape:
@@ -9,3 +9,5 @@ description:
     The common kingfisher lives by clear, slow water from Ireland to Japan and Indonesia. It dives from a branch to catch small fish.
   bn: |
     পাতি মাছরাঙা থাকে পরিষ্কার, ধীর পানির ধারে, আয়ারল্যান্ড থেকে জাপান ও ইন্দোনেশিয়া পর্যন্ত। ডাল থেকে ঝাঁপ দিয়ে ছোট মাছ ধরে।
+  hi: |
+    यह किलकिला आयरलैंड से जापान और इंडोनेशिया तक साफ़, धीमे पानी के पास रहता है। छोटी मछलियाँ पकड़ने के लिए यह डाल से पानी में ग़ोता लगाता है।

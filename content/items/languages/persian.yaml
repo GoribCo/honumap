@@ -1,12 +1,12 @@
-name: { en: Persian, bn: ফারসি }
+name: { en: Persian, bn: ফারসি, hi: फ़ारसी }
 local_name: فارسی
 group: west-asia
 shape:
   - tier: native
     atlas: [fars1254]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 82 million, bn: প্রায় ৮ কোটি ২০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 82 million, bn: প্রায় ৮ কোটি ২০ লাখ, hi: लगभग 8.2 करोड़ }
 description:
   en: |
     Persian, or Farsi, is the main language of Iran. Dari in Afghanistan and Tajik in Tajikistan are its close relatives and are not on this map.
@@ -16,3 +16,7 @@ description:
     ফারসি ইরানের প্রধান ভাষা। আফগানিস্তানের দারি ও তাজিকিস্তানের তাজিক এর খুব কাছের ভাষা; সেগুলো এই মানচিত্রে নেই।
 
     কয়েক শতাব্দী ধরে ভারতের রাজদরবারেও ফারসি চলত, তাই বাংলায় অনেক ফারসি শব্দ আছে।
+  hi: |
+    फ़ारसी ईरान की मुख्य भाषा है। अफ़ग़ानिस्तान की दरी और ताजिकिस्तान की ताजिक इसकी क़रीबी रिश्तेदार हैं और इस नक्शे पर नहीं हैं।
+
+    सदियों तक फ़ारसी भारत के दरबारों की भी भाषा रही, और हिन्दी में इसके बहुत-से शब्द हैं।

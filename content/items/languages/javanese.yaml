@@ -1,14 +1,16 @@
-name: { en: Javanese, bn: জাভানি }
+name: { en: Javanese, bn: জাভানি, hi: जावाई }
 local_name: Basa Jawa
 group: east-asia
 shape:
   - tier: native
     atlas: [java1254]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 69 million, bn: প্রায় ৬ কোটি ৯০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 69 million, bn: প্রায় ৬ কোটি ৯০ লাখ, hi: लगभग 6.9 करोड़ }
 description:
   en: |
     Javanese is the home language of central and eastern Java in Indonesia. Speakers choose different words depending on how much respect they want to show.
   bn: |
     জাভানি ইন্দোনেশিয়ার মধ্য ও পূর্ব জাভার মানুষের ঘরের ভাষা। কাকে কতটা সম্মান দেখানো হচ্ছে, তার ওপর শব্দ বদলে যায়।
+  hi: |
+    जावाई इंडोनेशिया में जावा द्वीप के मध्य और पूर्व की घरेलू भाषा है। सामने वाले को कितना आदर देना है, उसी हिसाब से बोलने वाले अलग-अलग शब्द चुनते हैं।

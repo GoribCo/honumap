@@ -6,6 +6,9 @@ export type Tier = string
 export interface Source { name: string; url: string; license: string; licenseUrl: string }
 export interface Place { name: string; at: [lat: number, lng: number] }
 export interface Fact { label: string; value: string }
+/** A word of a language, spoken. `means` is '' for a greeting. */
+export interface Sound { id: string; says: string; means: string; author: string; license: string; licenseUrl: string; page: string }
+export interface Photo { id: string; author: string; license: string; licenseUrl: string; page: string; width: number; height: number }
 export interface Category { id: string; name: string; groups: { id: string; name: string }[]; count: number; cover: string }
 
 /** One thing that the map can show, in one site language. */
@@ -20,10 +23,15 @@ export interface Item {
   tiers: Tier[]
   places: Place[]
   bounds: Bounds
+  years: { from: number; to: number; start: number } | null // borders that change; `start` is shown first
   words: string // what the search looks at: names in every language and the `search` words
+  photo: Photo | null
+  sound: Sound | null
+  risk: string // '' or the key of a risk.… text
   url: string // /en/languages/bangla/
 }
-export interface ItemPage extends Item { description: string[]; note: string; sources: Source[]; date: string }
+export interface ItemPage extends Item { description: string[]; note: string; sources: Source[]; studies: { title: string; url: string }[]; date: string }
+export interface Tour { id: string; name: string; intro: string; cover: string; steps: { title: string; text: string; show: string[]; at: [lat: number, lng: number]; zoom: number }[] }
 export interface OwnAd { id: string; title: string; text: string; button: string; image: string; link: string; categories: string[]; from: string; until: string }
 export interface Page { title: string; description: string; sections: { heading: string; text: string }[] }
 /** The colours of the things on the map, in the order in which they were chosen. Easy to tell apart with colour blindness (Okabe-Ito). */

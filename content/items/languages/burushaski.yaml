@@ -1,0 +1,24 @@
+name: { en: "Burushaski", bn: "বুরুশাস্কি", hi: बुरुशस्की }
+local_name: "بروشسکی"
+group: south-asia
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [buru1296]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 100,000", bn: "প্রায় ১ লাখ", hi: लगभग 1 लाख }
+description:
+  en: |
+    In the high valleys of Hunza, Nagar and Yasin in northern Pakistan people speak a language without any known relatives. Where it came from is still a riddle.
+
+    It has four kinds of nouns: for men, for women, for animals and things that can be counted, and for things that cannot.
+  bn: |
+    উত্তর পাকিস্তানের উঁচু উপত্যকা হুনজা, নগর ও ইয়াসিনে মানুষ এমন এক ভাষায় কথা বলেন, যার কোনো আত্মীয় ভাষা জানা নেই। এটি কোথা থেকে এল, তা আজও রহস্য।
+
+    এতে বিশেষ্য চার রকম: পুরুষের জন্য, নারীর জন্য, প্রাণী ও গোনা যায় এমন জিনিসের জন্য, আর যা গোনা যায় না তার জন্য।
+  hi: |
+    उत्तरी पाकिस्तान में हुंज़ा, नगर और यासीन की ऊँची घाटियों में लोग ऐसी भाषा बोलते हैं जिसका कोई रिश्तेदार मालूम नहीं। यह कहाँ से आई, यह आज भी पहेली है।
+
+    इसमें संज्ञा चार तरह की होती है: पुरुषों के लिए, स्त्रियों के लिए, जानवरों और गिनी जा सकने वाली चीज़ों के लिए, और न गिनी जा सकने वाली चीज़ों के लिए।
+search: ["Hunza", "হুনজা"]

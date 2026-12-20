@@ -1,0 +1,19 @@
+name: { en: "Mongol Empire", bn: "মঙ্গোল সাম্রাজ্য", hi: मंगोल साम्राज्य }
+group: east-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Mongol Empire", step: 8, year: 1280 }
+description:
+  en: |
+    In 1206 Genghis Khan united the tribes of the Mongolian steppe. Seventy years later his family ruled the largest connected empire in history, from Korea to Hungary.
+
+    The conquests killed millions of people. Afterwards traders could travel safely from one end of Asia to the other, and so could ideas, and the plague.
+  bn: |
+    ১২০৬ সালে চেঙ্গিস খান মঙ্গোলিয়ার তৃণভূমির গোত্রগুলোকে এক করেন। সত্তর বছর পরে তাঁর পরিবার কোরিয়া থেকে হাঙ্গেরি পর্যন্ত শাসন করত। ইতিহাসে এর চেয়ে বড় একটানা সাম্রাজ্য আর হয়নি।
+
+    এই জয়ে লাখ লাখ মানুষ মারা যায়। পরে এশিয়ার এক মাথা থেকে আরেক মাথায় বণিকেরা নিরাপদে চলতে পারতেন; সঙ্গে চলত নতুন চিন্তা, আর প্লেগও।
+  hi: |
+    1206 में चंगेज़ ख़ान ने मंगोलिया के घास के मैदानों के क़बीलों को एक किया। सत्तर साल बाद उसका परिवार इतिहास के सबसे बड़े जुड़े हुए साम्राज्य पर राज करता था, कोरिया से हंगरी तक।
+
+    इन जीतों में लाखों-करोड़ों लोग मारे गए। उसके बाद व्यापारी एशिया के एक छोर से दूसरे छोर तक सुरक्षित जा सकते थे, और विचार भी, और प्लेग भी।
+search: ["Genghis Khan", "চেঙ্গিস খান"]

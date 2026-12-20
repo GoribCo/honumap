@@ -1,0 +1,24 @@
+name: { en: "Irish", bn: "আইরিশ", hi: आयरिश }
+local_name: "Gaeilge"
+group: europe
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [iris1253]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 72,000 use it every day outside school", bn: "স্কুলের বাইরে প্রতিদিন বলেন প্রায় ৭২ হাজার", hi: "स्कूल के बाहर रोज़ बोलने वाले लगभग 72,000" }
+description:
+  en: |
+    Every child in Ireland learns Irish at school, and it stands first on every road sign. But only some areas, mostly on the west coast, use it in daily life. They are called the Gaeltacht.
+
+    English rule and the great famine of the 1840s pushed the language back. Today there are Irish radio, films and city schools again.
+  bn: |
+    আয়ারল্যান্ডের প্রতিটি শিশু স্কুলে আইরিশ শেখে, রাস্তার প্রতিটি সাইনবোর্ডে আগে আইরিশ। তবু দৈনন্দিন জীবনে ভাষাটি চলে অল্প কিছু এলাকায়, বেশির ভাগ পশ্চিম উপকূলে। এগুলোর নাম গেলটাখট।
+
+    ইংরেজ শাসন ও ১৮৪০-এর দশকের মহাদুর্ভিক্ষ ভাষাটিকে পিছিয়ে দেয়। এখন আবার আইরিশে রেডিও, সিনেমা ও শহরের স্কুল চলে।
+  hi: |
+    आयरलैंड का हर बच्चा स्कूल में आयरिश सीखता है, और सड़क के हर बोर्ड पर यह सबसे ऊपर होती है। पर रोज़ के जीवन में यह कुछ ही इलाकों में चलती है, ज़्यादातर पश्चिमी तट पर। इन्हें गेलटाख़्ट कहते हैं।
+
+    अंग्रेज़ी राज और 1840 के दशक के भीषण अकाल ने भाषा को पीछे धकेल दिया। अब फिर आयरिश में रेडियो, फ़िल्में और शहरों के स्कूल हैं।
+search: ["Gaelic"]

@@ -1,0 +1,18 @@
+name: { en: "Gupta Empire", bn: "গুপ্ত সাম্রাজ্য", hi: गुप्त साम्राज्य }
+group: south-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Gupta Empire", step: 20, year: 410 }
+description:
+  en: |
+    Under the Guptas northern India had a long time of peace and wealth. Kalidasa wrote his plays, and Aryabhata worked out that the Earth turns around itself.
+
+    The way of writing numbers with ten signs, which the whole world uses today, grew in India in these centuries.
+  bn: |
+    গুপ্তদের সময়ে উত্তর ভারতে দীর্ঘদিন শান্তি ও সমৃদ্ধি ছিল। কালিদাস নাটক লেখেন, আর আর্যভট্ট হিসাব করে বলেন, পৃথিবী নিজের চারদিকে ঘোরে।
+
+    দশটি চিহ্ন দিয়ে সংখ্যা লেখার যে নিয়ম আজ সারা পৃথিবী ব্যবহার করে, তা এই শতাব্দীগুলোতে ভারতেই গড়ে ওঠে।
+  hi: |
+    गुप्त राजाओं के समय उत्तर भारत में लंबे समय तक शांति और समृद्धि रही। कालिदास ने अपने नाटक लिखे, और आर्यभट ने बताया कि पृथ्वी अपनी धुरी पर घूमती है।
+
+    दस अंकों से संख्याएँ लिखने का तरीक़ा, जो आज पूरी दुनिया में चलता है, इन्हीं सदियों में भारत में विकसित हुआ।

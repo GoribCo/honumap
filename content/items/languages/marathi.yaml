@@ -1,14 +1,16 @@
-name: { en: Marathi, bn: মারাঠি }
+name: { en: Marathi, bn: মারাঠি, hi: मराठी }
 local_name: मराठी
 group: south-asia
 shape:
   - tier: native
     atlas: [mara1378]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 99 million, bn: প্রায় ৯ কোটি ৯০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 99 million, bn: প্রায় ৯ কোটি ৯০ লাখ, hi: लगभग 9.9 करोड़ }
 description:
   en: |
     Marathi is the language of Maharashtra in western India, the state of Mumbai and Pune. It is written in Devanagari, the script also used for Hindi.
   bn: |
     মারাঠি পশ্চিম ভারতের মহারাষ্ট্রের ভাষা; মুম্বাই ও পুনে এই রাজ্যেই। এটি লেখা হয় দেবনাগরীতে, যে লিপিতে হিন্দিও লেখা হয়।
+  hi: |
+    मराठी पश्चिमी भारत के महाराष्ट्र की भाषा है, जहाँ मुंबई और पुणे हैं। यह देवनागरी में लिखी जाती है, जो हिन्दी की भी लिपि है।

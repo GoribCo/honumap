@@ -1,0 +1,27 @@
+name: { en: "Hilsa: from the sea into the rivers", bn: "ইলিশ: সাগর থেকে নদীতে", hi: "हिलसा: समुद्र से नदियों में" }
+local_name: Tenualosa ilisha
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[19.5, 90.6], [21.3, 90.7], [22.4, 90.8], [23.2, 90.65], [23.8, 89.8], [24.4, 88.6]]
+      - [[19.5, 90.6], [21.3, 90.7], [22.4, 90.8], [23.2, 90.65], [23.9, 90.9], [24.6, 91.2]]
+      - [[19.8, 88.3], [21.5, 88.1], [22.5, 88.3], [23.6, 88.4]]
+description:
+  en: |
+    Hilsa live in the Bay of Bengal, but they lay their eggs in fresh water. With the monsoon they swim up the Meghna, the Padma and the Hooghly.
+
+    The young fish, called jatka, grow in the rivers and then swim down to the sea. Catching them is forbidden for part of the year, so that hilsa stay plentiful.
+  bn: |
+    ইলিশ থাকে বঙ্গোপসাগরে, কিন্তু ডিম পাড়ে মিঠাপানিতে। বর্ষায় তারা মেঘনা, পদ্মা ও হুগলি বেয়ে উজানে আসে।
+
+    ছোট ইলিশের নাম জাটকা। তারা নদীতে বড় হয়ে সাগরে নেমে যায়। ইলিশ যেন না কমে, তাই বছরের একটা সময় জাটকা ধরা নিষেধ।
+  hi: |
+    हिलसा बंगाल की खाड़ी में रहती है, पर अंडे मीठे पानी में देती है। मानसून के साथ वह मेघना, पद्मा और हुगली में ऊपर की ओर तैरती है।
+
+    छोटी मछलियाँ, जिन्हें जाटका कहते हैं, नदियों में बढ़ती हैं और फिर समुद्र में उतर जाती हैं। साल के कुछ समय उन्हें पकड़ना मना है, ताकि हिलसा ख़ूब बनी रहे।
+studies:
+  - title: "Using parasites as biological tag for Hilsa shad migration in Bangladesh waters (2021)"
+    url: https://doi.org/10.3329/bjz.v48i2.52366
+search: ["ilish", "jatka", "জাটকা", "Padma", "পদ্মা"]

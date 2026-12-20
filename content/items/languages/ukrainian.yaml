@@ -1,4 +1,4 @@
-name: { en: Ukrainian, bn: ইউক্রেনীয় }
+name: { en: Ukrainian, bn: ইউক্রেনীয়, hi: यूक्रेनी }
 local_name: Українська
 group: europe
 shape:
@@ -11,3 +11,5 @@ description:
     Ukrainian is the official language of Ukraine. It is an East Slavic language, related to Belarusian and Russian, and is written in Cyrillic letters.
   bn: |
     ইউক্রেনীয় ইউক্রেনের সরকারি ভাষা। এটি পূর্ব স্লাভীয় ভাষা, বেলারুশীয় ও রুশের আত্মীয়, আর লেখা হয় সিরিলীয় হরফে।
+  hi: |
+    यूक्रेनी यूक्रेन की राजभाषा है। यह पूर्वी स्लाव भाषा है, बेलारूसी और रूसी की रिश्तेदार, और सिरिलिक अक्षरों में लिखी जाती है।

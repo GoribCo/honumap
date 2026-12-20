@@ -1,8 +1,10 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
+import Link from 'next/link'
 import Icon from './Icon'
 import { useI18n } from './I18n'
+import { useFavourites } from '@/lib/favourites'
 import { search, searchIndex } from '@/lib/search'
 import type { Category, Item } from '@/lib/types'
 
@@ -19,6 +21,8 @@ function Select({ label, value, options, onPick }: { label: string; value: strin
 }
 
 /** Rows of one section before "Show more", so that a long list stays quick and a search shows every type. */
+/** Not a type but a choice from all types: what is at risk. */
+const RISK = 'at-risk'
 const FIRST = 60, FIRST_OF_SEARCH = 8
 
 /**
@@ -55,10 +59,13 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
   const overview = !category && !typed
   const sections = useMemo(() => {
     if (overview) return []
-    const hits = search(index, typed).filter(i => (!category || i.category === category) && (!group || i.group === group))
-    return categories.flatMap(c => (c.groups.length && category ? c.groups.map(g => ({ key: c.id + g.id, name: g.name, items: hits.filter(i => i.category === c.id && i.group === g.id) }))
+    const hits = search(index, typed).filter(i => (!category || (category === RISK ? i.risk : i.category === category)) && (!group || i.group === group))
+    return categories.flatMap(c => (c.groups.length && category && category !== RISK ? c.groups.map(g => ({ key: c.id + g.id, name: g.name, items: hits.filter(i => i.category === c.id && i.group === g.id) }))
       : [{ key: c.id, name: c.name, items: hits.filter(i => i.category === c.id) }])).filter(s => s.items.length)
   }, [index, categories, category, group, typed, overview])
+
+  const favourites = useFavourites()
+  const liked = overview ? items.filter(i => favourites.includes(i.id)) : []
 
   const pickCategory = (id: string) => { setCategory(id); setGroup(''); setWhole([]); setOpen('type') }
   const all = { id: '', name: t('pick.all') }
@@ -68,7 +75,7 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
       <div className="card flex items-center gap-1 p-1">
         {menu}
         <div className="hidden items-center gap-1 md:flex">
-          <Select label={t('pick.type')} value={category} options={[all, ...categories]} onPick={pickCategory} />
+          <Select label={t('pick.type')} value={category} options={[all, ...categories, { id: RISK, name: t('risk.filter') }]} onPick={pickCategory} />
           {!!current && current.groups.length > 1 && (
             <Select label={t('pick.group')} value={group} options={[{ id: '', name: t('pick.allOf', { name: current.name }) }, ...current.groups]} onPick={g => { setGroup(g); setOpen('type') }} />
           )}
@@ -84,7 +91,7 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
       </div>
 
       <div className="-mx-3 mt-2 flex gap-2 overflow-x-auto px-3 pb-2 [scrollbar-width:none] md:hidden">
-        {[all, ...categories].map(c => (
+        {[all, ...categories, { id: RISK, name: t('risk.filter') }].map(c => (
           <button key={c.id} type="button" aria-pressed={category === c.id} onClick={() => pickCategory(c.id)}
             className={`min-h-10 shrink-0 rounded-full border px-4 shadow ${category === c.id ? 'border-fill bg-fill font-bold text-white' : 'border-line bg-page'}`}>{c.name}</button>
         ))}
@@ -96,7 +103,7 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
             open === 'type' ? 'sheet fixed inset-x-0 bottom-(--bar) max-h-[60dvh] rounded-b-none' : 'pop absolute inset-x-3 top-[4.25rem] max-h-[45dvh]'}`}>
           {open === 'type' && (
             <div className="sticky -top-2 z-10 -mx-2 -mt-2 flex items-center justify-between bg-page px-4 pt-2 md:hidden">
-              <strong className="font-head text-xl">{current?.name ?? t('pick.all')}</strong>
+              <strong className="font-head text-xl">{current?.name ?? t(category === RISK ? 'risk.filter' : 'pick.all')}</strong>
               <button type="button" className="icon-button" aria-label={t('nav.close')} onClick={() => setOpen('')}><Icon name="close" /></button>
             </div>
           )}
@@ -108,23 +115,12 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
               ))}
             </div>
           )}
-          {overview && (
-            <ul>
-              {categories.map(c => (
-                <li key={c.id}>
-                  <button type="button" onClick={() => pickCategory(c.id)} className="flex min-h-11 w-full items-center gap-3 rounded-lg px-3 py-1 text-start hover:bg-soft">
-                    <strong className="flex-1">{c.name}</strong><span className="text-dim">{number(c.count)}</span><Icon name="down" size={16} className="-rotate-90 text-dim" />
-                  </button>
-                </li>
-              ))}
-            </ul>
-          )}
           {!overview && !sections.length && (
             <div role="status" className="flex items-center gap-3 p-3">
               <p><strong className="block">{t('pick.none')}</strong><span className="text-dim">{t('pick.noneHint')}</span></p>
             </div>
           )}
-          {sections.map(s => {
+          {[...(liked.length ? [{ key: 'liked', name: t('favourite.list'), items: liked }] : []), ...sections].map(s => {
             const rows = whole.includes(s.key) ? s.items : s.items.slice(0, typed && sections.length > 1 ? FIRST_OF_SEARCH : FIRST)
             return (
             <section key={s.key} className="mb-1">
@@ -152,6 +148,19 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
             </section>
             )
           })}
+          {overview && (
+            <ul>
+              <li><Link href={`/${lang}/tours/`} className="flex min-h-11 items-center gap-3 rounded-lg px-3 py-1 font-bold text-leaf hover:bg-soft">{t('tour.title')}</Link></li>
+              {categories.map(c => (
+                <li key={c.id}>
+                  <button type="button" onClick={() => pickCategory(c.id)} className="flex min-h-11 w-full items-center gap-3 rounded-lg px-3 py-1 text-start hover:bg-soft">
+                    <strong className="flex-1">{c.name}</strong><span className="text-dim">{number(c.count)}</span><Icon name="down" size={16} className="-rotate-90 text-dim" />
+                  </button>
+                </li>
+              ))}
+              <li><button type="button" onClick={() => pickCategory(RISK)} className="flex min-h-11 w-full items-center gap-3 rounded-lg px-3 py-1 text-start hover:bg-soft"><Icon name="risk" size={18} className="text-bad-text" /><strong className="flex-1">{t('risk.filter')}</strong><span className="text-dim">{number(items.filter(i => i.risk).length)}</span><Icon name="down" size={16} className="-rotate-90 text-dim" /></button></li>
+            </ul>
+          )}
         </div>
       )}
     </div>

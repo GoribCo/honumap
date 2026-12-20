@@ -1,0 +1,25 @@
+name: { en: "Bantu languages: across half of Africa", bn: "বান্টু ভাষা: আফ্রিকার অর্ধেক জুড়ে", hi: "बांटू भाषाएँ: आधे अफ़्रीका के पार" }
+group: people
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [[6, 10.5], [2, 14], [-3, 16], [-8, 19], [-9, 27], [-4, 33], [-10, 36], [-20, 32], [-29, 30]]
+      - [[-8, 19], [-16, 18], [-21, 17]]
+description:
+  en: |
+    Some 4,000 to 5,000 years ago people near the border of today’s Cameroon and Nigeria began to move south and east. With them went farming and their languages.
+
+    More than 300 million people now speak one of these related languages, among them Swahili, Zulu and Shona. The savannah was easy to cross; the rainforest slowed them down by centuries.
+  bn: |
+    প্রায় ৪ থেকে ৫ হাজার বছর আগে আজকের ক্যামেরুন ও নাইজেরিয়ার সীমানার কাছের মানুষ দক্ষিণে ও পূর্বে ছড়াতে শুরু করেন। সঙ্গে যায় চাষাবাদ ও তাঁদের ভাষা।
+
+    এখন ৩০ কোটির বেশি মানুষ এই আত্মীয় ভাষাগুলোর কোনো একটিতে কথা বলেন, যেমন সোয়াহিলি, জুলু ও শোনা। তৃণভূমি পার হওয়া সহজ ছিল, ঘন বন তাঁদের কয়েক শতাব্দী পিছিয়ে দেয়।
+  hi: |
+    क़रीब 4,000 से 5,000 साल पहले आज के कैमरून और नाइजीरिया की सीमा के पास के लोग दक्षिण और पूर्व की ओर बढ़ने लगे। उनके साथ खेती और उनकी भाषाएँ भी गईं।
+
+    आज 30 करोड़ से ज़्यादा लोग इन रिश्तेदार भाषाओं में से कोई एक बोलते हैं, जैसे स्वाहिली, ज़ुलू और शोना। सवाना पार करना आसान था; वर्षावन ने उन्हें सदियों तक धीमा रखा।
+studies:
+  - title: "Bantu expansion shows that habitat alters the route and pace of human dispersals (Grollemund and others, 2015)"
+    url: https://doi.org/10.1073/pnas.1503793112
+search: ["Swahili", "Zulu", "সোয়াহিলি"]

@@ -1,6 +1,6 @@
 # HonuMap
 
-One world map that shows where languages are spoken, where peoples live, and where animals, birds, fish and trees are found. Static Next.js site: no server and no database. Everything you edit is in `content/` (YAML).
+One world map that shows where languages are spoken, where peoples live, and where animals, birds, fish and trees are found, how far old empires reached and which way animals and people travelled. Static Next.js site: no server and no database. Everything you edit is in `content/` (YAML).
 
 ```bash
 npm install
@@ -19,19 +19,32 @@ npm run build    # the finished site, in out/
 | `content/ui.yaml` | Every button and label |
 | `content/pages/*.yaml` | About, Sources, Privacy |
 | `content/sources.yaml` | Where the shapes come from, with licenses |
+| `content/tours/{id}.yaml` | A guided tour: steps with a text, what to show and where to look |
+| `content/photos.yaml` | The photo of each animal, bird, fish and tree, written by `npm run photos` |
+| `content/sounds.yaml` | A spoken word for each language, completed by `npm run sounds` |
 | `content/ads.yaml` | Your own ads |
 
 ### Add an item
 
 1. Copy a file that is like it, for example `content/items/animals/baboons.yaml`, and change the text.
 2. `npm run shapes` makes its map shape in `public/shapes/`.
-3. `npm run dev` to look at it, then commit both files. The menu, the search, the pages and the sitemap follow by themselves.
+3. Animals, birds, fish and trees: `npm run photos` fetches a photo.
+4. `npm run dev` to look at it, then commit all files. The menu, the search, the pages and the sitemap follow by themselves.
 
 `draft: true` in an item shows it in `npm run dev` only. An item without a shape is left out there, and `npm run check` names it.
 
 Groups (Big cats, Europe …) are in `categories.yaml`, and so is `cover:`, the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
 
 The `tierNote.…` texts in `ui.yaml` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
+
+`at_risk:` puts the red mark on an item and in the filter "At risk". For languages it follows [Glottolog](https://glottolog.org/langdoc/status) (`threatened`, `shifting`, `nearly_extinct`), for animals the [US Endangered Species Act](https://ecos.fws.gov/ecp/) (`threatened`, `endangered`). The IUCN Red List may not be used on a site with ads.
+
+### Photos and recordings
+
+Both come from Wikimedia Commons, only with licenses that allow commercial use, and always with the name of the maker. The scripts are slow on purpose: Wikimedia limits how fast one may ask.
+
+- `npm run photos` takes the standard picture of the species. For another one, change `file:` in `content/photos.yaml` and run `npm run photos -- {id}`. Look at each new photo.
+- For a recording, write `file:` and `says:` in `content/sounds.yaml` (and `means:` if it is not a greeting), then `npm run sounds`.
 
 ### Shapes
 
@@ -52,17 +65,33 @@ shape:
   - tier: historical
     url: https://…/rome.geojson
     source: awmc                # a key of sources.yaml
+  - tier: historical
+    cliopatria: { name: "Maurya Empire", step: 20, year: -250 }   # borders that change: gives the time slider
+  - tier: journey
+    route: [[[22.9, 89.2], [24.1, 89.0]]]   # lines of [latitude, longitude]; the last point gets the arrow
 ```
 
 - `gbif`: `taxon` is the number in the address of the species on gbif.org. `countries` or `within: [west, south, east, north]` keep zoos and gardens out. `size` is the size of the hexagons, from 2 (large) to 5 (small). `min` is the number of records a hexagon needs.
   `taxon: [1, 2]` puts several species together. Always look at the new map: zoo animals and planted trees are common mistakes.
+- `cliopatria`: `name` as in the [Cliopatria data](https://github.com/Seshat-Global-History-Databank/cliopatria), `step` is the number of years between two maps, `year` is shown first. Years before our era are negative.
+- `route`: a longitude over 180 crosses the Pacific. Name the study behind the line with `studies:` (`title`, `url`).
 - `detail: 5000` next to a source makes a smaller file with less detail (metres).
 - After a change: `npm run shapes -- {id}`. Everything again: `npm run shapes -- --all`.
 - Use only sources that allow commercial use, because the site may have ads. GeoEPR and the IUCN range maps do **not**.
 
 ### Add a site language
 
-Add it to `languages:` in `content/site.yaml`, then add a line for it to the texts. `npm run check` lists what is missing; until then the first language is shown. Fonts (`src/components/Document.tsx` and `src/lib/mapImage.ts`) have Latin and Bangla letters.
+Add it to `languages:` in `content/site.yaml`, then add a line for it to the texts. `npm run check` lists what is missing; until then the first language is shown. Fonts (`src/components/Document.tsx` and `src/lib/mapImage.ts`) have Latin, Bangla and Devanagari letters.
+
+A text with a comma or a colon needs quotes inside `{ … }`. In Hindi the joke animal is लंगूर, because हनुमान there means only the god.
+
+## What people can do
+
+- **Links:** `?show=a,b` with `&zoom=`, `&at=`, `&year=`, and `?tour={id}&step=2`.
+- **What is here?** A click on an empty place lists everything there. It uses `here.json`, a grid of 0.25° made at build time.
+- **Guess the map** (`/en/play/`): each day the same five maps for everybody.
+- **Favourites** are kept in the browser only.
+- **Share** gives the link, a picture, or code to show the map on another website (`/en/embed/`).
 
 ## Publish on GitHub Pages
 
@@ -81,7 +110,7 @@ People can install the site from their browser; it then opens full screen with i
 
 ## How far it grows
 
-Tested with 1,112 items: the build takes about a minute, the list stays quick, and the site is about 400 MB. GitHub Pages allows 1 GB, so plan another host before about 2,500 items.
+With 188 items in three languages the site is about 145 MB, so roughly 0.7 MB for each item. GitHub Pages allows 1 GB: plan another host before about 1,300 items. The list was tested with 1,112 items and stays quick.
 
 ## Ads
 

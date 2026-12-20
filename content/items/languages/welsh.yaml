@@ -1,0 +1,23 @@
+name: { en: "Welsh", bn: "ওয়েলশ", hi: वेल्श }
+local_name: "Cymraeg"
+group: europe
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [wels1247]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "about 540,000 in Wales", bn: "ওয়েলসে প্রায় ৫ লাখ ৪০ হাজার", hi: वेल्स में लगभग 5.4 लाख }
+description:
+  en: |
+    Welsh is older than English in Britain. In the north and west of Wales people speak it at home, in shops and in the pub.
+
+    Schools once punished children for speaking it. Now there are Welsh schools, Welsh television and a government plan to reach one million speakers.
+  bn: |
+    ব্রিটেনে ওয়েলশ ইংরেজির চেয়েও পুরোনো। ওয়েলসের উত্তর ও পশ্চিমে মানুষ ঘরে, দোকানে ও আড্ডায় এই ভাষায় কথা বলেন।
+
+    একসময় স্কুলে ওয়েলশ বললে শিশুদের শাস্তি দেওয়া হতো। এখন আছে ওয়েলশ স্কুল, টেলিভিশন, আর দশ লাখ ভাষাভাষীর সরকারি লক্ষ্য।
+  hi: |
+    ब्रिटेन में वेल्श अंग्रेज़ी से भी पुरानी है। वेल्स के उत्तर और पश्चिम में लोग इसे घर, दुकान और पब में बोलते हैं।
+
+    कभी स्कूलों में इसे बोलने पर बच्चों को सज़ा मिलती थी। अब वेल्श स्कूल हैं, वेल्श टीवी है और दस लाख बोलने वालों तक पहुँचने की सरकारी योजना है।

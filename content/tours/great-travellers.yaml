@@ -1,0 +1,47 @@
+name: { en: The greatest travellers, bn: সবচেয়ে বড় ভ্রমণকারী, hi: सबसे बड़े मुसाफ़िर }
+intro:
+  en: They have no map, no ticket and no luggage, and they still arrive.
+  bn: মানচিত্র নেই, টিকিট নেই, ব্যাগও নেই। তবু তারা ঠিকই পৌঁছে যায়।
+  hi: इनके पास न नक्शा है, न टिकट, न सामान, फिर भी पहुँच जाते हैं।
+cover: arctic-tern-journey
+steps:
+  - title: { en: From pole to pole, bn: মেরু থেকে মেরু, hi: ध्रुव से ध्रुव तक }
+    show: [arctic-tern-journey]
+    at: [5, -15]
+    zoom: 1.8
+    text:
+      en: The Arctic tern weighs about as much as an apple. Every year it flies from Greenland to Antarctica and back, and sees two summers.
+      bn: সুমেরু পানচিলের ওজন একটা আপেলের সমান। প্রতিবছর সে গ্রিনল্যান্ড থেকে অ্যান্টার্কটিকা যায়, আবার ফেরে। তাই বছরে দুটি গ্রীষ্ম পায়।
+      hi: आर्कटिक टर्न का वज़न लगभग एक सेब जितना होता है। हर साल यह ग्रीनलैंड से अंटार्कटिका तक उड़कर लौटता है और दो गर्मियाँ देखता है।
+  - title: { en: A week without landing, bn: এক সপ্তাহ না নেমে, hi: बिना उतरे एक हफ़्ते से ज़्यादा }
+    show: [godwit-journey]
+    at: [15, 170]
+    zoom: 2.2
+    text:
+      en: The bar-tailed godwit crosses the whole Pacific in one flight. Before it leaves, it eats until half of its weight is fat.
+      bn: দাগিলেজ জৌরালি এক উড়ানে পুরো প্রশান্ত মহাসাগর পার হয়। যাওয়ার আগে এত খায় যে শরীরের অর্ধেক ওজনই হয় চর্বি।
+      hi: बार-टेल्ड गॉडविट एक ही उड़ान में पूरा प्रशांत महासागर पार करता है। निकलने से पहले यह इतना खाता है कि इसका आधा वज़न चर्बी हो जाता है।
+  - title: { en: Over the Himalayas, bn: হিমালয়ের ওপর দিয়ে, hi: हिमालय के ऊपर से }
+    show: [bar-headed-goose-journey]
+    at: [30, 88]
+    zoom: 3.6
+    text:
+      en: Bar-headed geese cross the highest mountains in the world with their own wings. Their blood holds on to oxygen better than that of other geese.
+      bn: দাগি রাজহাঁস নিজের ডানায় পৃথিবীর সবচেয়ে উঁচু পাহাড় পার হয়। অন্য রাজহাঁসের চেয়ে তাদের রক্ত অক্সিজেন ভালো ধরে রাখে।
+      hi: बार-हेडेड गूज़ अपने पंखों के दम पर दुनिया के सबसे ऊँचे पहाड़ पार करते हैं। इनका ख़ून दूसरे हंसों से बेहतर ऑक्सीजन पकड़ता है।
+  - title: { en: A butterfly that has never been there, bn: যে প্রজাপতি আগে কখনো যায়নি, hi: वह तितली जो वहाँ कभी गई ही नहीं }
+    show: [monarch-journey]
+    at: [33, -92]
+    zoom: 3.2
+    text:
+      en: Monarch butterflies find the same few forests in Mexico where their great-grandparents spent the winter. Nobody has shown them the way.
+      bn: মোনার্ক প্রজাপতি মেক্সিকোর ঠিক সেই কয়েকটি বনেই পৌঁছে যায়, যেখানে তাদের পূর্বপুরুষ শীত কাটিয়েছিল। কেউ তাদের পথ দেখায়নি।
+      hi: मोनार्क तितलियाँ मेक्सिको के वही कुछ जंगल ढूँढ लेती हैं जहाँ उनके परदादा-परदादी ने सर्दियाँ बिताई थीं। रास्ता उन्हें किसी ने नहीं दिखाया।
+  - title: { en: The eel and its secret, bn: বাইন মাছের রহস্য, hi: ईल और उसका राज़ }
+    show: [european-eel-journey]
+    at: [40, -25]
+    zoom: 2.8
+    text:
+      en: European eels swim across the Atlantic to lay their eggs in the Sargasso Sea. Nobody has ever seen them do it.
+      bn: ইউরোপীয় বাইন আটলান্টিক পার হয়ে সারগাসো সাগরে ডিম পাড়তে যায়। সেই দৃশ্য আজ পর্যন্ত কেউ দেখেনি।
+      hi: यूरोपीय ईल सारगासो सागर में अंडे देने के लिए अटलांटिक पार करती हैं। किसी ने उन्हें ऐसा करते कभी नहीं देखा।

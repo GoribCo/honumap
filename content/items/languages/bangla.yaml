@@ -1,4 +1,4 @@
-name: { en: Bangla, bn: বাংলা }
+name: { en: Bangla, bn: বাংলা, hi: बांग्ला }
 local_name: বাংলা
 group: south-asia
 shape:
@@ -7,8 +7,8 @@ shape:
   - tier: official
     official: [beng1280]
 facts:
-  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
-    value: { en: about 274 million, bn: প্রায় ২৭ কোটি ৪০ লাখ }
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা), hi: बोलने वाले (पहली और दूसरी भाषा) }
+    value: { en: about 274 million, bn: প্রায় ২৭ কোটি ৪০ লাখ, hi: लगभग 27.4 करोड़ }
 description:
   en: |
     Bangla, also called Bengali, is spoken mainly in Bangladesh and in eastern India: West Bengal, Tripura and the Barak Valley of Assam.
@@ -18,4 +18,8 @@ description:
     বাংলা ভাষা মূলত বাংলাদেশ এবং পূর্ব ভারতে চলে: পশ্চিমবঙ্গ, ত্রিপুরা ও আসামের বরাক উপত্যকায়।
 
     মানচিত্রে চাটগাঁইয়া ও সিলেটির এলাকাও আছে। অনেকে এগুলোকে বাংলার উপভাষা বলেন, আবার অনেক ভাষাবিদ আলাদা ভাষা হিসেবে দেখেন।
+  hi: |
+    बांग्ला, यानी बंगाली, मुख्य रूप से बांग्लादेश और पूर्वी भारत में बोली जाती है: पश्चिम बंगाल, त्रिपुरा और असम की बराक घाटी में।
+
+    नक्शे में चटगाँवी और सिलहटी के इलाके भी हैं। बहुत लोग इन्हें बांग्ला की बोलियाँ मानते हैं, जबकि कई भाषाविद इन्हें अलग भाषाएँ कहते हैं।
 search: [Bengali, Bangladesh]

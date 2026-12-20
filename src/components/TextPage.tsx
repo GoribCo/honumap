@@ -25,7 +25,7 @@ export default function TextPage({ lang, children }: { lang: string; children: R
         <div className="mx-auto flex max-w-5xl flex-col justify-between gap-4 px-4 py-8 sm:flex-row sm:px-6">
           <p><strong className="font-head text-lg">{site.name}</strong><span className="block text-dim">{site.tagline}</span></p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2">
-            {['all', 'about', 'sources', 'privacy'].map(p => <Link key={p} href={`/${lang}/${p}/`} className="hover:underline">{t(p === 'all' ? 'nav.browse' : `nav.${p}`)}</Link>)}
+            {[['all', 'nav.browse'], ['tours', 'tour.title'], ['play', 'game.title'], ['about', 'nav.about'], ['sources', 'nav.sources'], ['privacy', 'nav.privacy']].map(([p, key]) => <Link key={p} href={`/${lang}/${p}/`} className="hover:underline">{t(key)}</Link>)}
           </nav>
         </div>
       </footer>

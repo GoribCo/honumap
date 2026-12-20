@@ -1,0 +1,18 @@
+name: { en: "Chola Empire", bn: "চোল সাম্রাজ্য", hi: चोल साम्राज्य }
+group: south-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Chola Empire", step: 30, year: 1030 }
+description:
+  en: |
+    The Cholas of Tamil Nadu ruled the sea as well as the land. In 1025 their fleet crossed the Bay of Bengal and attacked the ports of Srivijaya in today’s Indonesia and Malaysia.
+
+    Their stone temples and bronze statues, above all the dancing Shiva, are famous all over the world.
+  bn: |
+    তামিলনাড়ুর চোলরা ডাঙার মতো সাগরেও রাজত্ব করতেন। ১০২৫ সালে তাঁদের নৌবহর বঙ্গোপসাগর পার হয়ে আজকের ইন্দোনেশিয়া ও মালয়েশিয়ায় শ্রীবিজয়ের বন্দরগুলোতে হামলা করে।
+
+    তাঁদের পাথরের মন্দির ও ব্রোঞ্জের মূর্তি, বিশেষ করে নৃত্যরত শিব, সারা দুনিয়ায় বিখ্যাত।
+  hi: |
+    तमिलनाडु के चोल ज़मीन के साथ समुद्र पर भी राज करते थे। 1025 में उनके बेड़े ने बंगाल की खाड़ी पार की और श्रीविजय के बंदरगाहों पर हमला किया, जो आज के इंडोनेशिया और मलेशिया में थे।
+
+    उनके पत्थर के मंदिर और कांसे की मूर्तियाँ, सबसे बढ़कर नटराज, पूरी दुनिया में मशहूर हैं।

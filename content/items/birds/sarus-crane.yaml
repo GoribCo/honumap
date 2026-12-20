@@ -1,4 +1,4 @@
-name: { en: Sarus crane, bn: সারস }
+name: { en: Sarus crane, bn: সারস, hi: सारस }
 local_name: Antigone antigone
 group: water
 shape:
@@ -9,3 +9,5 @@ description:
     The sarus crane is the tallest flying bird, up to about 1.8 metres. It lives in wetlands and rice fields in India and Nepal, in South-East Asia and in northern Australia.
   bn: |
     সারস উড়তে পারা পাখিদের মধ্যে সবচেয়ে লম্বা, প্রায় ১.৮ মিটার পর্যন্ত। ভারত ও নেপাল, দক্ষিণ-পূর্ব এশিয়া এবং উত্তর অস্ট্রেলিয়ার জলাভূমি ও ধানখেতে থাকে।
+  hi: |
+    सारस उड़ने वाला सबसे ऊँचा पक्षी है, लगभग 1.8 मीटर तक। यह भारत और नेपाल, दक्षिण-पूर्व एशिया और उत्तरी ऑस्ट्रेलिया के दलदलों और धान के खेतों में रहता है।

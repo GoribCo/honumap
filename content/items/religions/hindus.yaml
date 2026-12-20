@@ -1,14 +1,14 @@
-name: { en: Hindus, bn: হিন্দু }
+name: { en: Hindus, bn: হিন্দু, hi: हिंदू }
 shape:
   - tier: majority
-    regions: [NP, ID-BA, IN-AN, IN-AP, IN-AS, IN-BR, IN-CH, IN-CT, IN-DH, IN-DL, IN-GA, IN-GJ, IN-HP, IN-HR, IN-JH, IN-KA, IN-KL, IN-MH, IN-MP,
-      IN-OR, IN-PY, IN-RJ, IN-SK, IN-TG, IN-TN, IN-TR, IN-UP, IN-UT, IN-WB]
+    regions: [NP, ID-BA, IN-AN, IN-AP, IN-AS, IN-BR, IN-CH, IN-CT, IN-DH, IN-DL, IN-GA, IN-GJ, IN-HP, IN-HR, IN-JH, IN-KA, IN-KL, IN-MH, IN-MP, IN-OR, IN-PY, IN-RJ, IN-SK, IN-TG, IN-TN, IN-TR, IN-UP, IN-UT, IN-WB]
 facts:
-  - label: { en: Share of the population of India (census 2011), bn: ভারতের জনসংখ্যায় অংশ (২০১১ সালের আদমশুমারি) }
-    value: { en: 79.8%, bn: ৭৯.৮% }
+  - label: { en: Share of the population of India (census 2011), bn: ভারতের জনসংখ্যায় অংশ (২০১১ সালের আদমশুমারি), hi: भारत की आबादी में हिस्सा (जनगणना 2011) }
+    value: { en: 79.8%, bn: ৭৯.৮%, hi: 79.8% }
 note:
   en: Whole states and countries are marked, by census results. Inside them live many people of other religions, and many Hindus live outside them.
   bn: আদমশুমারি অনুযায়ী পুরো রাজ্য ও দেশ চিহ্নিত করা হয়েছে। এর ভেতরে অন্য ধর্মের অনেক মানুষ থাকেন, আর এর বাইরেও অনেক হিন্দু থাকেন।
+  hi: जनगणना के नतीजों के हिसाब से पूरे राज्य और देश चिह्नित हैं। उनके भीतर दूसरे धर्मों के बहुत लोग रहते हैं, और बहुत-से हिंदू उनके बाहर रहते हैं।
 description:
   en: |
     The map marks the places where Hindus are more than half of the population: most states of India, Nepal, and the island of Bali in Indonesia.
@@ -18,3 +18,7 @@ description:
     যেসব জায়গায় অর্ধেকের বেশি মানুষ হিন্দু, মানচিত্রে সেগুলো দেখানো হয়েছে: ভারতের বেশির ভাগ রাজ্য, নেপাল এবং ইন্দোনেশিয়ার বালি দ্বীপ।
 
     বাংলাদেশ, পাকিস্তান, শ্রীলঙ্কা, মরিশাসসহ আরও অনেক দেশে লাখ লাখ হিন্দু থাকেন, তবে সেখানে তাঁরা জনসংখ্যার অর্ধেকের কম।
+  hi: |
+    नक्शा वे जगहें दिखाता है जहाँ आधे से ज़्यादा आबादी हिंदू है: भारत के ज़्यादातर राज्य, नेपाल और इंडोनेशिया का बाली द्वीप।
+
+    बांग्लादेश, पाकिस्तान, श्रीलंका, मॉरीशस और कई दूसरे देशों में भी लाखों हिंदू रहते हैं, पर वहाँ वे आधे से कम हैं।

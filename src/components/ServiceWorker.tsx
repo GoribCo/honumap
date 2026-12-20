@@ -9,7 +9,8 @@ export default function ServiceWorker() {
   const pathname = usePathname()
   useEffect(() => { navigator.serviceWorker?.controller?.postMessage({ type: 'page', path: asset(pathname) }) }, [pathname])
   useEffect(() => {
-    if (process.env.NODE_ENV !== 'production' || !('serviceWorker' in navigator)) return
+    // Not in a frame on another website: it would fill the device of people who never came to this site
+    if (process.env.NODE_ENV !== 'production' || window.top !== window || !('serviceWorker' in navigator)) return
     const first = !navigator.serviceWorker.controller
     const start = () => navigator.serviceWorker.register(asset('/sw.js'), { scope: asset('/') }).then(() => navigator.serviceWorker.ready).then(r => {
       if (first) r.active?.postMessage({ type: 'seen', urls: performance.getEntriesByType('resource').map(e => e.name) })

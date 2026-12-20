@@ -1,0 +1,19 @@
+name: { en: "Mali Empire", bn: "মালি সাম্রাজ্য", hi: माली साम्राज्य }
+group: africa-americas
+shape:
+  - tier: historical
+    cliopatria: { name: "Mali Empire", step: 40, year: 1430 }
+description:
+  en: |
+    Gold and salt made Mali rich. When its ruler Mansa Musa travelled to Mecca in 1324, he gave away so much gold in Cairo that its price fell for years.
+
+    Timbuktu was a city of books. Families there still keep hundreds of thousands of old handwritten pages.
+  bn: |
+    সোনা ও লবণ মালিকে ধনী করে। ১৩২৪ সালে মক্কা যাওয়ার পথে এর শাসক মানসা মুসা কায়রোতে এত সোনা বিলিয়েছিলেন যে কয়েক বছর সোনার দাম পড়ে ছিল।
+
+    টিম্বাকটু ছিল বইয়ের শহর। সেখানকার পরিবারগুলো আজও হাতে লেখা লাখ লাখ পুরোনো পাতা আগলে রেখেছে।
+  hi: |
+    सोने और नमक ने माली को अमीर बनाया। 1324 में जब इसका शासक मनसा मूसा मक्का गया, उसने क़ाहिरा में इतना सोना बाँटा कि सालों तक सोने का दाम गिरा रहा।
+
+    टिम्बकटू किताबों का शहर था। वहाँ के परिवार आज भी लाखों पुराने हस्तलिखित पन्ने सँभालकर रखते हैं।
+search: ["Mansa Musa", "Timbuktu", "মানসা মুসা"]

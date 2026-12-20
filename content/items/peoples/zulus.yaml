@@ -1,4 +1,4 @@
-name: { en: Zulus, bn: জুলু জনগোষ্ঠী }
+name: { en: Zulus, bn: জুলু জনগোষ্ঠী, hi: ज़ुलू लोग }
 local_name: amaZulu
 group: africa
 shape:
@@ -9,3 +9,5 @@ description:
     The Zulus live mainly in KwaZulu-Natal in the east of South Africa. King Shaka made them into a powerful kingdom in the early 19th century.
   bn: |
     জুলুরা থাকেন মূলত দক্ষিণ আফ্রিকার পূর্বে কোয়াজুলু-নাটালে। উনিশ শতকের শুরুতে রাজা শাকা তাঁদের এক শক্তিশালী রাজ্যে পরিণত করেন।
+  hi: |
+    ज़ुलू मुख्य रूप से दक्षिण अफ़्रीका के पूर्व में क्वाज़ुलु-नटाल में रहते हैं। 19वीं सदी की शुरुआत में राजा शाका ने उन्हें एक ताक़तवर राज्य बनाया।

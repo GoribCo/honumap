@@ -1,4 +1,4 @@
-name: { en: Nepali, bn: নেপালি }
+name: { en: Nepali, bn: নেপালি, hi: नेपाली }
 local_name: नेपाली
 group: south-asia
 shape:
@@ -11,3 +11,5 @@ description:
     Nepali is the official language of Nepal. Many people also speak it in Sikkim, in Darjeeling and in southern Bhutan.
   bn: |
     নেপালি নেপালের সরকারি ভাষা। সিকিম, দার্জিলিং ও দক্ষিণ ভুটানেও অনেকে এই ভাষায় কথা বলেন।
+  hi: |
+    नेपाली नेपाल की राजभाषा है। सिक्किम, दार्जिलिंग और दक्षिणी भूटान में भी बहुत लोग इसे बोलते हैं।

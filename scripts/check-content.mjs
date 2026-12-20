@@ -17,7 +17,14 @@ if (!languages.length) errors.push('content/site.yaml: no languages')
 /** A text must be there in every site language: { en: …, bn: … } */
 const localized = (file, name, v) => {
   if (!v || typeof v !== 'object') return errors.push(`${file}: ${name} needs a text for each language (${languages.join(', ')})`)
+  for (const k of Object.keys(v)) if (!languages.includes(k)) errors.push(`${file}: ${name} has "${k}", which is not a site language. A text with a comma needs quotes`)
   for (const l of languages) if (!v[l]) (l === languages[0] ? errors : warnings).push(`${file}: ${name} has no ${l} text`)
+}
+for (const [id, s] of Object.entries(load('sounds.yaml'))) {
+  if (!fs.existsSync(path.join(contentDir, 'items/languages', `${id}.yaml`))) errors.push(`content/sounds.yaml: ${id} is not a language`)
+  if (!s.file || !s.says) errors.push(`content/sounds.yaml: ${id} needs file: and says:`)
+  if (s.means) localized('content/sounds.yaml', `${id} means`, s.means)
+  if (!s.author || !fs.existsSync(path.join(root, 'public/sounds', `${id}.mp3`))) warnings.push(`content/sounds.yaml: ${id} has no recording yet, run npm run sounds`)
 }
 for (const [k, v] of Object.entries(ui)) localized('content/ui.yaml', k, v)
 for (const [id, c] of Object.entries(categories)) {
@@ -26,7 +33,7 @@ for (const [id, c] of Object.entries(categories)) {
 }
 
 const seen = new Map()
-const KEYS = ['name', 'local_name', 'group', 'shape', 'places', 'facts', 'description', 'search', 'note', 'draft']
+const KEYS = ['name', 'local_name', 'group', 'shape', 'places', 'facts', 'description', 'search', 'note', 'draft', 'studies', 'at_risk']
 for (const { id, category, file, data, error } of itemFiles()) {
   if (error) { errors.push(`${file}: ${error}`); continue }
   if (!/^[a-z0-9-]+$/.test(id)) errors.push(`${file}: the file name may only have a-z, 0-9 and "-", because it is in the address of the page`)
@@ -38,6 +45,7 @@ for (const { id, category, file, data, error } of itemFiles()) {
   if (data.group ? !groups.includes(data.group) : groups.length) errors.push(`${file}: group must be one of ${groups.join(', ') || '(none)'} (got "${data.group ?? ''}")`)
   localized(file, 'name', data.name)
   localized(file, 'description', data.description)
+  if (data.at_risk && !ui[`risk.${category === 'languages' ? 'language.' : ''}${data.at_risk}`]) errors.push(`${file}: at_risk: "${data.at_risk}" has no risk.… text in ui.yaml`)
   if (data.note) localized(file, 'note', data.note)
   for (const [i, f] of (data.facts ?? []).entries()) { localized(file, `facts ${i + 1} label`, f.label); localized(file, `facts ${i + 1} value`, f.value) }
   for (const [i, p] of (data.places ?? []).entries()) {
@@ -45,11 +53,19 @@ for (const { id, category, file, data, error } of itemFiles()) {
     const [lat, lng] = p.at ?? []
     if (!(Math.abs(lat) <= 90 && Math.abs(lng) <= 180)) errors.push(`${file}: places ${i + 1}: "at" must be [latitude, longitude]`)
   }
+  for (const [i, s] of (data.studies ?? []).entries()) if (!s.title || !/^https:\/\//.test(s.url ?? '')) errors.push(`${file}: studies ${i + 1} needs a title and a url that starts with https://`)
+  const route = data.shape?.find?.(p => p.route)?.route
+  if (route) {
+    if (data.shape.length > 1) errors.push(`${file}: an item with a route has no other shape`)
+    if (!data.studies?.length) errors.push(`${file}: a route needs studies: that show where it goes`)
+    if (!Array.isArray(route) || !route.every(l => Array.isArray(l) && l.length > 1 && l.every(([lat, lng]) => Math.abs(lat) <= 85 && lng >= -180 && lng <= 330))) errors.push(`${file}: route must be lists of [latitude, longitude], at least two in each`)
+  }
   if (!Array.isArray(data.shape) || !data.shape.length) { errors.push(`${file}: missing shape`); continue }
   for (const [i, part] of data.shape.entries()) {
     const kinds = SOURCES.filter(s => s in part)
     if (kinds.length !== 1) errors.push(`${file}: shape ${i + 1} needs exactly one of ${SOURCES.join(', ')}`)
     if (!tiers.includes(part.tier)) errors.push(`${file}: shape ${i + 1}: tier must be one of ${tiers.join(', ')}`)
+    if (part.cliopatria && (data.shape.length > 1 || !part.cliopatria.name || !(part.cliopatria.step > 0) || !Number.isInteger(part.cliopatria.year))) errors.push(`${file}: cliopatria needs name, step (years between two maps) and year (shown first), and no other shape beside it`)
     const source = part.source ?? kinds[0]
     if (!sources[source]) errors.push(`${file}: shape ${i + 1}: source "${source}" is not in sources.yaml`)
   }
@@ -67,6 +83,24 @@ for (const f of fs.readdirSync(path.join(contentDir, 'pages'))) {
   localized(`content/pages/${f}`, 'title', page.title)
   localized(`content/pages/${f}`, 'description', page.description)
   for (const [i, s] of (page.sections ?? []).entries()) localized(`content/pages/${f}`, `section ${i + 1} text`, s.text)
+}
+
+for (const f of fs.readdirSync(path.join(contentDir, 'tours')).filter(f => f.endsWith('.yaml'))) {
+  const file = `content/tours/${f}`
+  const tour = load(`tours/${f}`)
+  localized(file, 'name', tour.name)
+  localized(file, 'intro', tour.intro)
+  if (!seen.has(tour.cover)) errors.push(`${file}: cover: there is no item "${tour.cover ?? ''}"`)
+  if (!tour.steps?.length) errors.push(`${file}: no steps`)
+  for (const [i, s] of (tour.steps ?? []).entries()) {
+    const where = `step ${i + 1}`
+    localized(file, `${where} title`, s.title)
+    localized(file, `${where} text`, s.text)
+    if (!s.show?.length || s.show.length > 5) errors.push(`${file}: ${where}: show needs one to five items`)
+    for (const id of s.show ?? []) if (!seen.has(id)) errors.push(`${file}: ${where}: there is no item "${id}"`)
+    if (!(Math.abs(s.at?.[0]) <= 85 && Math.abs(s.at?.[1]) <= 180)) errors.push(`${file}: ${where}: "at" must be [latitude, longitude]`)
+    if (!(s.zoom >= 1 && s.zoom <= 14)) errors.push(`${file}: ${where}: zoom must be from 1 to 14`)
+  }
 }
 
 const ads = load('ads.yaml')

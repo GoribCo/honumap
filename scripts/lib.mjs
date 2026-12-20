@@ -20,4 +20,4 @@ export function itemFiles() {
 }
 
 /** Where a part of a shape comes from. Exactly one of these keys is in each entry of `shape:`. */
-export const SOURCES = ['atlas', 'official', 'gbif', 'regions', 'url', 'file']
+export const SOURCES = ['atlas', 'official', 'gbif', 'regions', 'url', 'file', 'route', 'cliopatria']

@@ -1,0 +1,18 @@
+name: { en: "Egypt of the pharaohs (New Kingdom)", bn: "ফারাওদের মিসর (নতুন রাজ্য)", hi: फ़राओ का मिस्र (नया साम्राज्य) }
+group: africa-americas
+shape:
+  - tier: historical
+    cliopatria: { name: "New Kingdom of Egypt", step: 50, year: -1350 }
+description:
+  en: |
+    This was the time of Hatshepsut, Tutankhamun and Ramesses II. The pharaohs ruled from Nubia, in today’s Sudan, up to Syria.
+
+    The pyramids were already more than a thousand years old then. These kings were buried in hidden graves in the Valley of the Kings.
+  bn: |
+    এটি হাতশেপসুত, তুতানখামেন ও দ্বিতীয় রামেসিসের সময়। ফারাওরা শাসন করতেন নুবিয়া, মানে আজকের সুদান, থেকে সিরিয়া পর্যন্ত।
+
+    পিরামিডের বয়স তখনই এক হাজার বছরের বেশি। এই রাজাদের কবর দেওয়া হতো রাজাদের উপত্যকার লুকানো সমাধিতে।
+  hi: |
+    यह हत्शेपसुत, तूतनख़ामुन और रामसेस द्वितीय का समय था। फ़राओ का राज नूबिया, यानी आज के सूडान, से सीरिया तक था।
+
+    पिरामिड तब भी एक हज़ार साल से ज़्यादा पुराने थे। इन राजाओं को “राजाओं की घाटी” में छिपी क़ब्रों में दफ़नाया गया।

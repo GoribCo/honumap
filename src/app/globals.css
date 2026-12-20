@@ -12,8 +12,10 @@
   --color-line: var(--line);
   --color-leaf: var(--leaf);
   --color-fill: var(--fill);
-  --font-sans: var(--font-text), system-ui, sans-serif;
-  --font-head: var(--font-title), var(--font-text), system-ui, sans-serif;
+  --color-bad: #b3261e;
+  --color-bad-text: var(--bad-text);
+  --font-sans: var(--font-text), var(--font-text-hi), system-ui, sans-serif;
+  --font-head: var(--font-title), var(--font-title-hi), var(--font-text), system-ui, sans-serif;
 }
 
 @layer base {
@@ -26,6 +28,7 @@
     --line: #cdd8d3;
     --leaf: #0b6b50;
     --fill: #0b6b50;
+    --bad-text: #b3261e;
     /* Height of the bar at the bottom of phones and upright tablets */
     --bar: calc(3.5rem + env(safe-area-inset-bottom));
   }
@@ -39,8 +42,10 @@
     --line: #394641;
     --leaf: #6fd0b0;
     --fill: #0f7a5c;
+    --bad-text: #ff8a80;
   }
   h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
+  :is(h1, h2, h3):lang(hi) { line-height: 1.35 !important; } /* room for the marks above the letters */
   html { -webkit-tap-highlight-color: transparent; }
   a, button { touch-action: manipulation; }
   button { cursor: pointer; }
@@ -79,8 +84,8 @@ html.dark .maplibregl-ctrl-attrib-button { filter: invert(1); }
 /* Google marks a unit that it could not fill */
 .ad:has(ins[data-ad-status='unfilled']) { display: none; }
 
-/* On phones the panel covers the bottom of the map, so the credits of the base map move up, below the "my place" button */
+/* On phones the panel covers the bottom of the map, so the credits of the base map stand on it. MapApp measures `--panel` */
 @media (max-width: 47.99rem) {
-  .maplibregl-ctrl-bottom-right { top: calc(11.5rem + env(safe-area-inset-top)); bottom: auto !important; right: 0.125rem !important; }
+  .has-panel .maplibregl-ctrl-bottom-right { bottom: var(--panel, 0px) !important; right: 0.125rem !important; }
   .maplibregl-ctrl-scale { display: none; }
 }

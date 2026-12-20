@@ -1,0 +1,23 @@
+name: { en: "Manchu", bn: "মাঞ্চু", hi: मांचू }
+local_name: "ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ"
+group: east-asia
+at_risk: nearly_extinct
+shape:
+  - tier: native
+    atlas: [manc1252]
+facts:
+  - label: { en: Speakers, bn: ভাষাভাষী, hi: बोलने वाले }
+    value: { en: "only a few old people", bn: "হাতে গোনা কয়েকজন বৃদ্ধ", hi: सिर्फ़ कुछ बुज़ुर्ग }
+description:
+  en: |
+    The Manchus ruled China from 1644 to 1912, and millions of documents were written in their language. But at court and in the cities they changed to Chinese.
+
+    Today more than ten million people call themselves Manchu, and only a few old people in one village still grew up with the language. Students learn it from the old books.
+  bn: |
+    ১৬৪৪ থেকে ১৯১২ সাল পর্যন্ত চীন শাসন করেন মাঞ্চুরা, তাঁদের ভাষায় লেখা হয় লাখ লাখ দলিল। কিন্তু দরবারে ও শহরে তাঁরা চীনা ভাষায় চলে যান।
+
+    আজ এক কোটির বেশি মানুষ নিজেদের মাঞ্চু বলেন, অথচ ছোটবেলা থেকে ভাষাটি শিখেছেন শুধু এক গ্রামের কয়েকজন বৃদ্ধ। ছাত্ররা এখন পুরোনো বই থেকে শেখে।
+  hi: |
+    मांचू लोगों ने 1644 से 1912 तक चीन पर राज किया, और उनकी भाषा में लाखों दस्तावेज़ लिखे गए। पर दरबार और शहरों में वे चीनी बोलने लगे।
+
+    आज एक करोड़ से ज़्यादा लोग ख़ुद को मांचू कहते हैं, पर बचपन से यह भाषा बोलने वाले सिर्फ़ एक गाँव के कुछ बुज़ुर्ग बचे हैं। छात्र इसे पुरानी किताबों से सीखते हैं।
