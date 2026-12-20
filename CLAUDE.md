@@ -16,6 +16,8 @@ World map of languages, peoples, animals, birds, fish and trees. Static Next.js 
 - `components/MapApp.tsx` holds what is chosen and writes it to the address (`?show=&zoom=&at=`). `WorldMap.tsx` is the only file that touches MapLibre. A new base map style drops our layers, so they are drawn again after each `style.load`.
 - MapLibre's worker is copied to `public/maplibre/` before dev and build.
 - Paths to files in `public/` go through `asset()`, absolute addresses through `absUrl()`, because of the base path of GitHub Pages.
+- `src/sw/sw.js` (served by `app/sw.js/route.ts`) makes the site work offline, in the production build only. A new kind of file in `public/` or a new outside address needs a line in its `cacheFor`.
+- `--bar` in `globals.css` is the height of the bottom bar (0 on big screens). Anything fixed to the bottom counts it in.
 - Place names on the map are in English on purpose: MapLibre may not join Bangla letters correctly. Check that before changing it.
 - `lib/mapImage.ts` draws the pictures for item pages and shared links with HarfBuzz and sharp.
 - Colours are tokens in `globals.css`; no `dark:` classes. Component classes are in `@layer components`.

@@ -20,7 +20,7 @@ const isDark = () => document.documentElement.classList.contains('dark')
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** Space that the bars and the panel cover, so that an area lands in the free part of the map. */
-const padding = () => (innerWidth < 768 ? { top: 130, bottom: Math.round(innerHeight * 0.38), left: 24, right: 24 } : { top: 90, bottom: 90, left: 400, right: 70 })
+const padding = () => (innerWidth < 768 ? { top: 130, bottom: Math.round(innerHeight * 0.38), left: 24, right: 24 } : { top: 90, bottom: 60, left: innerWidth < 1024 ? 350 : 400, right: 70 })
 
 export default function WorldMap({ shown, start, label, onReady, onMove, onPick, onFail, onBusy, onBroken }: {
   shown: Shown[]; start: Camera | null; label: string

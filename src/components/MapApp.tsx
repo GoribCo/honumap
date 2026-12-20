@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import Icon from './Icon'
 import Picker from './Picker'
+import { rememberMap } from './MapLink'
 import SiteMenu from './SiteMenu'
 import OwnAdCard from './OwnAdCard'
 import WorldMap, { type Camera, type MapHandle } from './WorldMap'
@@ -52,6 +53,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
     const c = last.current
     const at = c ? `&zoom=${+c.zoom.toFixed(1)}&at=${c.center[1].toFixed(2)},${c.center[0].toFixed(2)}` : ''
     history.replaceState(history.state, '', `${location.pathname}?show=${list.map(p => p.id).join(',')}${at}`)
+    rememberMap(location.search)
   }, [])
   const picksNow = useRef(picks)
   useEffect(() => { picksNow.current = picks; if (camera !== undefined) write(picks) }, [picks, camera, write])
@@ -91,7 +93,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
   const color = shown.find(s => s.item.id === active)?.color
 
   return (
-    <div className="fixed inset-0 overflow-hidden bg-soft">
+    <div className="fixed inset-x-0 top-0 bottom-(--bar) overflow-hidden bg-soft">
       {camera !== undefined && !broken && (
         <WorldMap shown={shown} start={camera} label={t('map.label')} onBusy={setBusy} onBroken={() => setBroken(true)}
           onFail={i => { setMessage(t('map.failed', { name: i.name })); setPicks(ps => ps.filter(p => p.id !== i.id)) }}
@@ -100,7 +102,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
       )}
       {broken && <p className="absolute inset-x-6 top-1/2 text-center text-lg">{t('map.noWebgl')} <Link className="link" href={`${items[0].url.split('/').slice(0, 2).join('/')}/all/`}>{t('nav.browse')}</Link></p>}
 
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-20 p-3 pt-[calc(0.75rem+env(safe-area-inset-top))]">
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-20 p-3 ps-[max(0.75rem,env(safe-area-inset-left))] pt-[calc(0.75rem+env(safe-area-inset-top))]">
         <Picker items={items} categories={categories} shown={shown.map(s => ({ id: s.item.id, color: s.color }))} onToggle={toggle}
           menu={<>
             <SiteMenu siteName={site.name} home={home} />
@@ -109,7 +111,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
           </>} />
       </div>
 
-      <div className="absolute end-3 top-32 z-10 flex flex-col gap-2 md:top-3">
+      <div className="absolute end-[max(0.75rem,env(safe-area-inset-right))] top-32 z-10 flex flex-col gap-2 md:top-3">
         <div className="card hidden flex-col md:flex">
           <button type="button" className="icon-button" aria-label={t('map.zoomIn')} onClick={() => handle.current?.zoomBy(1)}><Icon name="plus" /></button>
           <button type="button" className="icon-button" aria-label={t('map.zoomOut')} onClick={() => handle.current?.zoomBy(-1)}><Icon name="minus" /></button>
@@ -119,7 +121,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
       </div>
 
       {/* What is on the map, and the chosen one in detail. At the bottom on phones, on the left on big screens */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex flex-col gap-2 md:inset-x-auto md:bottom-8 md:start-3 md:top-20 md:w-90">
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex flex-col gap-2 md:inset-x-auto md:bottom-4 md:start-[max(0.75rem,env(safe-area-inset-left))] md:top-20 md:w-80 lg:bottom-8 lg:w-90">
         <section aria-label={item?.name ?? t('map.shown')} className="card pointer-events-auto flex max-h-[55dvh] flex-col rounded-b-none md:max-h-full md:rounded-b-xl">
           {/* Big screens: names use the whole width and Share follows the last one. Phones: names scroll beside Share.
               A very long name is shortened, so that its remove button always stays in view */}
@@ -128,10 +130,10 @@ export default function MapApp({ site, home, items, categories, ads }: {
               {!shown.length && <li className="px-2 py-1.5 text-dim">{t('map.empty')}</li>}
               {shown.map(s => (
                 <li key={s.item.id} className={`flex max-w-[80%] shrink-0 items-center md:max-w-full rounded-full border ${s.item.id === active ? 'border-ink' : 'border-line'}`}>
-                  <button type="button" aria-pressed={s.item.id === active} onClick={() => setActive(s.item.id)} title={s.item.name} className="flex min-h-9 min-w-0 items-center gap-2 ps-3 pe-1">
+                  <button type="button" aria-pressed={s.item.id === active} onClick={() => setActive(s.item.id)} title={s.item.name} className="flex min-h-9 min-w-0 pointer-coarse:min-h-11 items-center gap-2 ps-3 pe-1">
                     <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: s.color }} /><span className="truncate">{s.item.name}</span>
                   </button>
-                  <button type="button" aria-label={t('map.remove', { name: s.item.name })} onClick={() => toggle(s.item.id)} className="flex h-9 w-8 shrink-0 items-center justify-center rounded-full hover:bg-soft"><Icon name="close" size={14} /></button>
+                  <button type="button" aria-label={t('map.remove', { name: s.item.name })} onClick={() => toggle(s.item.id)} className="flex h-9 w-8 pointer-coarse:h-11 pointer-coarse:w-11 shrink-0 items-center justify-center rounded-full hover:bg-soft"><Icon name="close" size={14} /></button>
                 </li>
               ))}
             </ul>
@@ -139,7 +141,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
           </div>
 
           {item && (
-            <div className="overflow-y-auto overscroll-contain p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+            <div className="overflow-y-auto overscroll-contain p-4">
               <div className="flex items-start gap-2">
                 <div className="min-w-0 flex-1">
                   <h2 className="text-2xl font-bold leading-tight">{item.name}</h2>
@@ -163,7 +165,7 @@ export default function MapApp({ site, home, items, categories, ads }: {
                   {item.places.length > 0 && (
                     <div className="mt-3">
                       <p className="text-sm text-dim">{t('item.places')}</p>
-                      <ul className="-mx-2">{item.places.map(p => <li key={p.name}><button type="button" className="min-h-9 w-full rounded-lg px-2 text-start hover:bg-soft" onClick={() => handle.current?.goTo([p.at[1], p.at[0]], 8)}>{p.name}</button></li>)}</ul>
+                      <ul className="-mx-2">{item.places.map(p => <li key={p.name}><button type="button" className="min-h-9 pointer-coarse:min-h-11 w-full rounded-lg px-2 text-start hover:bg-soft" onClick={() => handle.current?.goTo([p.at[1], p.at[0]], 8)}>{p.name}</button></li>)}</ul>
                     </div>
                   )}
                   <p className="mt-3"><Link href={item.url} className="link font-bold">{t('item.more')}</Link></p>

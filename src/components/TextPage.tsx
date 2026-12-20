@@ -3,6 +3,7 @@ import { getDict, getSite } from '@/lib/content'
 import { translator } from '@/lib/i18n'
 import { asset } from '@/lib/url'
 import { homeOf } from './Document'
+import MapLink from './MapLink'
 import SiteMenu from './SiteMenu'
 
 /** Header and footer of every page that is not the map. */
@@ -10,13 +11,13 @@ export default function TextPage({ lang, children }: { lang: string; children: R
   const site = getSite(lang)
   const t = translator(getDict(lang), lang)
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-dvh flex-col pb-(--bar)">
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-fill focus:px-4 focus:py-2 focus:font-bold focus:text-white">{t('nav.skip')}</a>
       <header className="sticky top-0 z-20 border-b border-line bg-page pt-[env(safe-area-inset-top)]">
         <div className="mx-auto flex h-15 max-w-5xl items-center gap-2 px-3">
           <SiteMenu siteName={site.name} home={homeOf(lang)} />
-          <Link href={homeOf(lang)} className="flex items-center gap-2 font-head text-xl font-bold"><img src={asset('/logo.svg')} alt="" width="34" height="34" />{site.name}</Link>
-          <Link href={homeOf(lang)} className="ms-auto rounded-lg bg-fill px-4 py-2 font-bold text-white hover:opacity-90">{t('nav.map')}</Link>
+          <MapLink home={homeOf(lang)} className="flex items-center gap-2 font-head text-xl font-bold"><img src={asset('/logo.svg')} alt="" width="34" height="34" />{site.name}</MapLink>
+          <MapLink home={homeOf(lang)} className="ms-auto rounded-lg bg-fill px-4 py-2 font-bold text-white hover:opacity-90 max-lg:hidden">{t('nav.map')}</MapLink>
         </div>
       </header>
       <main id="main" tabIndex={-1} className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6">{children}</main>

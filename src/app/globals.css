@@ -26,7 +26,10 @@
     --line: #cdd8d3;
     --leaf: #0b6b50;
     --fill: #0b6b50;
+    /* Height of the bar at the bottom of phones and upright tablets */
+    --bar: calc(3.5rem + env(safe-area-inset-bottom));
   }
+  @media (min-width: 64rem) { :root { --bar: 0px; } }
   html.dark {
     color-scheme: dark;
     --page: #141a19;
@@ -38,6 +41,8 @@
     --fill: #0f7a5c;
   }
   h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
+  html { -webkit-tap-highlight-color: transparent; }
+  a, button { touch-action: manipulation; }
   button { cursor: pointer; }
   :focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
 }
@@ -55,6 +60,9 @@
 @layer components { .pop { animation: pop 140ms ease-out; } }
 @media (max-width: 47.99rem) { .sheet { animation: up 200ms ease-out; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+
+/* Installed as an app: pulling down must not load the page again */
+@media (display-mode: standalone) { html, body { overscroll-behavior-y: none; } }
 
 /* MapLibre */
 .maplibregl-map { font: inherit !important; }

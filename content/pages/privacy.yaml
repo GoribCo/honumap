@@ -11,11 +11,15 @@ sections:
   - heading: { en: In your browser, bn: আপনার ব্রাউজারে }
     text:
       en: |
-        Your choice of colours and of the flat map or the globe is stored in your own browser. It is not sent to anybody.
+        Your choice of colours and of the flat map or the globe is stored in your own browser. It is not sent to anybody. What was last on the map is kept until you close the tab.
+
+        So that the site also opens without internet, your browser keeps its pages and the items and parts of the map that you have looked at. You can remove all of this in your browser by deleting the data of this site.
 
         If you press “Show my place”, your browser asks for permission first. Your position is used only to move the map on your device.
       bn: |
-        আপনার পছন্দের রং এবং সমতল মানচিত্র বা গোলকের পছন্দ আপনার নিজের ব্রাউজারে জমা থাকে। কাউকে পাঠানো হয় না।
+        আপনার পছন্দের রং এবং সমতল মানচিত্র বা গোলকের পছন্দ আপনার নিজের ব্রাউজারে জমা থাকে। কাউকে পাঠানো হয় না। মানচিত্রে শেষে কী ছিল, তা ট্যাব বন্ধ করা পর্যন্ত মনে রাখা হয়।
+
+        ইন্টারনেট ছাড়াও যেন সাইটটি খোলে, সে জন্য আপনার ব্রাউজার সাইটের পাতা এবং আপনি যেসব বিষয় ও মানচিত্রের অংশ দেখেছেন, সেগুলো জমা রাখে। ব্রাউজারে এই সাইটের তথ্য মুছে দিলে সবই মুছে যাবে।
 
         “আমার অবস্থান দেখান” চাপলে ব্রাউজার আগে অনুমতি চায়। আপনার অবস্থান শুধু আপনার ডিভাইসে মানচিত্র সরাতে কাজে লাগে।
   - heading: { en: Other services, bn: অন্য সেবা }

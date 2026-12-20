@@ -1,12 +1,20 @@
 # Every text of the interface, in every site language.
 nav.menu: { en: Menu, bn: মেনু }
 nav.close: { en: Close, bn: বন্ধ করুন }
+nav.main: { en: Main pages, bn: প্রধান পাতা }
 nav.map: { en: Map, bn: মানচিত্র }
 nav.browse: { en: All items, bn: সব কিছু }
 nav.about: { en: About, bn: পরিচিতি }
 nav.sources: { en: Sources, bn: তথ্যের উৎস }
 nav.privacy: { en: Privacy, bn: গোপনীয়তা }
 nav.skip: { en: Skip to the content, bn: মূল লেখায় যান }
+
+install.button: { en: Install the app, bn: অ্যাপ হিসেবে রাখুন }
+install.ios:
+  en: 'In Safari, tap Share (perhaps behind the ••• button) and then “Add to Home Screen”.'
+  bn: 'সাফারিতে শেয়ার বোতামে চাপুন (••• বোতামের ভেতরেও থাকতে পারে), তারপর “Add to Home Screen” বেছে নিন।'
+offline.title: { en: The honuman has no internet here., bn: হনুমানের এখানে ইন্টারনেট নেই। }
+offline.text: { en: This page is not saved on your device yet. Open it again when you are online., bn: এই পাতাটি এখনো আপনার ডিভাইসে জমা হয়নি। ইন্টারনেট পেলে আবার খুলুন। }
 
 settings.language: { en: Language of the site, bn: সাইটের ভাষা }
 settings.theme: { en: Colours, bn: রং }

@@ -70,6 +70,15 @@ Push to `main` on GitHub, then choose **Settings → Pages → Source: GitHub Ac
 
 Own domain: set it in **Settings → Pages → Custom domain** and run the workflow again. All addresses follow.
 
+## As an app on phones and tablets
+
+People can install the site from their browser; it then opens full screen with its own icon. This needs https, which GitHub Pages has.
+
+- Below 1024 px wide there is a bar at the bottom (`components/BottomBar.tsx`); wider screens have the ☰ button.
+- "Install the app" in the menu shows only where the browser can install: directly in Chrome and Edge, as steps on iPhone and iPad.
+- `src/sw/sw.js` is the service worker. It saves the list pages in advance, and each item page, shape and part of the base map once somebody has seen it. A new build replaces the pages at the next visit. It never saves map parts in advance, because OpenFreeMap does not allow bulk downloads.
+- It is off in `npm run dev`. To test it, build and serve `out/` on localhost.
+
 ## How far it grows
 
 Tested with 1,112 items: the build takes about a minute, the list stays quick, and the site is about 400 MB. GitHub Pages allows 1 GB, so plan another host before about 2,500 items.

@@ -5,7 +5,9 @@ import config from '@/config'
 import { adsOn, getDict, getLanguages, getSite } from '@/lib/content'
 import { absUrl, asset } from '@/lib/url'
 import { I18nProvider } from './I18n'
+import BottomBar from './BottomBar'
 import JsonLd from './JsonLd'
+import ServiceWorker from './ServiceWorker'
 import ThemeProvider from './ThemeProvider'
 
 // Both families have Latin and Bangla letters. Browsers fetch the Bangla file only for pages with Bangla text
@@ -19,7 +21,7 @@ export function rootMetadata(lang: string): Metadata {
     title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
     description: site.description,
     // `manifest` and the icons of public/ need the base path
-    manifest: asset('/manifest.json'),
+    manifest: asset(`/manifest/${lang}.json`),
     appleWebApp: { title: site.name, capable: true },
     openGraph: { siteName: site.name, type: 'website', locale: lang, images: [{ url: absUrl(`/og/${lang}/site.png`), width: 1200, height: 630 }] },
     twitter: { card: 'summary_large_image' },
@@ -48,10 +50,13 @@ export default function Document({ lang, children }: { lang: string; children: R
         <link rel="apple-touch-icon" href={asset('/apple-touch-icon.png')} />
         {/* Before the first paint, so that the page does not flash white in dark mode */}
         <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}` }} />
+        {/* Keeps the browser's offer to install the app for the button in the menu: lib/install.ts */}
+        <script dangerouslySetInnerHTML={{ __html: `addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installPrompt=e;dispatchEvent(new Event('installchange'))});addEventListener('appinstalled',function(){window.installPrompt=null;dispatchEvent(new Event('installchange'))})` }} />
         <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': absUrl('/#site'), name: site.name, url: absUrl('/'), description: site.description, inLanguage: getLanguages().map(l => l.code) }} />
       </head>
       <body className={`${text.variable} ${title.variable} min-h-dvh bg-page font-sans text-ink antialiased`}>
-        <ThemeProvider><I18nProvider lang={lang} dict={getDict(lang)} languages={getLanguages()}>{children}</I18nProvider></ThemeProvider>
+        <ThemeProvider><I18nProvider lang={lang} dict={getDict(lang)} languages={getLanguages()}>{children}<BottomBar home={homeOf(lang)} /></I18nProvider></ThemeProvider>
+        <ServiceWorker />
       </body>
     </html>
   )

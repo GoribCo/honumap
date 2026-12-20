@@ -92,8 +92,8 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
 
       {open && (
         <div id="picker-list" role="region" aria-label={current?.name ?? t('pick.all')}
-          className={`card z-30 overflow-y-auto overscroll-contain p-2 md:pop md:absolute md:inset-x-0 md:bottom-auto md:top-full md:mt-2 md:max-h-[calc(100dvh-9rem)] md:rounded-xl ${
-            open === 'type' ? 'sheet fixed inset-x-0 bottom-0 max-h-[60dvh] rounded-b-none pb-[calc(0.5rem+env(safe-area-inset-bottom))]' : 'pop absolute inset-x-3 top-[4.25rem] max-h-[45dvh]'}`}>
+          className={`card z-30 overflow-y-auto overscroll-contain p-2 md:pop md:absolute md:inset-x-0 md:bottom-auto md:top-full md:mt-2 md:max-h-[calc(100dvh-7rem-var(--bar))] md:rounded-xl ${
+            open === 'type' ? 'sheet fixed inset-x-0 bottom-(--bar) max-h-[60dvh] rounded-b-none' : 'pop absolute inset-x-3 top-[4.25rem] max-h-[45dvh]'}`}>
           {open === 'type' && (
             <div className="sticky -top-2 z-10 -mx-2 -mt-2 flex items-center justify-between bg-page px-4 pt-2 md:hidden">
               <strong className="font-head text-xl">{current?.name ?? t('pick.all')}</strong>
