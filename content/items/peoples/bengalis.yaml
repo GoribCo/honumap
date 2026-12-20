@@ -1,0 +1,16 @@
+name: { en: Bengalis, bn: বাঙালি }
+shape:
+  - tier: language-area
+    atlas: [beng1280, chit1275, sylh1242]
+note:
+  en: There is no open map of this people that a site with ads may use. The map shows the area of their language instead, which is close but not the same.
+  bn: এই জনগোষ্ঠীর এমন উন্মুক্ত মানচিত্র নেই, যা বিজ্ঞাপনসহ সাইটে ব্যবহার করা যায়। তাই এখানে তাঁদের ভাষার এলাকা দেখানো হয়েছে; এটি কাছাকাছি, কিন্তু হুবহু এক নয়।
+description:
+  en: |
+    Bengalis are the people of Bengal, the region around the delta of the Ganges and the Brahmaputra. Today it is divided between Bangladesh and India.
+
+    Large communities also live in the United Kingdom, the Gulf states, the United States and elsewhere. The map does not show them.
+  bn: |
+    বাঙালিরা বঙ্গ অঞ্চলের মানুষ, গঙ্গা ও ব্রহ্মপুত্রের বদ্বীপ ঘিরে যার অবস্থান। আজ এই অঞ্চল বাংলাদেশ ও ভারতে ভাগ হয়ে আছে।
+
+    যুক্তরাজ্য, উপসাগরীয় দেশ, যুক্তরাষ্ট্রসহ আরও অনেক জায়গায় বড় বাঙালি সমাজ আছে। মানচিত্রে সেগুলো দেখানো হয়নি।

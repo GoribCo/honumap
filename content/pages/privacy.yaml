@@ -1,0 +1,47 @@
+title: { en: Privacy, bn: গোপনীয়তা }
+description:
+  en: What HonuMap stores and which other services it uses.
+  bn: হনুম্যাপ কী জমা রাখে এবং অন্য কোন সেবা ব্যবহার করে।
+sections:
+  - text:
+      en: |
+        HonuMap has no accounts and no visitor statistics.
+      bn: |
+        হনুম্যাপে কোনো অ্যাকাউন্ট নেই, দর্শকের কোনো পরিসংখ্যানও রাখা হয় না।
+  - heading: { en: In your browser, bn: আপনার ব্রাউজারে }
+    text:
+      en: |
+        Your choice of colours and of the flat map or the globe is stored in your own browser. It is not sent to anybody.
+
+        If you press “Show my place”, your browser asks for permission first. Your position is used only to move the map on your device.
+      bn: |
+        আপনার পছন্দের রং এবং সমতল মানচিত্র বা গোলকের পছন্দ আপনার নিজের ব্রাউজারে জমা থাকে। কাউকে পাঠানো হয় না।
+
+        “আমার অবস্থান দেখান” চাপলে ব্রাউজার আগে অনুমতি চায়। আপনার অবস্থান শুধু আপনার ডিভাইসে মানচিত্র সরাতে কাজে লাগে।
+  - heading: { en: Other services, bn: অন্য সেবা }
+    text:
+      en: |
+        The site is served by GitHub Pages and the base map by OpenFreeMap. As with every website, they receive your IP address and which files your browser asks for.
+      bn: |
+        সাইটটি চলে গিটহাব পেজেসে, মূল মানচিত্র আসে ওপেনফ্রিম্যাপ থেকে। যেকোনো ওয়েবসাইটের মতো তারা আপনার আইপি ঠিকানা এবং ব্রাউজার কোন ফাইল চাইছে, তা পায়।
+  - heading: { en: Ads, bn: বিজ্ঞাপন }
+    when: no-ads
+    text:
+      en: |
+        There are no ads on this site.
+      bn: |
+        এই সাইটে কোনো বিজ্ঞাপন নেই।
+  - heading: { en: Our own ads, bn: আমাদের নিজস্ব বিজ্ঞাপন }
+    when: own-ads
+    text:
+      en: |
+        Some pages show ads that we place ourselves. They are plain pictures with a link and do not track you. After a click, the rules of the other website apply.
+      bn: |
+        কিছু পাতায় আমাদের নিজেদের বসানো বিজ্ঞাপন আছে। এগুলো শুধু ছবি আর লিংক, আপনাকে অনুসরণ করে না। ক্লিক করার পর অন্য ওয়েবসাইটের নিয়ম চলবে।
+  - heading: { en: Google ads, bn: গুগল বিজ্ঞাপন }
+    when: google-ads
+    text:
+      en: |
+        Google and its partners show ads on this site. They use cookies to choose and measure ads, also from your earlier visits to this and other websites. You can switch off personalised ads in the [Google Ads Settings](https://adssettings.google.com). Read [how Google uses data](https://policies.google.com/technologies/partner-sites).
+      bn: |
+        এই সাইটে গুগল ও তার সহযোগীরা বিজ্ঞাপন দেখায়। বিজ্ঞাপন বাছাই ও পরিমাপের জন্য তারা কুকি ব্যবহার করে, এই সাইট ও অন্য সাইটে আপনার আগের যাওয়া-আসা থেকেও। [গুগল বিজ্ঞাপন সেটিংসে](https://adssettings.google.com) ব্যক্তিগত পছন্দভিত্তিক বিজ্ঞাপন বন্ধ করা যায়। পড়ুন [গুগল কীভাবে তথ্য ব্যবহার করে](https://policies.google.com/technologies/partner-sites)।

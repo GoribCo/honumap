@@ -1,0 +1,14 @@
+name: { en: Giant sequoia, bn: জায়ান্ট সেকোয়া }
+local_name: Sequoiadendron giganteum
+shape:
+  - tier: sightings
+    gbif: { taxon: 2684120, within: [-121.2, 35.6, -118, 39.3], size: 5 }
+description:
+  en: |
+    Giant sequoias are the largest trees on Earth by volume. They grow wild only on the western slopes of the Sierra Nevada in California.
+
+    They are planted in parks in many countries. The map shows only the region where they are native.
+  bn: |
+    আয়তনের হিসাবে জায়ান্ট সেকোয়া পৃথিবীর সবচেয়ে বড় গাছ। বুনো অবস্থায় এটি শুধু ক্যালিফোর্নিয়ার সিয়েরা নেভাদার পশ্চিম ঢালে জন্মায়।
+
+    অনেক দেশের পার্কে এই গাছ লাগানো হয়েছে। মানচিত্রে শুধু এর নিজস্ব অঞ্চল দেখানো হয়েছে।

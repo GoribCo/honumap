@@ -1,0 +1,22 @@
+name: { en: Royal Bengal tiger, bn: রয়েল বেঙ্গল টাইগার }
+local_name: Panthera tigris tigris
+group: cats
+search: [tiger, বাঘ, Sundarbans, সুন্দরবন]
+places:
+  - { name: { en: Sundarbans, bn: সুন্দরবন }, at: [21.95, 89.18] }
+  - { name: { en: Corbett National Park, bn: করবেট জাতীয় উদ্যান }, at: [29.53, 78.77] }
+  - { name: { en: Ranthambore National Park, bn: রণথম্ভোর জাতীয় উদ্যান }, at: [26.02, 76.5] }
+  - { name: { en: Chitwan National Park, bn: চিতওয়ান জাতীয় উদ্যান }, at: [27.5, 84.33] }
+  - { name: { en: Royal Manas National Park, bn: রয়্যাল মানস জাতীয় উদ্যান }, at: [26.8, 90.95] }
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219416, countries: [IN, BD, NP, BT], since: 1990, size: 4 }
+description:
+  en: |
+    The Bengal tiger lives in India, Bangladesh, Nepal and Bhutan. Most are in India. In the Sundarbans, the mangrove forest shared by Bangladesh and India, tigers swim between the islands.
+
+    The pins mark some well-known places to which tigers are tied. Between the marked areas there are often no tigers at all.
+  bn: |
+    বেঙ্গল টাইগার ভারত, বাংলাদেশ, নেপাল ও ভুটানে থাকে, সবচেয়ে বেশি ভারতে। বাংলাদেশ ও ভারতের ম্যানগ্রোভ বন সুন্দরবনে বাঘ সাঁতরে এক দ্বীপ থেকে আরেক দ্বীপে যায়।
+
+    পিনগুলো বাঘের কয়েকটি পরিচিত এলাকা দেখায়। চিহ্নিত এলাকাগুলোর মাঝখানে অনেক জায়গায় কোনো বাঘ নেই।

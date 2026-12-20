@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@variant dark (&:is(.dark *));
+
+/* Colour tokens that switch with the theme, so components need no dark: classes. The colours of the things on the map
+   are COLORS in lib/types.ts. */
+@theme inline {
+  --color-page: var(--page);
+  --color-soft: var(--soft);
+  --color-ink: var(--ink);
+  --color-dim: var(--dim);
+  --color-line: var(--line);
+  --color-leaf: var(--leaf);
+  --color-fill: var(--fill);
+  --font-sans: var(--font-text), system-ui, sans-serif;
+  --font-head: var(--font-title), var(--font-text), system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --page: #ffffff;
+    --soft: #eaf0ed;
+    --ink: #1b2321;
+    --dim: #55625e;
+    --line: #cdd8d3;
+    --leaf: #0b6b50;
+    --fill: #0b6b50;
+  }
+  html.dark {
+    color-scheme: dark;
+    --page: #141a19;
+    --soft: #212b28;
+    --ink: #eaf0ed;
+    --dim: #a7b5b0;
+    --line: #394641;
+    --leaf: #6fd0b0;
+    --fill: #0f7a5c;
+  }
+  h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
+}
+
+/* In a layer, so that utilities such as md:hidden win */
+@layer components {
+  .card { @apply rounded-xl border border-line bg-page shadow-lg; }
+  .icon-button { @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-lg hover:bg-soft; }
+  .link { @apply text-leaf underline underline-offset-4; }
+}
+
+/* Motion: short, and off for people who ask for less */
+@keyframes pop { from { opacity: 0; translate: 0 -0.375rem; } }
+@keyframes up { from { translate: 0 100%; } }
+@layer components { .pop { animation: pop 140ms ease-out; } }
+@media (max-width: 47.99rem) { .sheet { animation: up 200ms ease-out; } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+
+/* MapLibre */
+.maplibregl-map { font: inherit !important; }
+.maplibregl-popup-content { background: var(--page) !important; color: var(--ink); border-radius: 0.75rem !important; padding: 0.625rem 0.875rem !important; box-shadow: 0 4px 16px rgb(0 0 0 / 0.25) !important; }
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: var(--page) !important; }
+.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: var(--page) !important; }
+.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--page) !important; }
+.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--page) !important; }
+.maplibregl-ctrl-attrib { font-size: 0.6875rem; }
+html.dark .maplibregl-ctrl-attrib { background: rgb(20 26 25 / 0.8) !important; color: var(--dim); }
+html.dark .maplibregl-ctrl-attrib a { color: var(--dim); }
+html.dark .maplibregl-ctrl-attrib-button { filter: invert(1); }
+
+/* Google marks a unit that it could not fill */
+.ad:has(ins[data-ad-status='unfilled']) { display: none; }
+
+/* On phones the panel covers the bottom of the map, so the credits of the base map move up, below the "my place" button */
+@media (max-width: 47.99rem) {
+  .maplibregl-ctrl-bottom-right { top: calc(11.5rem + env(safe-area-inset-top)); bottom: auto !important; right: 0.125rem !important; }
+  .maplibregl-ctrl-scale { display: none; }
+}

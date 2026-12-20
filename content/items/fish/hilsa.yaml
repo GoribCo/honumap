@@ -1,0 +1,15 @@
+name: { en: Hilsa, bn: ইলিশ }
+local_name: Tenualosa ilisha
+search: [ilish]
+shape:
+  - tier: sightings
+    gbif: { taxon: 2413382, within: [45, 4, 101, 32], size: 3 }
+description:
+  en: |
+    The hilsa is the national fish of Bangladesh. It lives in the sea and swims up the rivers, such as the Padma and the Meghna, to lay its eggs.
+
+    Few open records exist for this fish, so the real area is certainly larger than the map shows.
+  bn: |
+    ইলিশ বাংলাদেশের জাতীয় মাছ। এটি সাগরে থাকে এবং ডিম পাড়তে পদ্মা ও মেঘনার মতো নদীতে উঠে আসে।
+
+    এই মাছের উন্মুক্ত তথ্য কম, তাই আসল এলাকা মানচিত্রের চেয়ে নিশ্চয়ই বড়।

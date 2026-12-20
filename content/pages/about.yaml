@@ -1,0 +1,34 @@
+title: { en: About HonuMap, bn: হনুম্যাপ পরিচিতি }
+description:
+  en: What HonuMap shows, how exact the map is, and why it has this name.
+  bn: হনুম্যাপ কী দেখায়, মানচিত্র কতটা নির্ভুল, আর নামটা এমন কেন।
+sections:
+  - text:
+      en: |
+        HonuMap shows on one world map where languages are spoken, where peoples live, and where animals, birds, fish and trees are found. Choose up to five things and compare them. Country borders do not matter: an area goes as far as the language or the animal does.
+
+        Every map has its own link. Press Share and send it to somebody, and they see what you see.
+      bn: |
+        কোন ভাষা কোথায় চলে, কোন জাতির মানুষ কোথায় থাকে, আর কোন প্রাণী, পাখি, মাছ ও গাছ কোথায় পাওয়া যায়, হনুম্যাপ তা এক বিশ্বমানচিত্রে দেখায়। একসঙ্গে পাঁচটি পর্যন্ত বেছে নিয়ে তুলনা করুন। দেশের সীমানা এখানে বড় কথা নয়: ভাষা বা প্রাণী যত দূর, এলাকাও তত দূর।
+
+        প্রতিটি মানচিত্রের নিজস্ব লিংক আছে। শেয়ার চেপে কাউকে পাঠালে তিনিও ঠিক আপনার মানচিত্রটিই দেখবেন।
+  - heading: { en: 'Why “HonuMap”?', bn: নাম “হনুম্যাপ” কেন? }
+    text:
+      en: |
+        “Honuman” is the Bangla word for the langur, a clever-looking monkey with a black face and a long tail. One honuman sat down to map the whole world and found that there is a lot of information in it. That honuman is the maker of this site.
+      bn: |
+        এক হনুমান বসেছিল সারা দুনিয়ার মানচিত্র আঁকতে। বসে দেখে, দুনিয়ায় তথ্যের শেষ নেই! সেই হনুমানটি এই সাইটের নির্মাতা নিজেই।
+  - heading: { en: How exact is the map?, bn: মানচিত্র কতটা নির্ভুল? }
+    text:
+      en: |
+        The areas are approximate. Languages and peoples mix, and nobody can draw one exact line around them. Many places have several languages, also where the map shows only one.
+
+        For animals, birds, fish and trees the map shows where somebody saw one and recorded it. An empty place can mean that the animal is not there, or that nobody has reported it.
+
+        The borders and names on the base map come from OpenStreetMap. HonuMap takes no side in disputes about borders.
+      bn: |
+        এলাকাগুলো আনুমানিক। ভাষা ও মানুষ মিলেমিশে থাকে, তাদের ঘিরে একদম ঠিক একটা দাগ টানা যায় না। অনেক জায়গায় একাধিক ভাষা চলে, মানচিত্রে একটি দেখালেও।
+
+        প্রাণী, পাখি, মাছ ও গাছের বেলায় মানচিত্র দেখায়, কোথায় কেউ সেটি দেখে নথিভুক্ত করেছেন। ফাঁকা জায়গার মানে হতে পারে সেখানে প্রাণীটি নেই, অথবা কেউ এখনো জানাননি।
+
+        মূল মানচিত্রের সীমানা ও নাম ওপেনস্ট্রিটম্যাপ থেকে নেওয়া। সীমানা নিয়ে কোনো বিরোধে হনুম্যাপ কোনো পক্ষ নেয় না।

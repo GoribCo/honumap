@@ -1,0 +1,15 @@
+name: { en: Oriental magpie-robin, bn: দোয়েল }
+local_name: Copsychus saularis
+search: [doel, doyel]
+shape:
+  - tier: sightings
+    gbif: { taxon: 2492680, within: [60, -12, 128, 38], size: 3, min: 3 }
+description:
+  en: |
+    The doel is the national bird of Bangladesh. It is a small black and white bird that sings from rooftops and trees, often early in the morning.
+
+    It lives in gardens, villages and open woods from Pakistan to southern China and Indonesia.
+  bn: |
+    দোয়েল বাংলাদেশের জাতীয় পাখি। সাদা-কালো এই ছোট পাখি ছাদে ও গাছে বসে গান গায়, বিশেষ করে ভোরে।
+
+    পাকিস্তান থেকে দক্ষিণ চীন ও ইন্দোনেশিয়া পর্যন্ত বাগান, গ্রাম ও খোলা বনে এরা থাকে।

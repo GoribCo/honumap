@@ -1,0 +1,16 @@
+name: { en: Gray langur (honuman), bn: হনুমান (ধূসর ল্যাঙ্গুর) }
+local_name: Semnopithecus
+group: monkeys
+search: [honuman, hanuman, langur, হনুমান]
+shape:
+  - tier: sightings
+    gbif: { taxon: 2436563, within: [60, 5, 98, 38], size: 3 }
+description:
+  en: |
+    This is the real honuman: a silver-grey monkey with a black face and a very long tail. Gray langurs live in India, Bangladesh, Nepal, Sri Lanka, Bhutan and Pakistan, in forests and also in towns.
+
+    They eat mostly leaves, fruit and flowers. In many places people feed them, because they are linked with the god Hanuman.
+  bn: |
+    এই হলো আসল হনুমান: রুপালি-ধূসর লোম, কালো মুখ আর খুব লম্বা লেজ। ভারত, বাংলাদেশ, নেপাল, শ্রীলঙ্কা, ভুটান ও পাকিস্তানে এরা থাকে, বনে যেমন, শহরেও তেমন।
+
+    এরা মূলত পাতা, ফল ও ফুল খায়। ভগবান হনুমানের সঙ্গে সম্পর্ক থাকায় অনেক জায়গায় মানুষ এদের খাবার দেয়।

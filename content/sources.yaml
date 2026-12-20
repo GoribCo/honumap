@@ -1,0 +1,26 @@
+# Where the shapes come from. The key is the one used in `shape:` of an item (or its `source:`).
+atlas:
+  name: Atlas of the World's Languages (Asher & Moseley 2007), digitised by Glottography
+  url: https://github.com/Glottography/asher2007world
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+official:
+  name: Official languages by country (Wikipedia contributors 2024), prepared by Glottography
+  url: https://github.com/Glottography/wikipedia2024officiallang
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+gbif:
+  name: GBIF, records with a CC0 or CC BY license
+  url: https://www.gbif.org
+  license: CC0 and CC BY 4.0
+  license_url: https://www.gbif.org/terms
+regions:
+  name: Natural Earth, borders of countries and states
+  url: https://www.naturalearthdata.com
+  license: Public domain
+  license_url: https://www.naturalearthdata.com/about/terms-of-use/
+awmc:
+  name: Ancient World Mapping Center
+  url: https://github.com/AWMC/geodata
+  license: ODbL 1.0
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/

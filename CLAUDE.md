@@ -1,0 +1,21 @@
+# HonuMap
+
+World map of languages, peoples, animals, birds, fish and trees. Static Next.js export, YAML content, GitHub Pages. No server or database. "Honuman" is a joke about the maker and the langur, never about the god Hanuman. `README.md` has the content format, shapes, deployment and ads.
+
+## Rules
+
+- Everything an editor may change is in `content/`. Every text exists in all site languages (en, bn). Add a rule to `scripts/check-content.mjs` when a new content mistake becomes possible.
+- Data only from sources that allow commercial use. Name each in `sources.yaml`. Say on the page when an area is a stand-in or has gaps.
+- Nothing over the map but the controls: no Google ads there.
+- Anything new that is stored in the browser or sent to another service goes on the Privacy page in every language.
+
+## Code
+
+- `src/lib/content.ts`: every loader, build time only. `src/lib/types.ts` has the colours of the things on the map.
+- The site language is in the address: `/` is the first language, `/bn/` the map in Bangla, everything else is `/{lang}/…`. Two root layouts (`app/(home)`, `app/[lang]`) share `components/Document.tsx`, so `<html lang>` is right in the static files; hence `global-not-found.tsx`.
+- `components/MapApp.tsx` holds what is chosen and writes it to the address (`?show=&zoom=&at=`). `WorldMap.tsx` is the only file that touches MapLibre. A new base map style drops our layers, so they are drawn again after each `style.load`.
+- MapLibre's worker is copied to `public/maplibre/` before dev and build.
+- Paths to files in `public/` go through `asset()`, absolute addresses through `absUrl()`, because of the base path of GitHub Pages.
+- Place names on the map are in English on purpose: MapLibre may not join Bangla letters correctly. Check that before changing it.
+- `lib/mapImage.ts` draws the pictures for item pages and shared links with HarfBuzz and sharp.
+- Colours are tokens in `globals.css`; no `dark:` classes. Component classes are in `@layer components`.

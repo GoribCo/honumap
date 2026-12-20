@@ -1,0 +1,11 @@
+# Your own ads: a picture with a button. The picture lies in public/ads/.
+example:
+  draft: true # remove this line to show the ad
+  image: example.svg
+  title: { en: Your ad here, bn: আপনার বিজ্ঞাপন এখানে }
+  text: { en: One short sentence about what you offer., bn: কী দিচ্ছেন, এক ছোট বাক্যে। }
+  button: { en: Visit the shop, bn: দোকান দেখুন }
+  link: https://example.com/
+  categories: [animals, birds] # optional: only beside these types
+  from: 2026-12-20 # optional
+  until: 2027-12-31 # optional: the last day

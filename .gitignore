@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.data
+.idea
+.DS_Store
+tsconfig.tsbuildinfo
+next-env.d.ts
+public/maplibre

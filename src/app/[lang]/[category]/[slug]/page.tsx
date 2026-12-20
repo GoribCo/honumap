@@ -1,0 +1,71 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { alternates, homeOf } from '@/components/Document'
+import GoogleAd from '@/components/GoogleAd'
+import JsonLd from '@/components/JsonLd'
+import OwnAdCard from '@/components/OwnAdCard'
+import SourceList from '@/components/SourceList'
+import TextPage from '@/components/TextPage'
+import { getAds, getCategories, getDict, getItems, getLanguages } from '@/lib/content'
+import { translator } from '@/lib/i18n'
+import { COLORS } from '@/lib/types'
+import { absUrl, asset } from '@/lib/url'
+
+// One page for each item, such as /en/languages/bangla/: a picture of the map, the whole text and the sources.
+type Props = { params: Promise<{ lang: string; category: string; slug: string }> }
+export const dynamicParams = false
+export const generateStaticParams = () => getLanguages().flatMap(l => getItems(l.code).map(i => ({ lang: l.code, category: i.category, slug: i.id })))
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lang, category: page, slug } = await params
+  const item = getItems(lang).find(i => i.id === slug)!
+  const title = translator(getDict(lang), lang)('item.where', { name: item.name })
+  const images = [{ url: absUrl(`/og/${lang}/${slug}.png`), width: 1200, height: 630 }]
+  return { title, description: item.intro, alternates: alternates(lang, l => `/${l}/${page}/${slug}/`), openGraph: { title, description: item.intro, type: 'article', images } }
+}
+
+export default async function Page({ params }: Props) {
+  const { lang, category: page, slug } = await params
+  const t = translator(getDict(lang), lang)
+  const items = getItems(lang)
+  const item = items.find(i => i.id === slug)!
+  const category = getCategories(lang).find(c => c.id === page)!
+  const others = items.filter(i => i.category === page && i.id !== slug).slice(0, 8)
+  const onMap = `${homeOf(lang)}?show=${slug}`
+  const heading = 'mb-2 mt-8 text-2xl font-bold'
+  return (
+    <TextPage lang={lang}>
+      <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
+        { '@type': 'Article', headline: t('item.where', { name: item.name }), description: item.intro, inLanguage: lang, image: absUrl(`/og/${lang}/${slug}.png`), url: absUrl(item.url), isPartOf: { '@id': absUrl('/#site') } },
+        { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: category.name, item: absUrl(`/${lang}/${page}/`) }, { '@type': 'ListItem', position: 2, name: item.name }] },
+      ] }} />
+      <p className="mb-1"><Link href={`/${lang}/${page}/`} className="link">{category.name}</Link></p>
+      <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{item.name}</h1>
+      {item.localName && item.localName !== item.name && <p className="mt-1 text-xl text-dim">{item.localName}</p>}
+
+      <Link href={onMap} className="group relative mt-6 block">
+        <img src={asset(`/picture/${slug}.png`)} alt={t('item.mapOf', { name: item.name })} width="1200" height="630" className="w-full rounded-xl border border-line" />
+        <span className="absolute bottom-4 end-4 rounded-lg bg-fill px-5 py-2.5 font-bold text-white shadow-lg group-hover:opacity-90">{t('item.open')}</span>
+      </Link>
+      <ul aria-label={t('item.legend')} className="mt-3 flex flex-wrap gap-x-6 gap-y-1">
+        {item.tiers.map(tier => <li key={tier} className="flex items-center gap-2"><span className="h-3.5 w-6 rounded border" style={{ borderColor: COLORS[0], background: `color-mix(in srgb, ${COLORS[0]} ${tier === 'official' ? 22 : 60}%, transparent)` }} />{t(`tier.${tier}`)}</li>)}
+      </ul>
+
+      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
+        <article className="max-w-2xl text-lg">
+          {item.description.map(p => <p key={p} className="mb-4 leading-relaxed">{p}</p>)}
+          {item.facts.length > 0 && <dl className="my-6 space-y-3">{item.facts.map(f => <div key={f.label}><dt className="text-base text-dim">{f.label}</dt><dd className="text-xl font-bold">{f.value}</dd></div>)}</dl>}
+          {item.places.length > 0 && <><h2 className={heading}>{t('item.places')}</h2><ul className="list-disc ps-5">{item.places.map(p => <li key={p.name}><Link className="link" href={`${onMap}&zoom=8&at=${p.at[0]},${p.at[1]}`}>{p.name}</Link></li>)}</ul></>}
+          {item.note && <><h2 className={heading}>{t('item.about')}</h2><p className="leading-relaxed">{item.note}</p></>}
+          <GoogleAd className="my-8" />
+          <h2 className={heading}>{t('item.sources')}</h2>
+          <SourceList sources={item.sources} license={t('item.license')} />
+        </article>
+        <div className="space-y-8">
+          <OwnAdCard ads={getAds(lang)} category={page} />
+          {others.length > 0 && <nav aria-label={category.name}><h2 className="mb-1 text-xl font-bold">{t('item.others', { name: category.name })}</h2><ul>{others.map(i => <li key={i.id}><Link href={i.url} className="inline-block py-1.5 text-leaf hover:underline">{i.name}</Link></li>)}</ul></nav>}
+        </div>
+      </div>
+    </TextPage>
+  )
+}

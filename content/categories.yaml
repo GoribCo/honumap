@@ -1,0 +1,21 @@
+# The types in the top bar, in this order. The name is the folder in content/items/.
+# `groups` is optional: with groups, each item in the folder needs a `group:`.
+languages:
+  name: { en: Languages, bn: ভাষা }
+peoples:
+  name: { en: Peoples, bn: জাতিগোষ্ঠী }
+religions:
+  name: { en: Religions, bn: ধর্ম }
+history:
+  name: { en: History, bn: ইতিহাস }
+animals:
+  name: { en: Animals, bn: প্রাণী }
+  groups:
+    cats: { en: Big cats, bn: বড় বিড়াল }
+    monkeys: { en: Monkeys, bn: বানর ও হনুমান }
+birds:
+  name: { en: Birds, bn: পাখি }
+fish:
+  name: { en: Fish, bn: মাছ }
+trees:
+  name: { en: Trees, bn: গাছ }

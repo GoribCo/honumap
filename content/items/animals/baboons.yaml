@@ -1,0 +1,16 @@
+name: { en: Baboons, bn: বেবুন }
+local_name: Papio
+group: monkeys
+search: [Baboon, monkey]
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219585, within: [-19, -36, 56, 28], size: 3 }
+description:
+  en: |
+    Baboons are large monkeys that live mostly on the ground. The several species, among them the olive, yellow, chacma, Guinea and hamadryas baboon, are shown together.
+
+    They live in Africa south of the Sahara. The hamadryas baboon also lives in the south-west of Arabia.
+  bn: |
+    বেবুন বড় আকারের বানর, বেশির ভাগ সময় মাটিতেই কাটায়। জলপাই, হলুদ, চাকমা, গিনি ও হামাদ্রিয়াসসহ কয়েকটি প্রজাতি এখানে একসঙ্গে দেখানো হয়েছে।
+
+    এরা সাহারার দক্ষিণের আফ্রিকায় থাকে। হামাদ্রিয়াস বেবুন আরব উপদ্বীপের দক্ষিণ-পশ্চিমেও আছে।

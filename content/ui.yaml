@@ -1,0 +1,71 @@
+# Every text of the interface, in every site language.
+nav.menu: { en: Menu, bn: মেনু }
+nav.close: { en: Close, bn: বন্ধ করুন }
+nav.map: { en: Map, bn: মানচিত্র }
+nav.browse: { en: All items, bn: সব কিছু }
+nav.about: { en: About, bn: পরিচিতি }
+nav.sources: { en: Sources, bn: তথ্যের উৎস }
+nav.privacy: { en: Privacy, bn: গোপনীয়তা }
+nav.skip: { en: Skip to the content, bn: মূল লেখায় যান }
+
+settings.language: { en: Language of the site, bn: সাইটের ভাষা }
+settings.theme: { en: Colours, bn: রং }
+theme.system: { en: Device, bn: ডিভাইস }
+theme.light: { en: Light, bn: হালকা }
+theme.dark: { en: Dark, bn: গাঢ় }
+settings.view: { en: Map view, bn: মানচিত্রের ধরন }
+view.flat: { en: Flat, bn: সমতল }
+view.globe: { en: Globe, bn: গোলক }
+
+pick.type: { en: Type, bn: ধরন }
+pick.group: { en: Group, bn: দল }
+pick.all: { en: Everything, bn: সব }
+pick.allOf: { en: 'All: {name}', bn: 'সব: {name}' }
+pick.search: { en: 'Search: Bangla, tiger, hilsa', bn: 'খুঁজুন: বাংলা, বাঘ, ইলিশ' }
+pick.searchIn: { en: 'Search in {name}', bn: '{name} খুঁজুন' }
+pick.clear: { en: Clear the search, bn: লেখা মুছুন }
+pick.none: { en: The honuman looked everywhere. No luck., bn: হনুমান সব জায়গায় খুঁজেছে। পায়নি। }
+pick.noneHint: { en: Try another word or choose Everything., bn: অন্য শব্দ লিখুন, অথবা “সব” বেছে নিন। }
+
+map.label: { en: World map, bn: বিশ্বমানচিত্র }
+map.loading: { en: The honuman is looking for it…, bn: হনুমান খুঁজছে… }
+map.failed: { en: 'Could not load {name}. Check your connection and choose it again.', bn: '{name} আনা গেল না। সংযোগ দেখে আবার বেছে নিন।' }
+map.noWebgl: { en: This browser cannot draw the map. You can still read about everything on the list., bn: এই ব্রাউজারে মানচিত্র আঁকা যাচ্ছে না। তালিকা থেকে সবকিছু পড়া যাবে। }
+map.shown: { en: On the map, bn: মানচিত্রে আছে }
+map.empty: { en: Choose something above to see where it lives., bn: কোথায় আছে দেখতে ওপর থেকে কিছু বেছে নিন। }
+map.remove: { en: 'Remove {name}', bn: '{name} সরান' }
+map.full: { en: 'The map shows {n} things at most. Remove one first.', bn: 'মানচিত্রে একসঙ্গে {n}টির বেশি দেখানো যায় না। আগে একটি সরান।' }
+map.zoomIn: { en: Zoom in, bn: বড় করুন }
+map.zoomOut: { en: Zoom out, bn: ছোট করুন }
+map.locate: { en: Show my place, bn: আমার অবস্থান দেখান }
+
+share.button: { en: Share, bn: শেয়ার }
+share.copied: { en: Link copied, bn: লিংক কপি হয়েছে }
+share.failed: { en: Copy the address from the top of the browser., bn: ব্রাউজারের ওপর থেকে ঠিকানাটি কপি করুন। }
+
+item.more: { en: Read more, bn: আরও পড়ুন }
+item.open: { en: Open on the map, bn: মানচিত্রে দেখুন }
+item.zoom: { en: Go to the area, bn: এলাকায় যান }
+item.legend: { en: What the colours mean, bn: রঙের অর্থ }
+item.places: { en: Places, bn: জায়গা }
+item.sources: { en: Sources, bn: তথ্যের উৎস }
+item.license: { en: License, bn: লাইসেন্স }
+item.about: { en: Please note, bn: মনে রাখুন }
+item.mapOf: { en: 'Map: {name}', bn: 'মানচিত্র: {name}' }
+item.where: { en: '{name}: where in the world?', bn: '{name}: পৃথিবীর কোথায়?' }
+item.others: { en: 'More: {name}', bn: 'আরও: {name}' }
+panel.fold: { en: Show less, bn: কম দেখান }
+panel.unfold: { en: Show more, bn: বেশি দেখান }
+
+# What a part of a shape means. The name after "tier." is the `tier:` in an item.
+tier.native: { en: Main language of daily life, bn: দৈনন্দিন জীবনের প্রধান ভাষা }
+tier.official: { en: 'Official language (whole country)', bn: 'সরকারি ভাষা (পুরো দেশ)' }
+tier.language-area: { en: Area of their language, bn: তাঁদের ভাষার এলাকা }
+tier.majority: { en: More than half of the people, bn: অর্ধেকের বেশি মানুষ }
+tier.historical: { en: Area in that year, bn: ওই সময়ের এলাকা }
+tier.sightings: { en: Seen and recorded here, bn: এখানে দেখা গেছে ও নথিভুক্ত }
+tier.area: { en: Area, bn: এলাকা }
+
+ad.label: { en: Advertisement, bn: বিজ্ঞাপন }
+notFound.title: { en: The honuman looked everywhere. This page is not here., bn: হনুমান সব জায়গায় খুঁজেছে। এই পাতাটি নেই। }
+notFound.text: { en: The address may have a typing mistake, or the page has moved., bn: ঠিকানায় ভুল থাকতে পারে, অথবা পাতাটি সরে গেছে। }

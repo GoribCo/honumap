@@ -1,0 +1,19 @@
+name: { en: Portuguese, bn: পর্তুগিজ }
+local_name: Português
+shape:
+  - tier: native
+    atlas: [port1283]
+  - tier: official
+    official: [port1283]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 267 million, bn: প্রায় ২৬ কোটি ৭০ লাখ }
+description:
+  en: |
+    Most speakers of Portuguese live in Brazil, not in Portugal.
+
+    It is also an official language in Angola, Mozambique, Guinea-Bissau, Cape Verde, São Tomé and Príncipe, and Timor-Leste.
+  bn: |
+    পর্তুগিজ ভাষার বেশির ভাগ মানুষ পর্তুগালে নয়, ব্রাজিলে থাকেন।
+
+    অ্যাঙ্গোলা, মোজাম্বিক, গিনি-বিসাউ, কেপ ভার্দে, সাঁউ তুমি ও প্রিন্সিপি এবং পূর্ব তিমুরেও এটি সরকারি ভাষা।

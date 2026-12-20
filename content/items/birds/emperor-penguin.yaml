@@ -1,0 +1,14 @@
+name: { en: Emperor penguin, bn: সম্রাট পেঙ্গুইন }
+local_name: Aptenodytes forsteri
+shape:
+  - tier: sightings
+    gbif: { taxon: 2481661, within: [-180, -80, 180, -45], size: 2 }
+description:
+  en: |
+    The emperor penguin is the largest penguin. It lives only around Antarctica and breeds on the sea ice in winter.
+
+    The map also shows places at sea, where the birds swim to find fish, squid and krill.
+  bn: |
+    সম্রাট পেঙ্গুইন সবচেয়ে বড় পেঙ্গুইন। এরা শুধু অ্যান্টার্কটিকার চারপাশে থাকে এবং শীতকালে সমুদ্রের বরফের ওপর ডিম দেয়।
+
+    মানচিত্রে সমুদ্রের এলাকাও আছে, যেখানে এরা মাছ, স্কুইড ও ক্রিল খুঁজতে সাঁতার কাটে।

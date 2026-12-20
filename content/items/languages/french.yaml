@@ -1,0 +1,19 @@
+name: { en: French, bn: ফরাসি }
+local_name: Français
+shape:
+  - tier: native
+    atlas: [stan1290]
+  - tier: official
+    official: [stan1290]
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 312 million, bn: প্রায় ৩১ কোটি }
+description:
+  en: |
+    French is the main language of France, of parts of Belgium and Switzerland, and of Quebec in Canada.
+
+    In many African countries it is an official language used in schools and government, next to local languages.
+  bn: |
+    ফ্রান্স, বেলজিয়াম ও সুইজারল্যান্ডের কিছু অংশ এবং কানাডার কুইবেকের প্রধান ভাষা ফরাসি।
+
+    আফ্রিকার অনেক দেশে এটি সরকারি ভাষা, স্থানীয় ভাষার পাশাপাশি স্কুল ও সরকারি কাজে ব্যবহার হয়।

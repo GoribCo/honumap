@@ -1,0 +1,21 @@
+name: { en: English, bn: ইংরেজি }
+local_name: English
+shape:
+  - tier: native
+    atlas: [stan1293]
+    detail: 5000 # metres; a higher number makes a smaller file
+  - tier: official
+    official: [stan1293]
+    detail: 5000 # metres; a higher number makes a smaller file
+facts:
+  - label: { en: Speakers (first and second language), bn: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা) }
+    value: { en: about 1.5 billion, bn: প্রায় ১৫০ কোটি }
+description:
+  en: |
+    English began in England and spread with the British Empire. Today most people who speak it learned it as a second language.
+
+    The darker area is where English is the main language of daily life. The lighter area shows countries where it is an official language, although most people there speak something else at home.
+  bn: |
+    ইংরেজির শুরু ইংল্যান্ডে, পরে ব্রিটিশ সাম্রাজ্যের সঙ্গে ছড়িয়ে পড়ে। আজ যাঁরা ইংরেজি বলেন, তাঁদের বেশির ভাগই এটি দ্বিতীয় ভাষা হিসেবে শিখেছেন।
+
+    গাঢ় এলাকায় ইংরেজি দৈনন্দিন জীবনের প্রধান ভাষা। হালকা এলাকার দেশগুলোতে ইংরেজি সরকারি ভাষা, যদিও বেশির ভাগ মানুষ ঘরে অন্য ভাষায় কথা বলেন।

@@ -1,0 +1,19 @@
+name: { en: Arabs, bn: আরব }
+shape:
+  - tier: language-area
+    atlas: [alge1239, alge1240, arab1395, baha1259, chad1249, egyp1253, gulf1241, hadr1236, hija1235, liby1240, najd1235, oman1239, sana1295, suda1236,
+      # areas of Arabic dialects without a language code of their own in the atlas
+      5, 170, 343, 639, 649, 652, 656, 1005, 1028, 1234, 1267, 1301, 1466, 1603, 1606, 1782, 1922, 1970, 1972, 2037, 2290, 2291, 2675, 2697, 3042, 3383,
+      3602, 3688, 4092, 4226, 4445, 4453, 4455, 5017, 5140, 5163, 5342, 5430, 5522, 5530, 5556, 5640, 5831, 5871, 6414, 6419]
+note:
+  en: There is no open map of this people that a site with ads may use. The map shows the area of their language instead, which is close but not the same.
+  bn: এই জনগোষ্ঠীর এমন উন্মুক্ত মানচিত্র নেই, যা বিজ্ঞাপনসহ সাইটে ব্যবহার করা যায়। তাই এখানে তাঁদের ভাষার এলাকা দেখানো হয়েছে; এটি কাছাকাছি, কিন্তু হুবহু এক নয়।
+description:
+  en: |
+    Arabs live across North Africa and the Middle East. What joins them is above all the Arabic language and a shared history.
+
+    Other peoples live in the same area, among them Amazigh (Berbers), Kurds, Copts and Nubians. The atlas also has a gap in the north of Sudan.
+  bn: |
+    আরবরা উত্তর আফ্রিকা ও মধ্যপ্রাচ্য জুড়ে বাস করেন। আরবি ভাষা ও অভিন্ন ইতিহাসই তাঁদের প্রধান বন্ধন।
+
+    একই এলাকায় আমাজিগ (বারবার), কুর্দি, কপ্ট ও নুবীয়দের মতো অন্য জনগোষ্ঠীও থাকেন। উৎস মানচিত্রে সুদানের উত্তরে একটা ফাঁকও আছে।

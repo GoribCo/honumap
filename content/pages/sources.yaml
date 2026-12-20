@@ -1,0 +1,22 @@
+title: { en: Sources, bn: তথ্যের উৎস }
+description:
+  en: Where the areas on HonuMap come from, and under which licenses.
+  bn: হনুম্যাপের এলাকাগুলো কোথা থেকে নেওয়া এবং কোন লাইসেন্সে।
+sections:
+  - text:
+      en: |
+        HonuMap uses open data only. The areas were made simpler, joined and cut, so that they load fast. Each item also names its own sources on its page.
+      bn: |
+        হনুম্যাপ শুধু উন্মুক্ত তথ্য ব্যবহার করে। দ্রুত দেখানোর জন্য এলাকাগুলো সরল করা, জোড়া দেওয়া ও কাটা হয়েছে। প্রতিটি বিষয়ের পাতায় তার নিজের উৎসের নামও আছে।
+  - heading: { en: Numbers of speakers, bn: ভাষীর সংখ্যা }
+    text:
+      en: |
+        The numbers of speakers are rounded figures of Ethnologue (2025), as quoted in the [list of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers).
+      bn: |
+        ভাষীর সংখ্যা এথনোলগের (২০২৫) আনুমানিক হিসাব, [মোট ভাষীর সংখ্যা অনুযায়ী ভাষার তালিকায়](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) যেমন আছে।
+  - heading: { en: Base map, bn: মূল মানচিত্র }
+    text:
+      en: |
+        [OpenFreeMap](https://openfreemap.org) with data of [OpenMapTiles](https://openmaptiles.org) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. The map is drawn with [MapLibre](https://maplibre.org).
+      bn: |
+        [OpenFreeMap](https://openfreemap.org), তথ্য [OpenMapTiles](https://openmaptiles.org) ও [OpenStreetMap](https://www.openstreetmap.org/copyright)-এর অবদানকারীদের। মানচিত্র আঁকে [MapLibre](https://maplibre.org)।
