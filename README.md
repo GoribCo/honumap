@@ -29,7 +29,7 @@ npm run build    # the finished site, in out/
 
 `draft: true` in an item shows it in `npm run dev` only. An item without a shape is left out there, and `npm run check` names it.
 
-Groups (Big cats, Europe …) are in `categories.yaml`. When a type has groups, each of its items needs a `group:`.
+Groups (Big cats, Europe …) are in `categories.yaml`, and so is `cover:`, the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
 
 The `tierNote.…` texts in `ui.yaml` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
 

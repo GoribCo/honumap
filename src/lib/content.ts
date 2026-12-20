@@ -38,7 +38,7 @@ export function getSite(lang: string) {
 }
 export const getDict = (lang: string): Dict => Object.fromEntries(Object.entries(load<Record<string, Text>>('ui.yaml')).map(([k, v]) => [k, tr(v, lang)]))
 
-const rawCategories = () => load<Record<string, { name: Text; groups?: Record<string, Text> }>>('categories.yaml')
+const rawCategories = () => load<Record<string, { name: Text; cover?: string; groups?: Record<string, Text> }>>('categories.yaml')
 
 export const readShape = (id: string) => JSON.parse(fs.readFileSync(path.join(shapes, `${id}.geojson`), 'utf-8')) as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon, { tier: string }>
 
@@ -111,12 +111,12 @@ export function getCategories(lang: string): Category[] {
   const items = getItems(lang)
   return Object.entries(rawCategories()).map(([id, c]) => ({
     id, name: tr(c.name, lang), count: items.filter(i => i.category === id).length,
+    cover: c.cover ?? items.find(i => i.category === id)?.id ?? '',
     groups: Object.entries(c.groups ?? {}).map(([g, name]) => ({ id: g, name: tr(name, lang) })).filter(g => items.some(i => i.category === id && i.group === g.id)),
   })).filter(c => c.count)
 }
-/** The items of a category under the names of its groups; one part without a name when it has no groups. */
-export const byGroup = (category: Category, items: ItemPage[]) =>
-  (category.groups.length ? category.groups : [{ id: '', name: '' }]).map(g => ({ ...g, items: items.filter(i => i.category === category.id && i.group === g.id) }))
+/** The small part of each item that the lists outside the map need. */
+export const getRows = (lang: string) => getItems(lang).map(({ id, category, group, name, localName, words, url }) => ({ id, category, group, name, localName, words, url }))
 
 export const adsOn = Boolean(config.ads.client)
 

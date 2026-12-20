@@ -57,6 +57,7 @@ for (const { id, category, file, data, error } of itemFiles()) {
   if (!fs.existsSync(shape)) { if (!data.draft) errors.push(`${file}: no map shape yet. Run: npm run shapes`) }
   else if (fs.statSync(shape).size > 1_500_000) warnings.push(`public/shapes/${id}.geojson is larger than 1.5 MB and slow on phones; raise "detail" in ${file}`)
 }
+for (const [c, { cover }] of Object.entries(categories)) if (cover && !seen.get(cover)?.includes(`/${c}/`)) errors.push(`content/categories.yaml: ${c}: cover: there is no item "${cover}" in this type`)
 for (const id of site.start ?? []) if (!seen.has(id)) errors.push(`content/site.yaml: start: there is no item "${id}"`)
 
 for (const [id, s] of Object.entries(sources)) for (const k of ['name', 'url', 'license', 'license_url'])

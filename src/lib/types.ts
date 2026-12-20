@@ -6,7 +6,7 @@ export type Tier = string
 export interface Source { name: string; url: string; license: string; licenseUrl: string }
 export interface Place { name: string; at: [lat: number, lng: number] }
 export interface Fact { label: string; value: string }
-export interface Category { id: string; name: string; groups: { id: string; name: string }[]; count: number }
+export interface Category { id: string; name: string; groups: { id: string; name: string }[]; count: number; cover: string }
 
 /** One thing that the map can show, in one site language. */
 export interface Item {

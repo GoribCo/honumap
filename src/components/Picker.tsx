@@ -3,10 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Icon from './Icon'
 import { useI18n } from './I18n'
+import { search, searchIndex } from '@/lib/search'
 import type { Category, Item } from '@/lib/types'
-
-/** Lower case, without accents (Latin letters only, so Bangla vowel signs stay). */
-const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
 
 function Select({ label, value, options, onPick }: { label: string; value: string; options: { id: string; name: string }[]; onPick: (id: string) => void }) {
   return (
@@ -52,15 +50,12 @@ export default function Picker({ menu, items, categories, shown, onToggle }: {
     return () => { document.removeEventListener('pointerdown', outside); document.removeEventListener('keydown', key) }
   }, [open])
 
-  const index = useMemo(() => items.map(item => ({ item, name: fold(item.name), text: fold(`${item.name} ${item.words}`) })), [items])
-  const typed = fold(query).trim()
+  const index = useMemo(() => searchIndex(items), [items])
+  const typed = query.trim()
   const overview = !category && !typed
   const sections = useMemo(() => {
     if (overview) return []
-    const words = typed.split(/\s+/).filter(Boolean)
-    const found = index.filter(({ item: i, text }) => (!category || i.category === category) && (!group || i.group === group) && words.every(w => text.includes(w)))
-    // Names that begin with the typed text come first
-    const hits = (typed ? [...found.filter(x => x.name.startsWith(typed)), ...found.filter(x => !x.name.startsWith(typed))] : found).map(x => x.item)
+    const hits = search(index, typed).filter(i => (!category || i.category === category) && (!group || i.group === group))
     return categories.flatMap(c => (c.groups.length && category ? c.groups.map(g => ({ key: c.id + g.id, name: g.name, items: hits.filter(i => i.category === c.id && i.group === g.id) }))
       : [{ key: c.id, name: c.name, items: hits.filter(i => i.category === c.id) }])).filter(s => s.items.length)
   }, [index, categories, category, group, typed, overview])
