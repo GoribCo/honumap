@@ -1,0 +1,5 @@
+local_name: Rhincodon typus
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2417522, within: [ -180, -45, 180, 45 ], size: 2 }

@@ -1,0 +1,5 @@
+local_name: Kurdî, کوردی
+group: west-asia
+shape:
+  - tier: native
+    atlas: [ kurd1259 ]

@@ -1,0 +1,6 @@
+local_name: Panthera pardus
+group: cats
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219436, countries: [ IN, ZA, KE, TZ, NP, BW, LK, NA, ZM, IR, UG, BJ, CI, ID, TH, MY, ZW, CF, CN, RU, BT, PK, BD, MW, MZ, ET, RW, GA, CM, CG, CD, AO, SZ, OM ], size: 3 }

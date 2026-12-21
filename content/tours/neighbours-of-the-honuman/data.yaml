@@ -1,0 +1,17 @@
+cover: gray-langur
+steps:
+  - show: [ gray-langur ]
+    at: [ 21, 79 ]
+    zoom: 4
+  - show: [ gray-langur, rhesus-macaque ]
+    at: [ 25, 84 ]
+    zoom: 4
+  - show: [ banyan ]
+    at: [ 21, 80 ]
+    zoom: 4
+  - show: [ indian-peafowl ]
+    at: [ 21, 79 ]
+    zoom: 4
+  - show: [ leopard, bengal-tiger ]
+    at: [ 21, 79 ]
+    zoom: 4

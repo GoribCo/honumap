@@ -1,0 +1,5 @@
+local_name: Giraffa
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 7716694, within: [ -18, -35, 52, 20 ], size: 3 }

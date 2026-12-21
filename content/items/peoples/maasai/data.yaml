@@ -1,0 +1,5 @@
+local_name: Ilmaasai
+group: africa
+shape:
+  - tier: language-area
+    atlas: [ masa1300 ]

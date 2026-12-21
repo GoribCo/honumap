@@ -1,0 +1,6 @@
+local_name: Pan troglodytes
+group: monkeys
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219534, countries: [ UG, GN, LR, CI, TZ, RW, CG, GA, GH, SN, GW, NG, CD, CM, SL, ML, CF, GQ, BI ], size: 3 }

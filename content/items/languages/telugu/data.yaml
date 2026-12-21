@@ -1,0 +1,5 @@
+local_name: తెలుగు
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ telu1262 ]

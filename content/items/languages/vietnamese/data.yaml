@@ -1,0 +1,7 @@
+local_name: Tiếng Việt
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ viet1252 ]
+  - tier: official
+    official: [ viet1252 ]

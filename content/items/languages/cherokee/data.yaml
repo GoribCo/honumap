@@ -1,0 +1,6 @@
+local_name: "ᏣᎳᎩ"
+group: americas
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ cher1273 ]

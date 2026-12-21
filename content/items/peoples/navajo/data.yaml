@@ -1,0 +1,5 @@
+local_name: Diné
+group: americas
+shape:
+  - tier: language-area
+    atlas: [ nava1243 ]

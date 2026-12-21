@@ -1,0 +1,5 @@
+local_name: Sterna paradisaea
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 5229230, within: [ -180, -80, 180, 85 ], size: 2, min: 3 }

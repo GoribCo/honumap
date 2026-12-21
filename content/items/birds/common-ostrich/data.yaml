@@ -1,0 +1,5 @@
+local_name: Struthio camelus
+group: flightless
+shape:
+  - tier: sightings
+    gbif: { taxon: 2495150, countries: [ ZA, KE, NA, TZ, BW, ZW, UG, SZ, ET, MZ, TD, ZM, NE, SS, CM, SN, AO, CF, SD, ML, BF, NG ], size: 3 }

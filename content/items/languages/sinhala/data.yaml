@@ -1,0 +1,7 @@
+local_name: සිංහල
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ sinh1246 ]
+  - tier: official
+    official: [ sinh1246 ]

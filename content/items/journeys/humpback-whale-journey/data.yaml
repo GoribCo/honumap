@@ -1,0 +1,10 @@
+local_name: Megaptera novaeangliae
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ -64, -63 ], [ -52, -78 ], [ -35, -78 ], [ -15, -81 ], [ 0, -84 ], [ 9, -85 ] ]
+studies:
+  - title: "Southern Hemisphere humpback whales wintering off Central America (Rasmussen and others, 2007)"
+    url: https://doi.org/10.1098/rsbl.2007.0067

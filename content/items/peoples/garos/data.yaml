@@ -1,0 +1,5 @@
+local_name: A·chik
+group: south-asia
+shape:
+  - tier: language-area
+    atlas: [ garo1247 ]

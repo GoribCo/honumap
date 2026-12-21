@@ -1,0 +1,5 @@
+local_name: Cedrus libani
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 5284682, within: [ 28, 33, 38, 38.8 ], size: 4 }

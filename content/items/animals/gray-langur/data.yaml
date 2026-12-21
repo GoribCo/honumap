@@ -1,0 +1,6 @@
+local_name: Semnopithecus
+group: monkeys
+search: [ honuman, hanuman, langur, হনুমান ]
+shape:
+  - tier: sightings
+    gbif: { taxon: 2436563, within: [ 60, 5, 98, 38 ], size: 3 }

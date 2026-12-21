@@ -1,0 +1,11 @@
+group: people
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 30, 75 ], [ 32, 64 ], [ 35, 52 ], [ 38.5, 42 ], [ 39.5, 32 ], [ 41.5, 24 ], [ 45.5, 23 ], [ 48.5, 14 ], [ 48.5, 3 ], [ 40.5, -4 ] ]
+      - [ [ 48.5, 3 ], [ 52, -1.5 ] ]
+studies:
+  - title: "Reconstructing the Population History of European Romani from Genome-wide Data (Mendizabal and others, 2012)"
+    url: https://doi.org/10.1016/j.cub.2012.10.039
+search: [ "Roma" ]

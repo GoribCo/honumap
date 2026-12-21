@@ -1,0 +1,8 @@
+# Your own ads: a picture with a button. The picture lies in this folder; title, text and button are in en.yaml, bn.yaml …
+example:
+  draft: true # remove this line to show the ad
+  image: example.svg
+  link: https://example.com/
+  categories: [ animals, birds ] # optional: only beside these types
+  from: 2026-12-20 # optional
+  until: 2027-12-31 # optional: the last day

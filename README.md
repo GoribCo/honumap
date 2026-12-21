@@ -11,31 +11,43 @@ npm run build    # the finished site, in out/
 
 ## Content
 
-| File | What it is |
+Each part of the content is a folder with one file per language, so a new language only adds files:
+
+```
+content/items/animals/lion/
+  data.yaml   the same in every language: shape, group, at_risk, links
+  en.yaml     name, description, notes in English
+  bn.yaml     the same texts in Bangla
+  hi.yaml     … in Hindi
+```
+
+A language file has the same lines as `en.yaml`. A text, or a whole file, that is missing shows in the first language, and `npm run check` lists it. Lists such as `facts:`, `places:` and the `steps:` of a tour go by position: the third step in `hi.yaml` is the third step in `data.yaml`. A line is either a text (in the language files) or the same everywhere (in `data.yaml`), never both.
+
+| Folder or file | What it is |
 |---|---|
-| `content/items/{category}/{id}.yaml` | One thing on the map. The file name is its address: `bangla.yaml` → `/en/languages/bangla/` and `?show=bangla` |
-| `content/categories.yaml` | The types in the top bar (Languages, Animals …) and their groups (Big cats …) |
-| `content/site.yaml` | Name, tagline, site languages, what the map shows first |
-| `content/ui.yaml` | Every button and label |
-| `content/pages/*.yaml` | About, Sources, Privacy |
+| `content/items/{category}/{id}/` | One thing on the map. The folder name is its address: `bangla/` → `/en/languages/bangla/` and `?show=bangla` |
+| `content/categories/` | The types in the top bar (Languages, Animals …) and their groups (Big cats …) |
+| `content/site/` | Name, tagline, site languages, what the map shows first |
+| `content/ui/` | Every button and label |
+| `content/pages/{id}/` | About, Sources, Privacy |
+| `content/tours/{id}/` | A guided tour: steps with a text, what to show and where to look |
+| `content/ads/` | Your own ads and their pictures |
 | `content/sources.yaml` | Where the shapes come from, with licenses |
-| `content/tours/{id}.yaml` | A guided tour: steps with a text, what to show and where to look |
 | `content/photos.yaml` | The photo of each animal, bird, fish and tree, written by `npm run photos` |
 | `content/sounds.yaml` | A spoken word for each language, completed by `npm run sounds` |
-| `content/ads.yaml` | Your own ads; their pictures are in `content/ads/` |
 
 ### Add an item
 
-1. Copy a file that is like it, for example `content/items/animals/baboons.yaml`, and change the text.
+1. Copy a folder that is like it, for example `content/items/animals/baboons/`, and change the texts.
 2. `npm run shapes` makes its map shape in `public/shapes/`.
 3. Animals, birds, fish and trees: `npm run photos` fetches a photo.
 4. `npm run dev` to look at it, then commit all files. The menu, the search, the pages and the sitemap follow by themselves.
 
 `draft: true` in an item shows it in `npm run dev` only. An item without a shape is left out there, and `npm run check` names it.
 
-Groups (Big cats, Europe …) are in `categories.yaml`, and so is `cover:`, the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
+Groups (Big cats, Europe …) are in `content/categories/en.yaml` and the other language files; `cover:` is in its `data.yaml`. It is the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
 
-The `tierNote.…` texts in `ui.yaml` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
+The `tierNote.…` texts in `content/ui/` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
 
 `at_risk:` puts the red mark on an item and in the filter "At risk". For languages it follows [Glottolog](https://glottolog.org/langdoc/status) (`threatened`, `shifting`, `nearly_extinct`), for animals the [US Endangered Species Act](https://ecos.fws.gov/ecp/) (`threatened`, `endangered`). The IUCN Red List may not be used on a site with ads.
 
@@ -44,11 +56,11 @@ The `tierNote.…` texts in `ui.yaml` explain the limits of each kind of map on 
 Both come from Wikimedia Commons, only with licenses that allow commercial use, and always with the name of the maker. The scripts are slow on purpose: Wikimedia limits how fast one may ask.
 
 - `npm run photos` takes the standard picture of the species. For another one, change `file:` in `content/photos.yaml` and run `npm run photos -- {id}`. Look at each new photo.
-- For a recording, write `file:` and `says:` in `content/sounds.yaml` (and `means:` if it is not a greeting), then `npm run sounds`.
+- For a recording, write `file:` and `says:` in `content/sounds.yaml`, then `npm run sounds`. If the word is not a greeting, write what it means as `sound_means:` in the language files of the item.
 
 ### Shapes
 
-`shape:` is a list of parts. Each has a `tier` (what it means: the `tier.…` texts in `ui.yaml`) and one source:
+`shape:` is a list of parts. Each has a `tier` (what it means: the `tier.…` texts in `content/ui/`) and one source:
 
 ```yaml
 shape:
@@ -81,9 +93,11 @@ shape:
 
 ### Add a site language
 
-Add it to `languages:` in `content/site.yaml`, then add a line for it to the texts. `npm run check` lists what is missing; until then the first language is shown. Fonts (`src/components/Document.tsx` and `src/lib/mapImage.ts`) have Latin, Bangla and Devanagari letters.
+1. Add it to `languages:` in `content/site/data.yaml`, for example `ta: தமிழ்`. The site has its pages at once, in the first language.
+2. Copy each `en.yaml` to `ta.yaml` and translate it, a few at a time. `npm run check` says how many files are still missing.
+3. A new script (Tamil, Thai …) also needs fonts: in `src/components/Document.tsx`, `globals.css` and `src/lib/mapImage.ts`, which now have Latin, Bangla and Devanagari letters. Right-to-left languages also need the layout mirrored.
 
-A text with a comma or a colon needs quotes inside `{ … }`. In Hindi the joke animal is लंगूर, because हनुमान there means only the god.
+A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is लंगूर, because हनुमान there means only the god.
 
 ## What people can do
 
@@ -114,7 +128,7 @@ With 188 items in three languages the site is about 145 MB, so roughly 0.7 MB fo
 
 ## Ads
 
-**Your own:** put the picture in `content/ads/` and fill in `content/ads.yaml`. They appear in the panel on the map and on item pages, and take turns by day.
+**Your own:** put the picture in `content/ads/`, the link and dates in `content/ads/data.yaml` and the texts in `en.yaml`, `bn.yaml` …. They appear in the panel on the map and on item pages, and take turns by day.
 
 **Google AdSense** (on text pages only, never over the map; needs your own domain):
 

@@ -1,0 +1,5 @@
+local_name: Ficus benghalensis
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 5361919, countries: [ IN, PK, BD, LK, NP ], size: 3 }

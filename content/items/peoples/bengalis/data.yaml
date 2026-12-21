@@ -1,0 +1,4 @@
+group: south-asia
+shape:
+  - tier: language-area
+    atlas: [ beng1280, chit1275, sylh1242 ]

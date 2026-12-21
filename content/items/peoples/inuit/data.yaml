@@ -1,0 +1,5 @@
+local_name: ᐃᓄᐃᑦ
+group: americas
+shape:
+  - tier: language-area
+    atlas: [ 1450, 6397, 1465, 6416, 4435, 5330 ]

@@ -1,0 +1,6 @@
+local_name: Bahasa Indonesia
+group: east-asia
+shape:
+  - tier: official
+    official: [ indo1316 ]
+search: [ Malay ]

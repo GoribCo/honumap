@@ -1,0 +1,5 @@
+local_name: मराठी
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ mara1378 ]

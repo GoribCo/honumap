@@ -1,0 +1,6 @@
+local_name: Panthera onca
+group: cats
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219426, countries: [ BR, PY, AR, CR, MX, GF, EC, CO, PE, BO, GT, BZ, GY, PA, SR, VE, HN, NI ], size: 3 }

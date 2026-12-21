@@ -1,0 +1,17 @@
+cover: bengal-tiger
+steps:
+  - show: [ loop-root-mangrove ]
+    at: [ 21.9, 89.2 ]
+    zoom: 8
+  - show: [ loop-root-mangrove, bengal-tiger ]
+    at: [ 21.9, 89.2 ]
+    zoom: 7.5
+  - show: [ ganges-river-dolphin ]
+    at: [ 23.5, 89.5 ]
+    zoom: 6
+  - show: [ hilsa-journey ]
+    at: [ 22.4, 89.8 ]
+    zoom: 6.5
+  - show: [ bangla ]
+    at: [ 22.8, 89.3 ]
+    zoom: 6.3

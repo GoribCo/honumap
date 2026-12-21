@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 
-// The pictures of your own ads lie in content/ads/, next to ads.yaml. This serves them as /ads/{file}, at build time.
+// The pictures of your own ads lie in content/ads/, next to its data.yaml. This serves them as /ads/{file}, at build time.
 const DIR = path.join(process.cwd(), 'content/ads')
 const TYPES: Record<string, string> = { svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', avif: 'image/avif', gif: 'image/gif' }
 const type = (file: string) => TYPES[file.split('.').pop()!.toLowerCase()]

@@ -1,0 +1,5 @@
+local_name: "唐"
+group: east-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Tang Dynasty", step: 20, year: 663 }

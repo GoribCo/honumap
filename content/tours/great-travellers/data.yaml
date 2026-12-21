@@ -1,0 +1,17 @@
+cover: arctic-tern-journey
+steps:
+  - show: [ arctic-tern-journey ]
+    at: [ 5, -15 ]
+    zoom: 1.8
+  - show: [ godwit-journey ]
+    at: [ 15, 170 ]
+    zoom: 2.2
+  - show: [ bar-headed-goose-journey ]
+    at: [ 30, 88 ]
+    zoom: 3.6
+  - show: [ monarch-journey ]
+    at: [ 33, -92 ]
+    zoom: 3.2
+  - show: [ european-eel-journey ]
+    at: [ 40, -25 ]
+    zoom: 2.8

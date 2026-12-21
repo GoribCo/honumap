@@ -1,0 +1,5 @@
+local_name: Olea europaea
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 5415040, within: [ -20, 27, 45, 46 ], size: 3, min: 2 }

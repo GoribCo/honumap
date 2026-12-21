@@ -1,0 +1,5 @@
+local_name: Tectona grandis
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 2925649, countries: [ IN, TH, MM, LA ], size: 3 }

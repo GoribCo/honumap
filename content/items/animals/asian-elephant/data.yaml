@@ -1,0 +1,6 @@
+local_name: Elephas maximus
+group: large
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219461, countries: [ IN, LK, TH, MY, NP, ID, CN, KH, BT, LA, BD, VN, MM ], within: [ 68, -5.9, 120, 32 ], size: 3 }

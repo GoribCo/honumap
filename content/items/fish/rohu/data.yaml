@@ -1,0 +1,5 @@
+local_name: Labeo rohita
+group: rivers
+shape:
+  - tier: sightings
+    gbif: { taxon: 5206083, countries: [ IN, BD, PK, MM, NP ], size: 3 }

@@ -1,0 +1,7 @@
+local_name: "Khoekhoegowab"
+group: africa
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [ nama1264 ]
+search: [ "click", "Damara" ]

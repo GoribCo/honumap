@@ -1,0 +1,5 @@
+group: east-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Khmer Empire", step: 40, year: 1210 }
+search: [ "Angkor", "আঙ্কোর" ]

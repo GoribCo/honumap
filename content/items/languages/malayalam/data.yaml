@@ -1,0 +1,5 @@
+local_name: മലയാളം
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ mala1464 ]

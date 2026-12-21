@@ -1,0 +1,9 @@
+local_name: Ursus maritimus
+group: bears
+at_risk: threatened
+shape:
+  # Two boxes, to keep the zoos of Europe out
+  - tier: sightings
+    gbif: { taxon: 2433451, within: [ -180, 51, -10, 85 ], size: 2 }
+  - tier: sightings
+    gbif: { taxon: 2433451, within: [ -10, 66.5, 180, 85 ], size: 2 }

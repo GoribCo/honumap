@@ -1,0 +1,5 @@
+local_name: Apteryx mantelli
+group: flightless
+shape:
+  - tier: sightings
+    gbif: { taxon: 2495144, countries: [ NZ ], size: 4 }

@@ -1,0 +1,7 @@
+local_name: پښتو
+group: west-asia
+shape:
+  - tier: native
+    atlas: [ pash1269 ]
+  - tier: official
+    official: [ pash1269 ]

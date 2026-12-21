@@ -1,0 +1,7 @@
+local_name: "te reo Māori"
+group: americas
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ maor1246 ]
+search: [ "New Zealand", "নিউজিল্যান্ড" ]

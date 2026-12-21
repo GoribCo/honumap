@@ -1,0 +1,6 @@
+local_name: Papio
+group: monkeys
+search: [ Baboon, monkey ]
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219585, within: [ -19, -36, 56, 28 ], size: 3 }

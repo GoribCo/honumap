@@ -1,0 +1,17 @@
+cover: out-of-africa
+steps:
+  - show: [ out-of-africa ]
+    at: [ 20, 120 ]
+    zoom: 1.4
+  - show: [ austronesian-journey ]
+    at: [ -2, 150 ]
+    zoom: 1.8
+  - show: [ bantu-journey, swahili, zulu ]
+    at: [ -10, 24 ]
+    zoom: 3
+  - show: [ romani-journey ]
+    at: [ 41, 35 ]
+    zoom: 3
+  - show: [ indentured-workers-journey ]
+    at: [ -5, 60 ]
+    zoom: 1.6

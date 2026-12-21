@@ -1,0 +1,5 @@
+local_name: 한국어
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ kore1280 ]

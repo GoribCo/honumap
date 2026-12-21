@@ -1,0 +1,6 @@
+local_name: Harpia harpyja
+group: prey
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 2480516, countries: [ BR, PA, EC, PE, CO, GY, VE, GF, SR, AR, BO, BZ, CR, HN, NI, GT, MX, PY ], size: 3 }

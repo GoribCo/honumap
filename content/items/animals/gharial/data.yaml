@@ -1,0 +1,6 @@
+local_name: Gavialis gangeticus
+group: reptiles
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 2441360, countries: [ IN, NP, BD ], size: 4 }

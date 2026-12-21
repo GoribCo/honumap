@@ -1,0 +1,5 @@
+local_name: Antigone antigone
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2474945, countries: [ IN, AU, KH, NP, MM, TH, VN, PK, LA, PG ], size: 3 }

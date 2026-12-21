@@ -1,0 +1,12 @@
+local_name: Danaus plexippus
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 46, -72 ], [ 41, -80 ], [ 36, -90 ], [ 30, -98 ], [ 25, -100 ], [ 19.6, -100.3 ] ]
+      - [ [ 47, -97 ], [ 40, -97 ], [ 33, -98 ], [ 26, -100 ], [ 19.6, -100.3 ] ]
+studies:
+  - title: "Demystifying Monarch Butterfly Migration (Reppert and de Roode, 2018)"
+    url: https://doi.org/10.1016/j.cub.2018.02.067
+search: [ "butterfly", "প্রজাপতি" ]

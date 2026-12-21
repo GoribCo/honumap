@@ -1,4 +1,4 @@
-# Recordings of Wikimedia Commons. You write `file:`, `says:` and, if it is not a greeting, `means:`; `npm run sounds` adds the rest.
+# Recordings of Wikimedia Commons. You write `file:` and `says:`; `npm run sounds` adds the rest. If the word is not a greeting, write what it means as `sound_means:` in the texts of the language (content/items/languages/{id}/en.yaml …).
 bangla:
   file: LL-Q9610 (ben)-Titodutta-নমস্কার.wav
   says: নমস্কার
@@ -23,10 +23,6 @@ urdu:
 punjabi:
   file: LL-Q58635 (pan)-Ashton langue-ਤੁਸੀ ਕਿਵੇਂ ਹੋ.wav
   says: ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ
-  means:
-    en: How are you?
-    bn: কেমন আছেন?
-    hi: आप कैसे हैं?
   author: Ashton langue
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
@@ -76,10 +72,6 @@ malayalam:
 sinhala:
   file: LL-Q13267 (sin)-Zineth26-අම්මා.wav
   says: අම්මා
-  means:
-    en: mother
-    bn: মা
-    hi: माँ
   author: Zineth26
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
@@ -164,10 +156,6 @@ basque:
 irish:
   file: LL-Q9142 (gle)-FaelaNicA-Gaillimh.wav
   says: Gaillimh
-  means:
-    en: the city of Galway
-    bn: গলওয়ে শহর
-    hi: गॉलवे शहर
   author: FaelaNicA
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
@@ -175,10 +163,6 @@ irish:
 scottish-gaelic:
   file: LL-Q9314 (gla)-DaoineÈibhinn-Uisge.wav
   says: uisge
-  means:
-    en: water
-    bn: পানি
-    hi: पानी
   author: DaoineÈibhinn
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -186,10 +170,6 @@ scottish-gaelic:
 welsh:
   file: LL-Q9309 (cym)-Alun a Bethan (Jason.nlw)-Ardal yr Wyddfa (Q132893152).wav
   says: Ardal yr Wyddfa
-  means:
-    en: the land around Snowdon, the highest mountain of Wales
-    bn: ওয়েলসের সবচেয়ে উঁচু পাহাড় স্নোডনের এলাকা
-    hi: वेल्स के सबसे ऊँचे पहाड़ स्नोडन का इलाका
   author: Alun a Bethan
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -246,10 +226,6 @@ korean:
 vietnamese:
   file: LL-Q9199 (vie)-Jessica Nguyen (Pamputt)-Bản đồ.wav
   says: bản đồ
-  means:
-    en: map
-    bn: মানচিত্র
-    hi: नक्शा
   author: Jessica Nguyen
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -257,10 +233,6 @@ vietnamese:
 khmer:
   file: LL-Q9205 (khm)-咽頭べさ-កាហ្វេ.wav
   says: កាហ្វេ
-  means:
-    en: coffee
-    bn: কফি
-    hi: कॉफ़ी
   author: 咽頭べさ
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
@@ -282,10 +254,6 @@ indonesian:
 javanese:
   file: LL-Q33549 (jav)-Elicefa-sugeng enjing.wav
   says: sugeng enjing
-  means:
-    en: good morning
-    bn: সুপ্রভাত
-    hi: सुप्रभात
   author: Elicefa
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
@@ -307,10 +275,6 @@ hausa:
 maori:
   file: LL-Q36451 (mri)-Noaius Paticus-Te Whanganui-a-Tara.wav
   says: Te Whanganui-a-Tara
-  means:
-    en: the harbour of Wellington
-    bn: ওয়েলিংটনের পোতাশ্রয়
-    hi: वेलिंगटन का बंदरगाह
   author: Noaius Paticus
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0

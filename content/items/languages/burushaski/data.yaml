@@ -1,0 +1,7 @@
+local_name: "بروشسکی"
+group: south-asia
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ buru1296 ]
+search: [ "Hunza", "হুনজা" ]

@@ -1,0 +1,6 @@
+local_name: Gorilla
+group: monkeys
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: [ 7262070, 2436441 ], countries: [ UG, RW, CD, CM, CG, GA, GQ, CF, NG ], size: 3 }

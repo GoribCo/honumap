@@ -1,0 +1,6 @@
+local_name: Acinonyx jubatus
+group: cats
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435270, countries: [ ZA, KE, TZ, BJ, NA, BW, IR, ZM, UG, ZW, DZ, NE, ET, MZ, MW ], size: 3 }

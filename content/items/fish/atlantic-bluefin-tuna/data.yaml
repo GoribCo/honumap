@@ -1,0 +1,6 @@
+local_name: Thunnus thynnus
+search: [ tuna ]
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2373980, within: [ -98, 0, 36, 72 ], size: 2, min: 2 }

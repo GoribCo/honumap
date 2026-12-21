@@ -1,0 +1,5 @@
+local_name: isiZulu
+group: africa
+shape:
+  - tier: native
+    atlas: [ zulu1248 ]

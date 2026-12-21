@@ -1,0 +1,4 @@
+local_name: יהודים
+shape:
+  - tier: majority
+    regions: [ IL ]

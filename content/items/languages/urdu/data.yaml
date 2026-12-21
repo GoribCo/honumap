@@ -1,0 +1,7 @@
+local_name: اردو
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ urdu1245 ]
+  - tier: official
+    official: [ urdu1245 ]

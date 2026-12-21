@@ -1,0 +1,6 @@
+local_name: Pongo
+group: monkeys
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: [ 5219532, 5707420 ], countries: [ ID, MY ], size: 4 }

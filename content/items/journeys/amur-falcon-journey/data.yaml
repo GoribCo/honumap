@@ -1,0 +1,11 @@
+local_name: Falco amurensis
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 47, 128 ], [ 38, 115 ], [ 28, 102 ], [ 26, 94 ], [ 20, 82 ], [ 17, 73 ], [ 10, 58 ], [ 2, 44 ], [ -12, 36 ], [ -26, 28 ] ]
+studies:
+  - title: "Trans-oceanic migration and wind utilization by Amur Falcons (2026)"
+    url: https://doi.org/10.1111/ibi.70103
+search: [ "Nagaland", "নাগাল্যান্ড" ]

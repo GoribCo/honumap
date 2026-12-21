@@ -1,0 +1,5 @@
+group: africa-americas
+shape:
+  - tier: historical
+    cliopatria: { name: "Mali Empire", step: 40, year: 1430 }
+search: [ "Mansa Musa", "Timbuktu", "মানসা মুসা" ]

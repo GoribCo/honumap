@@ -1,0 +1,6 @@
+local_name: Chelonia mydas
+group: water
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 2442225, within: [ -180, -45, 180, 50 ], size: 2, min: 3 }

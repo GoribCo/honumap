@@ -1,0 +1,5 @@
+local_name: Quercus robur
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2878688, within: [ -12, 36, 60, 65 ], size: 3, min: 2 }

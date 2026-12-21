@@ -1,0 +1,7 @@
+local_name: नेपाली
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ nepa1254 ]
+  - tier: official
+    official: [ nepa1254 ]

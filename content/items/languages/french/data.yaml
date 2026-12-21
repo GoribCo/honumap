@@ -1,0 +1,7 @@
+local_name: Français
+group: europe
+shape:
+  - tier: native
+    atlas: [ stan1290 ]
+  - tier: official
+    official: [ stan1290 ]

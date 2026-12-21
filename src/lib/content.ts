@@ -4,6 +4,7 @@ import path from 'path'
 import { parse } from 'yaml'
 import type { Bounds, Category, Dict, ItemPage, OwnAd, Page, Photo, Sound, Source, Text, Tour } from './types'
 import config from '@/config'
+import { readUnit } from './units.mjs'
 
 // Every loader of content/. Runs at build time only.
 const dir = path.join(process.cwd(), 'content')
@@ -17,9 +18,12 @@ const load = <T>(file: string): T => {
   if (cache.get(file)?.at !== at) cache.set(file, { at, value: parse(fs.readFileSync(path.join(dir, file), 'utf-8')) ?? {} })
   return cache.get(file)!.value as T
 }
+/** A folder of content/: its data.yaml and the texts of each site language, together. */
+const unit = <T>(folder: string, languages = getLanguages().map(l => l.code)): T =>
+  readUnit(path.join(dir, folder), languages, (file: string) => load(path.relative(dir, file))) as T
 
 interface RawItem {
-  name: Text; local_name?: string; group?: string; at_risk?: string; draft?: boolean; description: Text; note?: Text; search?: string[]
+  name: Text; local_name?: string; group?: string; at_risk?: string; draft?: boolean; description: Text; note?: Text; search?: string[]; sound_means?: Text
   shape: ({ tier: string; source?: string; gbif?: { taxon: number | number[] }; cliopatria?: { year: number } } & Record<string, unknown>)[]
   places?: { name: Text; at: [number, number] }[]
   facts?: { label: Text; value: Text }[]
@@ -27,8 +31,8 @@ interface RawItem {
 }
 interface RawSite { name: string; tagline: Text; description: Text; languages: Text; start: string[]; max_shown: number; email?: string }
 
-const rawSite = () => load<RawSite>('site.yaml')
-export const getLanguages = () => Object.entries(rawSite().languages).map(([code, name]) => ({ code, name }))
+const rawSite = () => unit<RawSite>('site', Object.keys(load<RawSite>('site/data.yaml').languages))
+export const getLanguages = () => Object.entries(load<RawSite>('site/data.yaml').languages).map(([code, name]) => ({ code, name }))
 export const defaultLang = () => getLanguages()[0].code
 /** The text in `lang`, else in the first site language. */
 const tr = (v: Text | undefined, lang: string) => v?.[lang] || v?.[defaultLang()] || ''
@@ -37,9 +41,9 @@ export function getSite(lang: string) {
   const s = rawSite()
   return { name: s.name, tagline: tr(s.tagline, lang), description: tr(s.description, lang), start: s.start ?? [], max: Math.min(5, s.max_shown ?? 5), email: s.email ?? '' }
 }
-export const getDict = (lang: string): Dict => Object.fromEntries(Object.entries(load<Record<string, Text>>('ui.yaml')).map(([k, v]) => [k, tr(v, lang)]))
+export const getDict = (lang: string): Dict => Object.fromEntries(Object.entries(unit<Record<string, Text>>('ui')).map(([k, v]) => [k, tr(v, lang)]))
 
-const rawCategories = () => load<Record<string, { name: Text; cover?: string; groups?: Record<string, Text> }>>('categories.yaml')
+const rawCategories = () => unit<Record<string, { name: Text; cover?: string; groups?: Record<string, Text> }>>('categories')
 
 export const readShape = (id: string) => JSON.parse(fs.readFileSync(path.join(shapes, `${id}.geojson`), 'utf-8')) as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon | GeoJSON.LineString, { tier: string; from?: number; to?: number }>
 
@@ -80,13 +84,13 @@ function photoOf(id: string): Photo | null {
 }
 
 /** Written by hand and by scripts/fetch-sounds.mjs. */
-function soundOf(id: string, lang: string): Sound | null {
-  const s = load<Record<string, { says: string; means?: Text; author?: string; license: string; license_url: string; page: string }>>('sounds.yaml')[id]
-  return s?.author ? { id, says: s.says, means: tr(s.means, lang), author: s.author, license: s.license, licenseUrl: s.license_url, page: s.page } : null
+function soundOf(id: string, lang: string, means?: Text): Sound | null {
+  const s = load<Record<string, { says: string; author?: string; license: string; license_url: string; page: string }>>('sounds.yaml')[id]
+  return s?.author ? { id, says: s.says, means: tr(means, lang), author: s.author, license: s.license, licenseUrl: s.license_url, page: s.page } : null
 }
 
 const itemsCache = new Map<string, ItemPage[]>()
-/** Every item in the order of categories.yaml, then by name. */
+/** Every item in the order of content/categories/, then by name. */
 export function getItems(lang: string): ItemPage[] {
   if (drafts) return readItems(lang)
   if (!itemsCache.has(lang)) itemsCache.set(lang, readItems(lang))
@@ -98,9 +102,9 @@ function readItems(lang: string): ItemPage[] {
   return Object.keys(rawCategories()).flatMap(category => {
     const folder = path.join(dir, 'items', category)
     if (!fs.existsSync(folder)) return []
-    return fs.readdirSync(folder).filter(f => f.endsWith('.yaml')).flatMap((f): ItemPage[] => {
-      const id = f.slice(0, -5)
-      const raw = load<RawItem>(`items/${category}/${f}`)
+    return fs.readdirSync(folder, { withFileTypes: true }).filter(d => d.isDirectory()).flatMap((d): ItemPage[] => {
+      const id = d.name, f = `${category}/${id}`
+      const raw = unit<RawItem>(`items/${category}/${id}`)
       if (raw.draft && !drafts) return []
       if (drafts && !fs.existsSync(path.join(shapes, `${id}.geojson`))) { // before a build, `npm run check` stops here
         console.warn(`${f} is not on the site yet, because it has no map shape. Run: npm run shapes`)
@@ -118,7 +122,7 @@ function readItems(lang: string): ItemPage[] {
         words: [...Object.values(raw.name), raw.local_name ?? '', ...(raw.search ?? [])].join(' '),
         url: `/${lang}/${category}/${id}/`,
         photo: photoOf(id),
-        sound: soundOf(id, lang),
+        sound: soundOf(id, lang, raw.sound_means),
         risk: raw.at_risk ? `risk.${category === 'languages' ? 'language.' : ''}${raw.at_risk}` : '',
         sources: raw.shape.flatMap(s => {
           const key = s.source ?? ['atlas', 'official', 'gbif', 'regions', 'url', 'file', 'route', 'cliopatria'].find(k => k in s)
@@ -128,7 +132,7 @@ function readItems(lang: string): ItemPage[] {
           return [s.gbif ? { ...source, url: `https://www.gbif.org/occurrence/search?${[s.gbif.taxon].flat().map(k => `taxon_key=${k}`).join('&')}&license=CC0_1_0&license=CC_BY_4_0` } : source]
         }).concat(raw.at_risk ? sources.filter(s => s.id === (category === 'languages' ? 'glottolog' : 'esa')) : []).filter((s, i, all) => all.findIndex(x => x.url === s.url) === i),
         studies: raw.studies ?? [],
-        date: fs.statSync(path.join(folder, f)).mtime.toISOString().slice(0, 10),
+        date: new Date(Math.max(...fs.readdirSync(path.join(folder, id)).map(x => fs.statSync(path.join(folder, id, x)).mtimeMs))).toISOString().slice(0, 10),
       }]
     }).sort((a, b) => a.name.localeCompare(b.name, lang))
   })
@@ -148,9 +152,9 @@ export const getRows = (lang: string) => getItems(lang).map(({ id, category, gro
 
 /** The ready-made tours of content/tours/. */
 export function getTours(lang: string): Tour[] {
-  return fs.readdirSync(path.join(dir, 'tours')).filter(f => f.endsWith('.yaml')).map(f => {
-    const raw = load<{ name: Text; intro: Text; cover: string; steps: { title: Text; text: Text; show: string[]; at: [number, number]; zoom: number }[] }>(`tours/${f}`)
-    return { id: f.slice(0, -5), name: tr(raw.name, lang), intro: tr(raw.intro, lang), cover: raw.cover, steps: raw.steps.map(s => ({ ...s, title: tr(s.title, lang), text: tr(s.text, lang) })) }
+  return fs.readdirSync(path.join(dir, 'tours'), { withFileTypes: true }).filter(d => d.isDirectory()).map(({ name: f }) => {
+    const raw = unit<{ name: Text; intro: Text; cover: string; steps: { title: Text; text: Text; show: string[]; at: [number, number]; zoom: number }[] }>(`tours/${f}`)
+    return { id: f, name: tr(raw.name, lang), intro: tr(raw.intro, lang), cover: raw.cover, steps: raw.steps.map(s => ({ ...s, title: tr(s.title, lang), text: tr(s.text, lang) })) }
   })
 }
 
@@ -158,7 +162,7 @@ export const adsOn = Boolean(config.ads.client)
 
 /** The site's own ads. Their first and last day are checked again in the browser, because the pages are built once. */
 export function getAds(lang: string): OwnAd[] {
-  return Object.entries(load<Record<string, { draft?: boolean; title: Text; text?: Text; button?: Text; image: string; link: string; categories?: string[]; from?: string; until?: string }>>('ads.yaml'))
+  return Object.entries(unit<Record<string, { draft?: boolean; title: Text; text?: Text; button?: Text; image: string; link: string; categories?: string[]; from?: string; until?: string }>>('ads'))
     .filter(([, a]) => !a.draft)
     .map(([id, a]) => ({ id, title: tr(a.title, lang), text: tr(a.text, lang), button: tr(a.button, lang), image: a.image, link: a.link, categories: a.categories ?? [], from: a.from ?? '', until: a.until ?? '' }))
 }
@@ -167,7 +171,7 @@ export const PAGES = ['about', 'sources', 'privacy'] as const
 export type PageId = (typeof PAGES)[number]
 /** A text page. A section with `when:` is there only with Google ads, with own ads, or with no ads at all. */
 export function getPage(id: PageId, lang: string): Page {
-  const raw = load<{ title: Text; description: Text; sections: { heading?: Text; text: Text; when?: string }[] }>(`pages/${id}.yaml`)
+  const raw = unit<{ title: Text; description: Text; sections: { heading?: Text; text: Text; when?: string }[] }>(`pages/${id}`)
   const own = getAds(lang).length > 0
   const shown = (when?: string) => !when || ({ 'google-ads': adsOn, 'own-ads': own, 'no-ads': !adsOn && !own } as Record<string, boolean>)[when]
   return { title: tr(raw.title, lang), description: tr(raw.description, lang),

@@ -1,0 +1,5 @@
+local_name: Basa Jawa
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ java1254 ]

@@ -1,0 +1,10 @@
+local_name: Anser indicus
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 12, 77 ], [ 17, 79 ], [ 22, 82 ], [ 27, 86 ], [ 30, 89 ], [ 35, 92 ], [ 42, 95 ], [ 48, 99 ] ]
+studies:
+  - title: "The trans-Himalayan flights of bar-headed geese (Hawkes and others, 2011)"
+    url: https://doi.org/10.1073/pnas.1017295108

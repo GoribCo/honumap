@@ -1,0 +1,5 @@
+local_name: Hausa
+group: africa
+shape:
+  - tier: native
+    atlas: [ haus1257 ]

@@ -1,0 +1,7 @@
+local_name: ភាសាខ្មែរ
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ cent1989 ]
+  - tier: official
+    official: [ cent1989 ]

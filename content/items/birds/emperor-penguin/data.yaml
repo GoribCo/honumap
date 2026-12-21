@@ -1,0 +1,6 @@
+local_name: Aptenodytes forsteri
+group: flightless
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 2481661, within: [ -180, -80, 180, -45 ], size: 2 }

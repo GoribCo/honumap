@@ -1,7 +1,7 @@
 export type Text = Record<string, string>
 export type Bounds = [west: number, south: number, east: number, north: number]
 export type Dict = Record<string, string>
-/** How exact a part of a shape is: see the `tier.…` texts in content/ui.yaml. */
+/** How exact a part of a shape is: see the `tier.…` texts in content/ui/. */
 export type Tier = string
 export interface Source { name: string; url: string; license: string; licenseUrl: string }
 export interface Place { name: string; at: [lat: number, lng: number] }

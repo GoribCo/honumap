@@ -1,0 +1,6 @@
+local_name: "Euskara"
+group: europe
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [ basq1248 ]

@@ -1,0 +1,5 @@
+local_name: Passer domesticus
+group: land
+shape:
+  - tier: sightings
+    gbif: { taxon: 5231190, within: [ -180, -60, 180, 75 ], size: 2, min: 20 }

@@ -1,0 +1,4 @@
+shape:
+  - tier: majority
+    regions: [ AD, AO, AI, AG, AR, AM, AW, AT, BS, BB, BY, BZ, BM, BO, BW, BR, BG, BI, CM, CA, CV, KY, CF, CL, CO, CR, HR, CU, CY, DK, DM, DO, EC, SV, GQ, SZ, ET, FJ, FI, GA, GE, GH, GR, GL, GD, GT, GY, HT, HN, HU, IS, IE, IT, JM, KE, KI, LV, LS, LR, LI, LT, LU, MG, MW, MT, MH, MX, MD, MC, ME, MZ, NA, NR, NI, MK, 'NO', PW, PA, PG, PY, PE, PH, PL, PT, PR, RO, RU, RW, KN, LC, VC, WS, SM, ST, RS, SC, SK, SI, SB, ZA, SS, ES, SE, CH, TZ, TL, TO, TT, UG, UA, US, UY, VU, VE, ZM, ZW, CD, CG, FM, IN-NL, IN-MZ, IN-ML ]
+    detail: 4000

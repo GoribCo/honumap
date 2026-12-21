@@ -1,0 +1,5 @@
+local_name: Gyps bengalensis
+group: prey
+shape:
+  - tier: sightings
+    gbif: { taxon: 2480383, countries: [ IN, NP, KH, MM, PK, LA, BD, TH, BT, VN ], size: 3 }

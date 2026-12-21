@@ -1,0 +1,9 @@
+local_name: English
+group: europe
+shape:
+  - tier: native
+    atlas: [ stan1293 ]
+    detail: 5000 # metres; a higher number makes a smaller file
+  - tier: official
+    official: [ stan1293 ]
+    detail: 5000 # metres; a higher number makes a smaller file

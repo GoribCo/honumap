@@ -1,0 +1,5 @@
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "Ottoman Empire", step: 40, year: 1597 }
+search: [ "Osmanli", "অটোমান", "Istanbul" ]

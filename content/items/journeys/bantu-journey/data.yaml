@@ -1,0 +1,11 @@
+group: people
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 6, 10.5 ], [ 2, 14 ], [ -3, 16 ], [ -8, 19 ], [ -9, 27 ], [ -4, 33 ], [ -10, 36 ], [ -20, 32 ], [ -29, 30 ] ]
+      - [ [ -8, 19 ], [ -16, 18 ], [ -21, 17 ] ]
+studies:
+  - title: "Bantu expansion shows that habitat alters the route and pace of human dispersals (Grollemund and others, 2015)"
+    url: https://doi.org/10.1073/pnas.1503793112
+search: [ "Swahili", "Zulu", "সোয়াহিলি" ]

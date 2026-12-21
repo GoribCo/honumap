@@ -1,0 +1,5 @@
+local_name: amaZulu
+group: africa
+shape:
+  - tier: language-area
+    atlas: [ zulu1248 ]

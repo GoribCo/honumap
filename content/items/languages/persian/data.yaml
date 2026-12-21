@@ -1,0 +1,5 @@
+local_name: فارسی
+group: west-asia
+shape:
+  - tier: native
+    atlas: [ fars1254 ]

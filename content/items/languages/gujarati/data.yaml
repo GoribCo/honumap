@@ -1,0 +1,5 @@
+local_name: ગુજરાતી
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ guja1252 ]

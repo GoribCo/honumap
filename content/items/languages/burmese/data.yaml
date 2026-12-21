@@ -1,0 +1,7 @@
+local_name: မြန်မာဘာသာ
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ nucl1310 ]
+  - tier: official
+    official: [ nucl1310 ]

@@ -1,0 +1,5 @@
+local_name: ئۇيغۇرلار
+group: west-asia
+shape:
+  - tier: language-area
+    atlas: [ uigh1240 ]

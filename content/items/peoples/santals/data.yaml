@@ -1,0 +1,5 @@
+local_name: ᱥᱟᱱᱛᱟᱲ
+group: south-asia
+shape:
+  - tier: language-area
+    atlas: [ sant1410 ]

@@ -1,0 +1,7 @@
+local_name: ภาษาไทย
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ thai1261 ]
+  - tier: official
+    official: [ thai1261 ]

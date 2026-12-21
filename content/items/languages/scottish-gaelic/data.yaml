@@ -1,0 +1,6 @@
+local_name: "Gàidhlig"
+group: europe
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ scot1245 ]

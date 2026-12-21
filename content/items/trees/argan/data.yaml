@@ -1,0 +1,5 @@
+local_name: Argania spinosa
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 2886244, countries: [ MA ], size: 4 }

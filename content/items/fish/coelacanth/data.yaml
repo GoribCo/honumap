@@ -1,0 +1,5 @@
+local_name: Latimeria chalumnae
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2441273, countries: [ TZ, KM, MZ, ZA, KE, MG ], size: 3 }

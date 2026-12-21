@@ -1,0 +1,5 @@
+local_name: Монголчууд
+group: east-asia
+shape:
+  - tier: language-area
+    atlas: [ 2664, 5012, 4669, 467, 2674, 2686, 1261, 6772, 1516, 1444, 6730, 4086, 2687, 635 ]

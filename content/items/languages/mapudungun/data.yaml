@@ -1,0 +1,7 @@
+local_name: "Mapudungun"
+group: americas
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ mapu1245 ]
+search: [ "Mapuche", "মাপুচে" ]

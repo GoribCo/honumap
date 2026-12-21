@@ -1,0 +1,5 @@
+local_name: Rhizophora mucronata
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3086527, within: [ 28, -30, 180, 32 ], size: 3 }

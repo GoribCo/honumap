@@ -1,0 +1,5 @@
+local_name: ਪੰਜਾਬੀ, پنجابی
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ lahn1241 ]

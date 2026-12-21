@@ -1,0 +1,5 @@
+local_name: Eucalyptus globulus
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3176787, within: [ 136, -44, 154, -28 ], size: 4 }

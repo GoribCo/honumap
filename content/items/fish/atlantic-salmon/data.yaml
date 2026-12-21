@@ -1,0 +1,5 @@
+local_name: Salmo salar
+group: both
+shape:
+  - tier: sightings
+    gbif: { taxon: 7595433, within: [ -75, 38, 60, 72 ], size: 3 }

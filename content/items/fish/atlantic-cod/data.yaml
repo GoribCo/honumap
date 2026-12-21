@@ -1,0 +1,5 @@
+local_name: Gadus morhua
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 8084280, within: [ -78, 35, 60, 82 ], size: 3, min: 2 }

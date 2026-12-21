@@ -1,0 +1,7 @@
+local_name: "A·chik"
+group: south-asia
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [ garo1247 ]
+search: [ "Mandi", "মান্দি", "Achik" ]

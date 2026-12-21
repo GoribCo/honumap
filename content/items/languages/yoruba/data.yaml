@@ -1,0 +1,5 @@
+local_name: Yorùbá
+group: africa
+shape:
+  - tier: native
+    atlas: [ yoru1245 ]

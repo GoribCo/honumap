@@ -1,0 +1,6 @@
+local_name: Tenualosa ilisha
+search: [ ilish ]
+group: both
+shape:
+  - tier: sightings
+    gbif: { taxon: 2413382, within: [ 45, 4, 101, 32 ], size: 3 }

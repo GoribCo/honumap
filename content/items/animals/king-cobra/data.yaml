@@ -1,0 +1,5 @@
+local_name: Ophiophagus hannah
+group: reptiles
+shape:
+  - tier: sightings
+    gbif: { taxon: 2469850, within: [ 68, -11, 127, 33 ], size: 3 }

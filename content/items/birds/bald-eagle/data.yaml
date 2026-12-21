@@ -1,0 +1,5 @@
+local_name: Haliaeetus leucocephalus
+group: prey
+shape:
+  - tier: sightings
+    gbif: { taxon: 2480446, within: [ -180, 20, -50, 73 ], size: 3, min: 2 }

@@ -1,0 +1,5 @@
+local_name: অসমীয়া
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ assa1263 ]

@@ -1,0 +1,5 @@
+local_name: Pygocentrus nattereri
+group: rivers
+shape:
+  - tier: sightings
+    gbif: { taxon: 2352479, within: [ -81, -36, -34, 10 ], size: 3 }

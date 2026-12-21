@@ -1,0 +1,7 @@
+local_name: "Hazane"
+group: africa
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ hadz1240 ]
+search: [ "click" ]

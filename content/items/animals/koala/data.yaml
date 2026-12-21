@@ -1,0 +1,6 @@
+local_name: Phascolarctos cinereus
+group: large
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440012, within: [ 134, -40, 154, -15 ], size: 3, min: 3 }

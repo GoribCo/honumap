@@ -1,0 +1,6 @@
+local_name: Loxodonta africana
+group: large
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435350, countries: [ ZA, BJ, KE, TZ, UG, NA, BW, ZW, ZM, MW, LR, CI, GH, RW, MZ, SZ, NE, CM, ET, BF, TG, NG, TD, CF, CD, GA, CG, AO, ML, SS, ER, SO, GN, SL, SN ], size: 3 }

@@ -1,0 +1,5 @@
+group: west
+shape:
+  - tier: historical
+    url: https://raw.githubusercontent.com/AWMC/geodata/master/Cultural-Data/political_shading/alexanders_empire/alexanders_empire.geojson
+    source: awmc

@@ -1,0 +1,5 @@
+local_name: བོད་པ་
+group: east-asia
+shape:
+  - tier: language-area
+    atlas: [ 1273, 1829, 6422, 4473, 5545, 1472, 1974, 1975, 5114, 3362, 5115, 5136, 1220, 5578, tibe1272 ]

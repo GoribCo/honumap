@@ -1,0 +1,8 @@
+# One entry for each section of en.yaml, in the same order. `when:` shows a section only with google-ads, own-ads or no-ads.
+sections:
+  - {}
+  - {}
+  - {}
+  - when: no-ads
+  - when: own-ads
+  - when: google-ads

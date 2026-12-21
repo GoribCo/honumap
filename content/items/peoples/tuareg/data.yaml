@@ -1,0 +1,5 @@
+local_name: Imuhar
+group: africa
+shape:
+  - tier: language-area
+    atlas: [ taha1241, 5704 ]

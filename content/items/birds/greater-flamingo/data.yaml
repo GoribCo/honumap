@@ -1,0 +1,5 @@
+local_name: Phoenicopterus roseus
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 4352332, within: [ -20, -36, 92, 48 ], size: 3 }

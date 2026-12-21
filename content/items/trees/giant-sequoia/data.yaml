@@ -1,0 +1,5 @@
+local_name: Sequoiadendron giganteum
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2684120, within: [ -121.2, 35.6, -118, 39.3 ], size: 5 }

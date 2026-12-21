@@ -1,0 +1,5 @@
+local_name: Fratercula arctica
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2481353, within: [ -80, 35, 60, 82 ], size: 3 }

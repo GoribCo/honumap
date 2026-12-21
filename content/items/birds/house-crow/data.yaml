@@ -1,0 +1,5 @@
+local_name: Corvus splendens
+group: land
+shape:
+  - tier: sightings
+    gbif: { taxon: 2482499, within: [ 30, -35, 125, 36 ], size: 3 }

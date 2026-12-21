@@ -1,0 +1,5 @@
+local_name: Runakuna
+group: americas
+shape:
+  - tier: language-area
+    atlas: [ 2141, 403, 2061, 59, 2303, 982, 3141, 3146, 6620, 1034, 1991, 3331, 5225 ]

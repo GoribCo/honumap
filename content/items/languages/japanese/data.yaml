@@ -1,0 +1,5 @@
+local_name: 日本語
+group: east-asia
+shape:
+  - tier: native
+    atlas: [ nucl1643 ]

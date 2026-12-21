@@ -4,7 +4,7 @@ World map of languages, peoples, history, journeys, animals, birds, fish and tre
 
 ## Rules
 
-- Everything an editor may change is in `content/`. Every text exists in all site languages (en, bn, hi). Add a rule to `scripts/check-content.mjs` when a new content mistake becomes possible.
+- Everything an editor may change is in `content/`. Each part is a folder: `data.yaml` (the same in every language) and `{lang}.yaml` with its texts, put together by `src/lib/units.mjs`. Every text exists in all site languages (en, bn, hi); a missing one falls back to the first. Add a rule to `scripts/check-content.mjs` when a new content mistake becomes possible.
 - Data only from sources that allow commercial use. Name each in `sources.yaml`. Say on the page when an area is a stand-in or has gaps.
 - Nothing over the map but the controls: no Google ads there.
 - Anything new that is stored in the browser or sent to another service goes on the Privacy page in every language.

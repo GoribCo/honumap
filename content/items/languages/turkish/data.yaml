@@ -1,0 +1,7 @@
+local_name: Türkçe
+group: west-asia
+shape:
+  - tier: native
+    atlas: [ nucl1301 ]
+  - tier: official
+    official: [ nucl1301 ]

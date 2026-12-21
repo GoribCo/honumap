@@ -1,0 +1,6 @@
+local_name: Balaenoptera musculus
+group: water
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440735, within: [ -180, -80, 180, 85 ], size: 2 }

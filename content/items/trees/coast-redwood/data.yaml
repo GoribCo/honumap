@@ -1,0 +1,5 @@
+local_name: Sequoia sempervirens
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2683909, within: [ -125, 35.5, -121, 42.6 ], size: 4, min: 3 }

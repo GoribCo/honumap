@@ -1,0 +1,5 @@
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "Abbasid Caliphate", step: 40, year: 780 }
+search: [ "Baghdad", "বাগদাদ" ]

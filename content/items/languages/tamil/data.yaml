@@ -1,0 +1,7 @@
+local_name: தமிழ்
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ tami1289 ]
+  - tier: official
+    official: [ tami1289 ]

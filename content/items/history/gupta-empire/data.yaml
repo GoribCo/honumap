@@ -1,0 +1,4 @@
+group: south-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Gupta Empire", step: 20, year: 410 }

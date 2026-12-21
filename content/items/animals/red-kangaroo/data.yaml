@@ -1,0 +1,5 @@
+local_name: Osphranter rufus
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219963, countries: [ AU ], size: 3, min: 3 }

@@ -1,0 +1,5 @@
+local_name: Carcharodon carcharias
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 2420694, within: [ -180, -60, 180, 62 ], size: 2 }

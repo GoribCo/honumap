@@ -1,0 +1,5 @@
+local_name: Macaca mulatta
+group: monkeys
+shape:
+  - tier: sightings
+    gbif: { taxon: 2436604, countries: [ IN, NP, HK, CN, VN, TH, BD, MM, PK, BT, LA, AF ], size: 3 }

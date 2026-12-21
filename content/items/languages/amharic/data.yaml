@@ -1,0 +1,5 @@
+local_name: አማርኛ
+group: africa
+shape:
+  - tier: native
+    atlas: [ amha1245 ]

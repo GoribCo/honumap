@@ -1,0 +1,7 @@
+local_name: Português
+group: europe
+shape:
+  - tier: native
+    atlas: [ port1283 ]
+  - tier: official
+    official: [ port1283 ]

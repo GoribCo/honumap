@@ -1,0 +1,8 @@
+local_name: বাংলা
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ beng1280, chit1275, sylh1242 ]
+  - tier: official
+    official: [ beng1280 ]
+search: [ Bengali, Bangladesh ]

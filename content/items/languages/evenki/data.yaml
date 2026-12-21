@@ -1,0 +1,7 @@
+local_name: "Эвэды̄ турэ̄н"
+group: east-asia
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ even1259, 1583 ]
+search: [ "shaman", "শামান" ]

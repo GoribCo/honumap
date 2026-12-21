@@ -1,0 +1,5 @@
+local_name: Hippopotamus amphibius
+group: large
+shape:
+  - tier: sightings
+    gbif: { taxon: 2441247, within: [ -18, -35, 52, 20 ], size: 3 }

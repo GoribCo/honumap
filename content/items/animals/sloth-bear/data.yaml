@@ -1,0 +1,5 @@
+local_name: Melursus ursinus
+group: bears
+shape:
+  - tier: sightings
+    gbif: { taxon: 2433395, countries: [ IN, LK, NP ], size: 3 }

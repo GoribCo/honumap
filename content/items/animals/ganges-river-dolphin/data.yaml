@@ -1,0 +1,5 @@
+local_name: Platanista gangetica
+group: water
+shape:
+  - tier: sightings
+    gbif: { taxon: 2440764, countries: [ IN, BD, NP ], within: [ 77.5, 20, 97, 31 ], size: 3 }

@@ -1,0 +1,5 @@
+local_name: Ramphastos toco
+group: land
+shape:
+  - tier: sightings
+    gbif: { taxon: 2478765, within: [ -75, -35, -35, 8 ], size: 3 }

@@ -1,0 +1,10 @@
+local_name: Español
+group: europe
+shape:
+  - tier: native
+    atlas: [ stan1288 ]
+    detail: 5000 # metres; a higher number makes a smaller file
+  - tier: official
+    official: [ stan1288 ]
+    detail: 5000 # metres; a higher number makes a smaller file
+search: [ Castilian, Español ]

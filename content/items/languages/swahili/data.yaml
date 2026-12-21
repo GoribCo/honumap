@@ -1,0 +1,7 @@
+local_name: Kiswahili
+group: africa
+shape:
+  - tier: native
+    atlas: [ swah1253 ]
+  - tier: official
+    official: [ swah1253 ]

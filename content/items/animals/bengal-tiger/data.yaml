@@ -1,0 +1,13 @@
+local_name: Panthera tigris tigris
+group: cats
+search: [ tiger, বাঘ, Sundarbans, সুন্দরবন ]
+places:
+  - { at: [ 21.95, 89.18 ] }
+  - { at: [ 29.53, 78.77 ] }
+  - { at: [ 26.02, 76.5 ] }
+  - { at: [ 27.5, 84.33 ] }
+  - { at: [ 26.8, 90.95 ] }
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219416, countries: [ IN, BD, NP, BT ], since: 1990, size: 4 }

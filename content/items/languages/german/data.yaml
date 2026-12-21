@@ -1,0 +1,7 @@
+local_name: Deutsch
+group: europe
+shape:
+  - tier: native
+    atlas: [ stan1295 ]
+  - tier: official
+    official: [ stan1295 ]

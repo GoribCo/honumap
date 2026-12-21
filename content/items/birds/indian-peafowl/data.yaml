@@ -1,0 +1,5 @@
+local_name: Pavo cristatus
+group: land
+shape:
+  - tier: sightings
+    gbif: { taxon: 9451184, countries: [ IN, LK, NP, BD, BT, PK ], size: 3 }

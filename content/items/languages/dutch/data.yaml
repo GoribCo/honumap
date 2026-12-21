@@ -1,0 +1,7 @@
+local_name: Nederlands
+group: europe
+shape:
+  - tier: native
+    atlas: [ dutc1256 ]
+  - tier: official
+    official: [ dutc1256 ]

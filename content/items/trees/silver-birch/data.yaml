@@ -1,0 +1,5 @@
+local_name: Betula pendula
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 5331916, within: [ -12, 36, 110, 72 ], size: 3, min: 2 }

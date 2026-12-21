@@ -1,0 +1,13 @@
+local_name: Tenualosa ilisha
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 19.5, 90.6 ], [ 21.3, 90.7 ], [ 22.4, 90.8 ], [ 23.2, 90.65 ], [ 23.8, 89.8 ], [ 24.4, 88.6 ] ]
+      - [ [ 19.5, 90.6 ], [ 21.3, 90.7 ], [ 22.4, 90.8 ], [ 23.2, 90.65 ], [ 23.9, 90.9 ], [ 24.6, 91.2 ] ]
+      - [ [ 19.8, 88.3 ], [ 21.5, 88.1 ], [ 22.5, 88.3 ], [ 23.6, 88.4 ] ]
+studies:
+  - title: "Using parasites as biological tag for Hilsa shad migration in Bangladesh waters (2021)"
+    url: https://doi.org/10.3329/bjz.v48i2.52366
+search: [ "ilish", "jatka", "জাটকা", "Padma", "পদ্মা" ]

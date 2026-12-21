@@ -1,0 +1,5 @@
+group: east-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Mongol Empire", step: 8, year: 1280 }
+search: [ "Genghis Khan", "চেঙ্গিস খান" ]

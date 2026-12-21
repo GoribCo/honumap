@@ -1,0 +1,6 @@
+local_name: Res publica Romana
+group: west
+shape:
+  - tier: historical
+    url: https://raw.githubusercontent.com/AWMC/geodata/master/Cultural-Data/political_shading/roman_empire_bce_60/roman_empire_bce_60.geojson
+    source: awmc

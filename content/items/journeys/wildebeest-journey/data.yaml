@@ -1,0 +1,11 @@
+local_name: Connochaetes taurinus
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ -3, 35.1 ], [ -2.5, 34.6 ], [ -2.1, 34.2 ], [ -1.6, 34.7 ], [ -1.35, 35.1 ], [ -1.8, 35.4 ], [ -2.4, 35.35 ], [ -3, 35.1 ] ]
+studies:
+  - title: "Serengeti National Park (UNESCO World Heritage)"
+    url: https://whc.unesco.org/en/list/156
+search: [ "Serengeti", "Mara", "গ্নু" ]

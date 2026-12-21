@@ -1,0 +1,5 @@
+local_name: Έλληνες
+group: europe
+shape:
+  - tier: language-area
+    atlas: [ mode1248 ]

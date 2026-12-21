@@ -1,0 +1,4 @@
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "(Spanish Empire)", step: 30, year: 1790 }

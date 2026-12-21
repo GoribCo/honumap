@@ -1,0 +1,59 @@
+languages:
+  name: भाषाएँ
+  groups:
+    south-asia: दक्षिण एशिया
+    east-asia: पूर्व और दक्षिण-पूर्व एशिया
+    west-asia: पश्चिम और मध्य एशिया
+    europe: यूरोप
+    africa: अफ़्रीका
+    americas: अमेरिका और प्रशांत महासागर
+peoples:
+  name: जनसमूह
+  groups:
+    south-asia: दक्षिण एशिया
+    east-asia: पूर्व और दक्षिण-पूर्व एशिया
+    west-asia: पश्चिम और मध्य एशिया
+    europe: यूरोप
+    africa: अफ़्रीका
+    americas: अमेरिका और आर्कटिक
+religions:
+  name: धर्म
+history:
+  name: इतिहास
+  groups:
+    south-asia: दक्षिण एशिया
+    east-asia: पूर्व और दक्षिण-पूर्व एशिया
+    west: यूरोप और पश्चिम एशिया
+    africa-americas: अफ़्रीका और अमेरिका
+animals:
+  name: जानवर
+  groups:
+    cats: बड़ी बिल्लियाँ
+    monkeys: बंदर और वानर
+    large: पौधे खाने वाले
+    bears: भालू
+    water: नदी और समुद्र में
+    reptiles: साँप और मगरमच्छ
+birds:
+  name: पक्षी
+  groups:
+    land: शहर, खेत और जंगल
+    water: पानी के पक्षी
+    prey: उक़ाब, उल्लू और गिद्ध
+    flightless: न उड़ने वाले पक्षी
+fish:
+  name: मछलियाँ
+  groups:
+    rivers: नदी की
+    both: नदी और समुद्र, दोनों की
+    sea: समुद्र की
+trees:
+  name: पेड़
+  groups:
+    warm: गर्म इलाके
+    cool: ठंडे इलाके
+journeys:
+  name: यात्राएँ
+  groups:
+    nature: जानवरों की यात्राएँ
+    people: इंसानों की यात्राएँ

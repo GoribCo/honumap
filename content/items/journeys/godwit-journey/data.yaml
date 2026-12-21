@@ -1,0 +1,12 @@
+local_name: Limosa lapponica
+group: nature
+shape:
+  - tier: journey
+    route:
+      # [latitude, longitude] along the way, one list for each line
+      - [ [ 60, 196 ], [ 40, 193 ], [ 15, 190 ], [ -10, 185 ], [ -28, 179 ], [ -37, 175 ] ]
+      - [ [ -37, 175 ], [ -20, 162 ], [ 5, 145 ], [ 25, 130 ], [ 36, 124 ] ]
+      - [ [ 36, 124 ], [ 44, 140 ], [ 52, 160 ], [ 57, 178 ], [ 60, 196 ] ]
+studies:
+  - title: "Extreme endurance flights by landbirds crossing the Pacific Ocean (Gill and others, 2008)"
+    url: https://doi.org/10.1098/rspb.2008.1142

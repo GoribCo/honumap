@@ -1,0 +1,6 @@
+local_name: Rhinoceros unicornis
+group: large
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 5220113, within: [ 80, 25.5, 97, 29.6 ], size: 4 }

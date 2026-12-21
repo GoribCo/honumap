@@ -1,0 +1,5 @@
+local_name: "Imperium Romanum"
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "Roman Empire", step: 30, year: 117 }

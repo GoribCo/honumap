@@ -1,0 +1,4 @@
+group: west
+shape:
+  - tier: historical
+    cliopatria: { name: "(British Empire)", step: 20, year: 1921, also: { name: Commonwealth of Australia, until: 1942 } }

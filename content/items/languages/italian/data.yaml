@@ -1,0 +1,5 @@
+local_name: Italiano
+group: europe
+shape:
+  - tier: native
+    atlas: [ ital1282 ]

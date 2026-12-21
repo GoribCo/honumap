@@ -1,0 +1,4 @@
+group: east-asia
+shape:
+  - tier: language-area
+    atlas: [ mand1415, 1460, 5570, 1161, 5672, 6515, 5667, yuec1235, hakk1236, ganc1239, xian1251, minb1236, mind1253, minn1241, minz1235 ]

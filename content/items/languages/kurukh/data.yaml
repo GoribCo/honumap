@@ -1,0 +1,7 @@
+local_name: "कुँड़ुख़"
+group: south-asia
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [ kuru1301, kuru1302 ]
+search: [ "Oraon", "ওঁরাও" ]

@@ -1,0 +1,7 @@
+local_name: "Gaeilge"
+group: europe
+at_risk: shifting
+shape:
+  - tier: native
+    atlas: [ iris1253 ]
+search: [ "Gaelic" ]

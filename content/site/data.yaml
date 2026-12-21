@@ -1,0 +1,19 @@
+# Name and settings of the site.
+name: HonuMap
+
+# Languages of the site itself. Every folder in content/ has a file of texts for each: en.yaml, bn.yaml …
+# The first language is used where a text or a file of another language is missing. A new language: add it here,
+# then copy the en.yaml files and translate them; until then its pages show the first language.
+languages:
+  en: English
+  bn: বাংলা
+  hi: हिन्दी
+
+# What the map shows to somebody who opens the site without a shared link.
+start: [ bangla ]
+
+# How many things can be on the map at once. There are 5 colours.
+max_shown: 5
+
+# Optional. Shown on the About page.
+email: ""

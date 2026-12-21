@@ -1,0 +1,5 @@
+local_name: Azadirachta indica
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3190474, countries: [ IN, BD, MM, PK, LK, NP ], size: 3 }

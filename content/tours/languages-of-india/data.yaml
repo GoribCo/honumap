@@ -1,0 +1,14 @@
+cover: hindi
+steps:
+  - show: [ hindi ]
+    at: [ 23, 81 ]
+    zoom: 4
+  - show: [ punjabi, gujarati, marathi ]
+    at: [ 23.5, 74.5 ]
+    zoom: 4.6
+  - show: [ bangla, assamese, odia ]
+    at: [ 23.5, 88.5 ]
+    zoom: 5
+  - show: [ telugu, tamil, kannada, malayalam ]
+    at: [ 13.5, 78.5 ]
+    zoom: 5

@@ -1,0 +1,5 @@
+local_name: ଓଡ଼ିଆ
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ oriy1255 ]

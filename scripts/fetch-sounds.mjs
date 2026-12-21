@@ -1,14 +1,14 @@
 // Fetches the recordings of words in content/sounds.yaml from Wikimedia Commons into public/sounds/ and writes down who spoke.
 //   npm run sounds                 only the languages that have no recording yet
 //   npm run sounds -- bangla       this language again
-// For a new one write `file:` (the name on Commons), `says:` (the word) and, if it is not a greeting, `means:`.
+// For a new one write `file:` (the name on Commons) and `says:` (the word). What a word means goes in the texts of the language, as `sound_means:`.
 import fs from 'fs'
 import path from 'path'
 import { stringify } from 'yaml'
 import { credit, fileInfo, get, sleep } from './commons.mjs'
 import { contentDir, readYaml, root } from './lib.mjs'
 
-const HEAD = '# Recordings of Wikimedia Commons. You write `file:`, `says:` and, if it is not a greeting, `means:`; `npm run sounds` adds the rest.'
+const HEAD = '# Recordings of Wikimedia Commons. You write `file:` and `says:`; `npm run sounds` adds the rest. If the word is not a greeting, write what it means as `sound_means:` in the texts of the language (content/items/languages/{id}/en.yaml …).'
 const file = path.join(contentDir, 'sounds.yaml')
 const sounds = readYaml(file)
 const args = process.argv.slice(2)

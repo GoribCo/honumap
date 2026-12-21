@@ -1,0 +1,6 @@
+local_name: Panthera leo
+group: cats
+at_risk: threatened
+shape:
+  - tier: sightings
+    gbif: { taxon: 5219404, countries: [ ZA, KE, TZ, BJ, BW, NA, UG, ZW, ZM, IN, MW, RW, CI, ET, SZ, AO, MZ, SN, CM, NE, NG, CF, CD, SS, TD, BF ], size: 3 }

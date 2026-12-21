@@ -1,0 +1,4 @@
+shape:
+  - tier: majority
+    regions: [ AF, AL, DZ, AZ, BH, BD, BA, BN, BF, TD, KM, DJ, EG, GM, GN, ID, IR, IQ, JO, KZ, XK, KW, KG, LB, LY, MY, MV, ML, MR, MA, NE, OM, PK, PS, QA, SA, SN, SL, SO, SD, SY, TJ, TN, TR, TM, AE, UZ, EH, YE, IN-JK, IN-LD ]
+    detail: 4000

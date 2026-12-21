@@ -1,0 +1,6 @@
+local_name: "ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ"
+group: east-asia
+at_risk: nearly_extinct
+shape:
+  - tier: native
+    atlas: [ manc1252 ]

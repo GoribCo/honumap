@@ -1,4 +1,4 @@
-// Makes public/shapes/{id}.geojson from the `shape:` part of each item in content/items/.
+// Makes public/shapes/{id}.geojson from the `shape:` part of each item in content/items/ (its data.yaml).
 //   npm run shapes                  only the items that have no shape yet
 //   npm run shapes -- bangla tiger  these items again
 //   npm run shapes -- --all         every item again

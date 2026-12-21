@@ -1,0 +1,5 @@
+local_name: Adansonia digitata
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 5406695, within: [ -19, -30, 44, 22 ], size: 3 }

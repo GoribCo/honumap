@@ -1,0 +1,5 @@
+local_name: Acer saccharum
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 3189859, within: [ -100, 30, -58, 52 ], size: 3 }

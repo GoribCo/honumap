@@ -1,0 +1,5 @@
+group: south-asia
+shape:
+  - tier: historical
+    cliopatria: { name: "Sultanate of Bengal", step: 20, year: 1505 }
+search: [ "Bagerhat", "বাগেরহাট" ]

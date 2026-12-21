@@ -1,0 +1,5 @@
+local_name: ಕನ್ನಡ
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ nucl1305 ]

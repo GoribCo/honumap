@@ -1,0 +1,6 @@
+local_name: Panthera uncia
+group: cats
+at_risk: endangered
+shape:
+  - tier: sightings
+    gbif: { taxon: 2435238, countries: [ IN, MN, KG, NP, PK, UZ, CN, TJ, AF, RU, BT, KZ ], size: 3 }

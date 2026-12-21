@@ -1,0 +1,5 @@
+local_name: Kurd
+group: west-asia
+shape:
+  - tier: language-area
+    atlas: [ kurd1259 ]

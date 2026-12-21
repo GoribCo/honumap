@@ -1,0 +1,7 @@
+local_name: Українська
+group: europe
+shape:
+  - tier: native
+    atlas: [ ukra1253 ]
+  - tier: official
+    official: [ ukra1253 ]

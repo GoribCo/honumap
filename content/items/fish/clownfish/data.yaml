@@ -1,0 +1,5 @@
+local_name: Amphiprion ocellaris
+group: sea
+shape:
+  - tier: sightings
+    gbif: { taxon: 5212106, within: [ 75, -25, 140, 32 ], size: 3 }

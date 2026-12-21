@@ -1,0 +1,5 @@
+local_name: Shorea robusta
+group: warm
+shape:
+  - tier: sightings
+    gbif: { taxon: 3189684, countries: [ IN, NP, BD ], within: [ 75, 17, 98, 32 ], size: 3 }

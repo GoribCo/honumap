@@ -1,0 +1,5 @@
+local_name: Araucaria araucana
+group: cool
+shape:
+  - tier: sightings
+    gbif: { taxon: 2684984, countries: [ CL, AR ], within: [ -74, -41, -70, -36.5 ], size: 4 }

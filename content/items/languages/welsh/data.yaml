@@ -1,0 +1,6 @@
+local_name: "Cymraeg"
+group: europe
+at_risk: threatened
+shape:
+  - tier: native
+    atlas: [ wels1247 ]

@@ -1,0 +1,8 @@
+local_name: हिन्दी
+group: south-asia
+shape:
+  - tier: native
+    atlas: [ hind1269 ]
+  - tier: official
+    official: [ hind1269 ]
+search: [ India ]
