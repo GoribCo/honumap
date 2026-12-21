@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Portugiesisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 269 Millionen
+description: |
+  Die meisten Sprecher des Portugiesischen leben in Brasilien, nicht in Portugal.
+
+  Es ist auch Amtssprache in Angola, Mosambik, Guinea-Bissau, Kap Verde, São Tomé und Príncipe und Osttimor.

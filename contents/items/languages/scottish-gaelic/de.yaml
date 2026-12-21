@@ -1,0 +1,10 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Schottisch-Gälisch
+facts:
+  - label: Sprecher
+    value: etwa 70.000 in Schottland
+description: |
+  Gälisch kam vor etwa 1.500 Jahren aus Irland nach Schottland. Heute ist es vor allem auf den Äußeren Hebriden zu Hause, den Inseln im Nordwesten.
+
+  Das Wort „Whisky“ ist gälisch. Es kommt von uisge beatha, dem Wasser des Lebens.
+sound_means: Wasser

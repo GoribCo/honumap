@@ -1,0 +1,5 @@
+version: 1 # the version of en.yaml that this translation follows
+example:
+  title: Deine Anzeige hier
+  text: Ein kurzer Satz über dein Angebot.
+  button: Zum Shop

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Garo
+facts:
+  - label: Sprecher
+    value: etwa 1 Million
+description: |
+  Garo wird in den Garo-Bergen von Meghalaya und rund um Mymensingh in Bangladesch gesprochen. Seine Sprecher nennen es A·chik oder Mandi. Es ist mit Tibetisch und Birmanisch verwandt, nicht mit Bangla.
+
+  In Bangladesch lernen viele Garo-Kinder zuerst Bangla, und die Sprache wird dort schwächer.

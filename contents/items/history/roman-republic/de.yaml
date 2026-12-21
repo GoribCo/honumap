@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Römische Republik
+facts:
+  - label: Gezeigtes Jahr
+    value: 60 v. Chr.
+description: |
+  60 v. Chr. hatte Rom noch keinen Kaiser. Es beherrschte schon einen großen Teil des Mittelmeers, aber nicht Ägypten, und Caesar hatte Gallien noch nicht erobert.
+
+  Vergleiche es mit dem Römischen Reich von 117 n. Chr.

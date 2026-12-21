@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Japanisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 126 Millionen
+description: |
+  Japanisch wird in Japan gesprochen. Es wird mit chinesischen Schriftzeichen geschrieben, zusammen mit zwei eigenen Schriften, Hiragana und Katakana.

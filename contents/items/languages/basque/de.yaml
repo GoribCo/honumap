@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Baskisch
+facts:
+  - label: Sprecher
+    value: etwa 800.000
+description: |
+  Baskisch wird auf beiden Seiten der Grenze zwischen Spanien und Frankreich gesprochen. Soweit wir wissen, ist es mit keiner anderen Sprache der Welt verwandt. Es war schon vor dem Latein da, und vor den Verwandten fast aller anderen europäischen Sprachen.
+
+  Der Diktator Franco unterdrückte es. Seitdem haben die Schulen es zurückgebracht, und die Zahl der Sprecher wächst.

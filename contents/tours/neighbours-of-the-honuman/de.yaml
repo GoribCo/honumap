@@ -1,0 +1,14 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Die Nachbarn des Honuman
+intro: Der Macher dieser Karte führt dich durch sein Zuhause.
+steps:
+  - title: Das bin ich
+    text: Langer Schwanz, schwarzes Gesicht, graues Fell. In Bengalen nennt man mich Honuman. Ich esse Blätter, springe von Dach zu Dach und zeichne jetzt Karten.
+  - title: Der laute Vetter
+    text: Der Rhesusaffe ist kleiner, röter und klaut dein Mittagessen. Ständig verwechseln uns die Leute. Ich versuche, es nicht persönlich zu nehmen.
+  - title: Das Haus
+    text: Ein einziger Banyanbaum kann aussehen wie ein ganzer Wald. Gute Äste, Feigen umsonst, viele Nachbarn.
+  - title: Der Wecker
+    text: Der Pfau ist der schönste Vogel Indiens, und er schreit wie eine Autoalarmanlage. Wenn er einen Tiger zuerst sieht, bin ich dankbar.
+  - title: Der Nachbar, den keiner einlädt
+    text: Leoparden klettern auf Bäume. Mehr möchte ich über Leoparden nicht sagen. Wenn ich von oben belle, wissen die Hirsche, dass eine große Katze in der Nähe ist, und sie rennen.

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Hindi
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 611 Millionen
+description: |
+  Hindi wird im ganzen Norden und in der Mitte Indiens gesprochen. Benachbarte Sprachen wie Bhojpuri, Awadhi und Haryanvi stehen ihm nahe, und wo Hindi endet, ist umstritten.
+
+  Es ist eine Amtssprache der indischen Regierung, deshalb bedeckt die hellere Farbe ganz Indien. Viele Menschen im Süden und Osten sprechen andere Sprachen.

@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Yoruba
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 53 Millionen
+description: |
+  Yoruba wird im Südwesten Nigerias und in Benin gesprochen. Der Ton einer Silbe verändert die Bedeutung eines Wortes.

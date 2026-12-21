@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Swahili
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 95 Millionen
+description: |
+  Swahili stammt von der Küste und den Inseln Ostafrikas. Heute verwenden es dort viele Millionen Menschen als Zweitsprache, und in mehreren Ländern ist es Amtssprache.
+
+  Der Handel über den Indischen Ozean brachte viele arabische Wörter hinein.

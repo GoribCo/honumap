@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Russisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 210 Millionen
+description: |
+  Russisch wird in ganz Russland gesprochen und von vielen Menschen in Nachbarländern, die zur Sowjetunion gehörten.
+
+  Große Teile Sibiriens haben sehr wenige Einwohner, und auch dort werden viele andere Sprachen gesprochen.

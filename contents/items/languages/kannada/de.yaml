@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Kannada
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 59 Millionen
+description: |
+  Kannada ist die Sprache von Karnataka in Südindien, dem Bundesstaat von Bengaluru. Steininschriften auf Kannada sind etwa 1.500 Jahre alt.

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Ewenkisch
+facts:
+  - label: Sprecher
+    value: etwa 15.000, die meisten in China
+description: |
+  Die Ewenken sind Jäger und Rentierhirten. Ihre kleinen Gruppen leben in den Wäldern Sibiriens und Nordchinas, über ein Gebiet verteilt, das größer ist als Indien.
+
+  Das Wort „Schamane“ stammt aus einer Sprache dieser Familie. Viele Familien sind zum Russischen oder Chinesischen gewechselt.

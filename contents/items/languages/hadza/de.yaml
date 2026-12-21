@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Hadza
+facts:
+  - label: Sprecher
+    value: etwa 1.000
+description: |
+  Die Hadza leben rund um den Eyasisee in Tansania. Einige von ihnen leben noch heute nur von der Jagd, von Beeren und Honig. Ihre Sprache hat Klicklaute und keinen bekannten Verwandten.
+
+  Sie ist klein, aber die Kinder lernen sie noch. Was sie bedroht, ist der Verlust des Landes, von dem die Hadza leben.

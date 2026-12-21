@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Tamil
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 86 Millionen
+description: |
+  Tamil wird in Tamil Nadu im Süden Indiens und im Norden und Osten Sri Lankas gesprochen. Seine Literatur reicht etwa zweitausend Jahre zurück.
+
+  Es ist auch eine Amtssprache Singapurs.

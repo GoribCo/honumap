@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Mapudungun
+facts:
+  - label: Sprecher
+    value: etwa 200.000
+description: |
+  Die Mapuche in Chile und Argentinien sprechen Mapudungun, die Sprache des Landes. Sie hielten die Inka auf, und die Spanier konnten sie dreihundert Jahre lang nicht besiegen.
+
+  In den Städten sind viele Familien zum Spanischen gewechselt, aber junge Musiker singen und rappen heute auf Mapudungun.

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: "Küstenseeschwalbe: von Pol zu Pol"
+facts:
+  - label: Strecke
+    value: etwa 71.000 km im Jahr
+description: |
+  Jedes Jahr fliegen Küstenseeschwalben von Grönland in die Meere rund um die Antarktis und wieder zurück. Von keinem anderen Tier weiß man, dass es so weit reist.
+
+  Kleine Geräte an ihren Beinen zeigten, dass sie nicht den kürzesten Weg nehmen. Sie folgen den Winden über den Atlantik, deshalb hat ihr Rückweg die Form eines S.

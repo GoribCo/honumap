@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Koreanisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 82 Millionen
+description: |
+  Koreanisch ist die Sprache von Nord- und Südkorea. Sein Alphabet, Hangeul, entstand im 15. Jahrhundert unter König Sejong.

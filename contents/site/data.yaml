@@ -9,6 +9,7 @@ languages:
   en: English
   bn: বাংলা
   hi: हिन्दी
+  de: Deutsch
 
 # What the map shows to somebody who opens the site without a shared link.
 start: [ bangla ]

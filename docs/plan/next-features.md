@@ -6,7 +6,7 @@ Start with three features: the "Where is it?" game, "Report a mistake" and Geogr
 
 ## Overview
 
-HonuMap has 188 items in three site languages (English, Bangla, Hindi), journeys, tours, a daily game, a time slider, photos, voices and an "At risk" filter. The ten features below are sorted into quick wins, more content and bigger steps.
+HonuMap has 188 items in four site languages (English, Bangla, Hindi, German), journeys, tours, a daily game, a time slider, photos, voices and an "At risk" filter. The ten features below are sorted into quick wins, more content and bigger steps.
 
 | # | Feature | Group | Effort | Value |
 | --- | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ A print view of any map: the map, a short text and three questions, on one A4 pa
 ## Rules for every feature
 
 - **Licenses:** only data that allows commercial use, named in `contents/sources.yaml`. Not the IUCN Red List, GeoEPR or xeno-canto.
-- **All site languages:** every new text in English, Bangla and Hindi. A native reader checks the Hindi.
+- **All site languages:** every new text in English, Bangla, Hindi and German. A native reader checks the Hindi and the German.
 - **Privacy:** anything new stored in the browser or sent to another service goes on the Privacy page in every language.
 - **Checks:** a rule in `scripts/check-content.mjs` for each new mistake an editor could make.
 - **Offline:** new kinds of files get a line in the service worker (`src/sw/sw.js`).

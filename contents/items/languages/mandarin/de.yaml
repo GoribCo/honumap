@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Mandarin-Chinesisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 1,2 Milliarden
+description: |
+  Mandarin ist die Sprache mit den meisten Muttersprachlern der Welt. Seine Dialekte bedecken den Norden und den Südwesten Chinas.
+
+  Andere chinesische Sprachen wie Kantonesisch (Yue), Wu und Hakka werden im Südosten gesprochen. Hochchinesisch ist die Amtssprache des ganzen Landes, was die hellere Farbe zeigt.

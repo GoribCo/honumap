@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Spanisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 561 Millionen
+description: |
+  Spanisch stammt aus Spanien und wurde nach der spanischen Eroberung zur Hauptsprache des größten Teils Lateinamerikas.
+
+  Indigene Sprachen wie Quechua, Guaraní und Nahuatl werden innerhalb dieses Gebiets noch gesprochen.

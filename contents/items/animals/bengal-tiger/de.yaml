@@ -1,0 +1,12 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Königstiger (Bengal-Tiger)
+places:
+  - name: Sundarbans
+  - name: Corbett-Nationalpark
+  - name: Ranthambore-Nationalpark
+  - name: Chitwan-Nationalpark
+  - name: Royal-Manas-Nationalpark
+description: |
+  Der Bengal-Tiger lebt in Indien, Bangladesch, Nepal und Bhutan, die meisten davon in Indien. In den Sundarbans, dem Mangrovenwald, den sich Bangladesch und Indien teilen, schwimmen Tiger zwischen den Inseln.
+
+  Die Nadeln markieren einige bekannte Orte, mit denen Tiger verbunden sind. Zwischen den markierten Gebieten gibt es oft gar keine Tiger.

@@ -1,0 +1,10 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Hindus
+facts:
+  - label: Anteil an der Bevölkerung Indiens (Volkszählung 2011)
+    value: 79,8 %
+note: Markiert sind ganze Bundesstaaten und Länder, nach Volkszählungen. Darin leben viele Menschen anderer Religionen, und viele Hindus leben außerhalb.
+description: |
+  Die Karte markiert die Orte, an denen Hindus mehr als die Hälfte der Bevölkerung ausmachen: die meisten Bundesstaaten Indiens, Nepal und die Insel Bali in Indonesien.
+
+  Millionen Hindus leben auch in Bangladesch, Pakistan, Sri Lanka, auf Mauritius und in vielen anderen Ländern, wo sie weniger als die Hälfte der Menschen sind.

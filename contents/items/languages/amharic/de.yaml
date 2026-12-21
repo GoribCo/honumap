@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Amharisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 78 Millionen
+description: |
+  Amharisch stammt aus dem Hochland Äthiopiens und wird im ganzen Land verwendet. Es ist mit Arabisch und Hebräisch verwandt und hat eine eigene Schrift, in der jedes Zeichen eine Silbe ist.

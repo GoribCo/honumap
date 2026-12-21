@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Urdu
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 246 Millionen
+description: |
+  Urdu ist die Nationalsprache Pakistans, und viele Muslime im Norden Indiens sprechen es zu Hause. In der Alltagssprache steht es dem Hindi sehr nahe, wird aber in einer persisch-arabischen Schrift geschrieben.

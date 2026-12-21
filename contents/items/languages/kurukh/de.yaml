@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Kurukh (Oraon)
+facts:
+  - label: Sprecher
+    value: etwa 2 Millionen
+description: |
+  Das Volk der Oraon spricht Kurukh in Jharkhand, Chhattisgarh und Westbengalen und im Norden Bangladeschs. Es ist eine dravidische Sprache: Ihre Verwandten, etwa Tamil, leben mehr als tausend Kilometer weiter südlich.
+
+  Viele junge Menschen wechseln zu Hindi, Sadri oder Bangla. Eine für die Sprache geschaffene Schrift, Tolong Siki, wird heute an einigen Schulen gelehrt.

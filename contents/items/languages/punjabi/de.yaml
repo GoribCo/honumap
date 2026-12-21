@@ -1,0 +1,5 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Punjabi
+description: |
+  Punjabi wird im Punjab gesprochen, einer Region, die zwischen Pakistan und Indien geteilt ist. In Indien wird es in Gurmukhi geschrieben, in Pakistan in Shahmukhi, einer persisch-arabischen Schrift.
+sound_means: Wie geht es dir?

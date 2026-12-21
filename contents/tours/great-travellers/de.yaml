@@ -1,0 +1,14 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Die größten Reisenden
+intro: Sie haben keine Karte, kein Ticket und kein Gepäck, und trotzdem kommen sie an.
+steps:
+  - title: Von Pol zu Pol
+    text: Die Küstenseeschwalbe wiegt etwa so viel wie ein Apfel. Jedes Jahr fliegt sie von Grönland in die Antarktis und zurück und erlebt zwei Sommer.
+  - title: Eine Woche ohne Landung
+    text: Die Pfuhlschnepfe überquert den ganzen Pazifik in einem Flug. Bevor sie aufbricht, frisst sie, bis die Hälfte ihres Gewichts Fett ist.
+  - title: Über den Himalaya
+    text: Streifengänse überqueren die höchsten Berge der Welt mit eigener Flügelkraft. Ihr Blut hält den Sauerstoff besser fest als das anderer Gänse.
+  - title: Ein Schmetterling, der nie dort war
+    text: Monarchfalter finden dieselben wenigen Wälder in Mexiko, in denen schon ihre Urgroßeltern überwintert haben. Niemand hat ihnen den Weg gezeigt.
+  - title: Der Aal und sein Geheimnis
+    text: Europäische Aale schwimmen über den Atlantik, um in der Sargassosee ihre Eier zu legen. Noch nie hat jemand sie dabei gesehen.

@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Telugu
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 96 Millionen
+description: |
+  Telugu wird vor allem in zwei Bundesstaaten Indiens gesprochen, Andhra Pradesh und Telangana. Es gehört wie Tamil und Kannada zu den dravidischen Sprachen.

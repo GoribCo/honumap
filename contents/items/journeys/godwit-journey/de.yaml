@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: "Pfuhlschnepfe: ohne Pause über den Pazifik"
+facts:
+  - label: Längster Flug in der Studie
+    value: etwa 11.700 km ohne Landung
+description: |
+  Im Herbst fliegt dieser Watvogel in einem Zug von Alaska nach Neuseeland. Unterwegs frisst er nicht, trinkt nicht und landet nicht.
+
+  Im Frühjahr fliegt er auf einem anderen Weg zurück und rastet im Watt des Gelben Meeres, zwischen China und Korea.

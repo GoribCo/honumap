@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Türkisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 94 Millionen
+description: |
+  Türkisch ist die Sprache der Türkei und Nordzyperns. Seit 1928 wird es mit lateinischen statt arabischen Buchstaben geschrieben.

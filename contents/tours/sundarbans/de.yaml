@@ -1,0 +1,14 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Leben in den Sundarbans
+intro: Der größte Mangrovenwald der Welt, wo sich Land und Meer zweimal am Tag abwechseln.
+steps:
+  - title: Wo drei Flüsse das Meer treffen
+    text: Ganges, Brahmaputra und Meghna tragen Schlamm aus dem Himalaya an diese Küste. Mangroven halten ihn mit ihren Stelzwurzeln fest. Sie können im Salzwasser leben, das die meisten anderen Bäume tötet.
+  - title: Tiger, die schwimmen
+    text: Die Sundarbans sind der einzige Mangrovenwald, in dem Tiger leben. Sie schwimmen von Insel zu Insel und jagen Hirsche und Wildschweine auf dem Watt.
+  - title: Der blinde Delfin
+    text: Das Flusswasser ist so voller Schlamm, dass Augen wenig nützen. Der Gangesdelfin hat sein Sehvermögen fast verloren und findet Fische mit Schall.
+  - title: Der Fisch, der aus dem Meer kommt
+    text: Im Monsun schwimmen Hilsa die Flüsse hinauf, um ihre Eier zu legen. Tausende Fischerfamilien warten auf sie, und jede Küche in Bengalen auch.
+  - title: Die Menschen am Waldrand
+    text: Millionen Menschen leben am Rand des Waldes. Sie fischen, sammeln Honig und bestellen Felder hinter Erdwällen. Wenn ein Zyklon kommt, fängt der Wald den ersten Schlag ab und schützt sie.

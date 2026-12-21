@@ -1,0 +1,10 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Irisch
+facts:
+  - label: Sprecher
+    value: etwa 72.000 sprechen es täglich außerhalb der Schule
+description: |
+  Jedes Kind in Irland lernt Irisch in der Schule, und es steht an erster Stelle auf jedem Straßenschild. Aber nur einige Gebiete, meist an der Westküste, sprechen es im Alltag. Sie heißen Gaeltacht.
+
+  Die englische Herrschaft und die große Hungersnot der 1840er-Jahre drängten die Sprache zurück. Heute gibt es wieder irisches Radio, irische Filme und irische Schulen in den Städten.
+sound_means: die Stadt Galway

@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Hausa
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 94 Millionen
+description: |
+  Hausa wird im Norden Nigerias und im Süden Nigers gesprochen. Es ist auch eine Handelssprache in weiten Teilen Westafrikas.

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Mandschurisch
+facts:
+  - label: Sprecher
+    value: nur noch wenige alte Menschen
+description: |
+  Die Mandschu herrschten von 1644 bis 1912 über China, und Millionen Dokumente wurden in ihrer Sprache geschrieben. Doch am Hof und in den Städten wechselten sie zum Chinesischen.
+
+  Heute bezeichnen sich mehr als zehn Millionen Menschen als Mandschu, und nur wenige alte Menschen in einem Dorf sind noch mit der Sprache aufgewachsen. Studierende lernen sie aus den alten Büchern.

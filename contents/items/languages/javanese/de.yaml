@@ -1,0 +1,8 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Javanisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 69 Millionen
+description: |
+  Javanisch ist die Haussprache im Zentrum und Osten Javas in Indonesien. Je nachdem, wie viel Respekt sie zeigen wollen, wählen die Sprecher andere Wörter.
+sound_means: guten Morgen

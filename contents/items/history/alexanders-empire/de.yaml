@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Reich Alexanders des Großen
+facts:
+  - label: Gezeigtes Jahr
+    value: um 323 v. Chr.
+description: |
+  Alexander von Makedonien eroberte das Perserreich in wenig mehr als zehn Jahren. Als er 323 v. Chr. starb, reichte sein Reich von Griechenland bis an den Indus.
+
+  Bald nach seinem Tod zerfiel es, aber griechische Sprache und Kultur blieben in der Region noch jahrhundertelang wichtig.

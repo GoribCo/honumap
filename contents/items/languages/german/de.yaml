@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Deutsch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 133 Millionen
+description: |
+  Deutsch wird in Deutschland, Österreich und großen Teilen der Schweiz gesprochen, und in kleineren Gebieten der Nachbarländer. Nomen werden immer großgeschrieben.

@@ -19,6 +19,7 @@ contents/items/animals/lion/
   en.yaml     name, description, notes in English
   bn.yaml     the same texts in Bangla
   hi.yaml     … in Hindi
+  de.yaml     … in German
 ```
 
 A language file has the same lines as `en.yaml`, and starts with a version:
@@ -106,7 +107,7 @@ shape:
 2. Copy each `en.yaml` to `ta.yaml` and translate it, a few at a time; keep its `version:`. `npm run check` says how many files are still missing.
 3. A new script (Tamil, Thai …) also needs fonts: in `src/components/Document.tsx`, `globals.css` and `src/lib/mapImage.ts`, which now have Latin, Bangla and Devanagari letters. Right-to-left languages also need the layout mirrored.
 
-A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is लंगूर, because हनुमान there means only the god.
+A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is लंगूर, because हनुमान there means only the god. In German the gray langur is called Hulman, not by its other German name with Hanuman in it.
 
 ## What people can do
 
@@ -133,7 +134,7 @@ People can install the site from their browser; it then opens full screen with i
 
 ## How far it grows
 
-With 188 items in three languages the site is about 145 MB, so roughly 0.7 MB for each item. GitHub Pages allows 1 GB: plan another host before about 1,300 items. The list was tested with 1,112 items and stays quick.
+With 188 items in four languages the site is about 176 MB, so roughly 0.95 MB for each item, and each further language adds about 30 MB. GitHub Pages allows 1 GB: plan another host before about 1,000 items. The list was tested with 1,112 items and stays quick.
 
 ## Ads
 

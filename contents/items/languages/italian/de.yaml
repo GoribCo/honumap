@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Italienisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 66 Millionen
+description: |
+  Italienisch wird in Italien und im Süden der Schweiz gesprochen. Die Schriftsprache ist aus dem Toskanischen von Florenz hervorgegangen, der Sprache des Dichters Dante.

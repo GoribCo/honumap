@@ -1,0 +1,10 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Vietnamesisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 97 Millionen
+description: |
+  Vietnamesisch wird in Vietnam gesprochen. Der Ton einer Silbe verändert ihre Bedeutung, und die Zeichen über und unter den Buchstaben zeigen den Ton.
+
+  Der Atlas hat eine Lücke an der Zentralküste, wo die meisten Menschen zu Hause ebenfalls Vietnamesisch sprechen.
+sound_means: Landkarte

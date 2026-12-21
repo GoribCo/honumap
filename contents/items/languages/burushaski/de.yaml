@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Burushaski
+facts:
+  - label: Sprecher
+    value: etwa 100.000
+description: |
+  In den Hochtälern von Hunza, Nagar und Yasin im Norden Pakistans sprechen die Menschen eine Sprache ohne bekannte Verwandte. Woher sie kommt, ist bis heute ein Rätsel.
+
+  Sie hat vier Arten von Nomen: für Männer, für Frauen, für Tiere und zählbare Dinge, und für Dinge, die man nicht zählen kann.

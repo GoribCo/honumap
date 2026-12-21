@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Cherokee
+facts:
+  - label: Sprecher
+    value: etwa 2.000, die damit aufgewachsen sind
+description: |
+  Um 1820 erfand ein Cherokee namens Sequoyah, der selbst keine Sprache lesen konnte, eine Schrift mit 85 Zeichen. Innerhalb weniger Jahre konnten die meisten seines Volkes lesen und schreiben.
+
+  1838 vertrieben die Vereinigten Staaten die meisten Cherokee aus ihrer Heimat im Südosten nach Oklahoma. Tausende starben auf diesem Pfad der Tränen. Heute betreibt die Cherokee Nation Schulen in der Sprache.

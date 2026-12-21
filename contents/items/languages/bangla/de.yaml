@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Bangla
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 274 Millionen
+description: |
+  Bangla, auch Bengalisch genannt, wird vor allem in Bangladesch und im Osten Indiens gesprochen: in Westbengalen, Tripura und im Barak-Tal von Assam.
+
+  Die Karte schließt die Gebiete von Chittagonisch und Sylheti ein. Viele halten sie für Dialekte des Bangla, während viele Sprachwissenschaftler sie als eigene Sprachen beschreiben.

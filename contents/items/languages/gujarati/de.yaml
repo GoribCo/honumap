@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Gujarati
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 62 Millionen
+description: |
+  Gujarati ist die Sprache von Gujarat im Westen Indiens. Es war die Muttersprache von Mahatma Gandhi.

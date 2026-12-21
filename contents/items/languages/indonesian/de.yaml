@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Indonesisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 255 Millionen
+description: |
+  Indonesisch ist die gemeinsame Sprache Indonesiens. Es hat sich aus dem Malaiischen entwickelt.
+
+  Die meisten Menschen lernen es als Zweitsprache neben einer von Hunderten einheimischen Sprachen, etwa Javanisch oder Sundanesisch. Deshalb hat das ganze Land die hellere Farbe.

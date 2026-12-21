@@ -1,0 +1,20 @@
+version: 1 # the version of en.yaml that this translation follows
+title: Über HonuMap
+description: Was HonuMap zeigt, wie genau die Karte ist und warum sie so heißt.
+sections:
+  - text: |
+      HonuMap zeigt auf einer Weltkarte, wo welche Sprachen gesprochen werden, wo Völker leben und wo Tiere, Vögel, Fische und Bäume vorkommen. Sie zeigt auch, wie weit alte Reiche reichten und welche Wege Vögel, Wale und Menschen gezogen sind. Wähle bis zu fünf Dinge aus und vergleiche sie. Ländergrenzen spielen keine Rolle: Ein Gebiet reicht so weit wie die Sprache oder das Tier.
+
+      Jede Karte hat einen eigenen Link. Tippe auf Teilen und schick ihn jemandem, dann sieht er genau das, was du siehst.
+  - heading: Warum „HonuMap“?
+    text: |
+      „Honuman“ ist das bengalische Wort für den Langur, einen klug aussehenden Affen mit schwarzem Gesicht und langem Schwanz. Ein Honuman setzte sich hin, um die ganze Welt zu kartieren, und merkte, dass sie voller Wissen steckt. Dieser Honuman hat die Seite gemacht.
+  - heading: Wie genau ist die Karte?
+    text: |
+      Die Gebiete sind ungefähr. Sprachen und Völker mischen sich, und niemand kann eine genaue Linie um sie ziehen. An vielen Orten gibt es mehrere Sprachen, auch wo die Karte nur eine zeigt.
+
+      Bei Tieren, Vögeln, Fischen und Bäumen zeigt die Karte, wo jemand eines gesehen und erfasst hat. Ein leerer Ort kann bedeuten, dass es dort nicht vorkommt, oder dass es niemand gemeldet hat.
+
+      Die Grenzen alter Reiche sind eine Fassung von vielen. Die Linien der Wanderungen zeigen die Richtung und den groben Weg, nicht den genauen Pfad.
+
+      Grenzen und Namen der Grundkarte stammen von OpenStreetMap. HonuMap ergreift in Grenzstreitigkeiten keine Partei.

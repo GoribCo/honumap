@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Marathi
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 99 Millionen
+description: |
+  Marathi ist die Sprache von Maharashtra im Westen Indiens, dem Bundesstaat von Mumbai und Pune. Es wird in Devanagari geschrieben, der Schrift, die auch für Hindi verwendet wird.

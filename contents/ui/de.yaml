@@ -1,0 +1,172 @@
+# Every text of the interface in one language. A key missing here is shown in the first language.
+version: 1 # the version of en.yaml that this translation follows
+nav.menu: Menü
+nav.close: Schließen
+nav.main: Hauptseiten
+nav.map: Karte
+nav.browse: Übersicht
+nav.about: Über uns
+nav.sources: Quellen
+nav.privacy: Datenschutz
+nav.skip: Zum Inhalt springen
+
+install.button: App installieren
+install.ios: Tippe in Safari auf Teilen (vielleicht hinter der Taste •••) und dann auf „Zum Home-Bildschirm“.
+
+offline.title: Der Honuman hat hier kein Internet.
+offline.text: Diese Seite ist noch nicht auf deinem Gerät gespeichert. Öffne sie wieder, wenn du online bist.
+
+settings.language: Sprache der Seite
+settings.theme: Farben
+
+theme.system: Gerät
+theme.light: Hell
+theme.dark: Dunkel
+
+settings.view: Kartenansicht
+
+view.flat: Flach
+view.globe: Globus
+
+pick.type: Art
+pick.group: Gruppe
+pick.all: Alles
+pick.allOf: "Alle: {name}"
+pick.search: "Suche: Bangla, Tiger, Hilsa"
+pick.searchIn: In {name} suchen
+pick.more: "{n} weitere zeigen"
+pick.clear: Suche löschen
+pick.none: Der Honuman hat überall gesucht. Nichts gefunden.
+pick.noneHint: Versuch ein anderes Wort oder wähle Alles.
+
+map.label: Weltkarte
+map.loading: Der Honuman sucht danach …
+map.failed: "{name} konnte nicht geladen werden. Prüfe deine Verbindung und wähle es noch einmal."
+map.noWebgl: Dieser Browser kann die Karte nicht zeichnen. In der Liste kannst du trotzdem alles nachlesen.
+map.shown: Auf der Karte
+map.empty: Wähle oben etwas aus, oder tippe auf die Karte, um zu sehen, was dort ist.
+map.remove: "{name} entfernen"
+map.full: Die Karte zeigt höchstens {n} Dinge. Entferne zuerst eins.
+map.zoomIn: Vergrößern
+map.zoomOut: Verkleinern
+map.surprise: Überrasch mich
+map.noPlace: Dein Browser hat deinen Ort nicht verraten. Tippe stattdessen auf die Karte.
+map.locate: Meinen Ort zeigen
+
+here.title: Was ist hier?
+here.none: Der Honuman hat für diesen Ort noch nichts. Versuch einen Ort an Land in der Nähe.
+here.failed: Die Liste konnte nicht geladen werden. Prüfe deine Verbindung und tippe noch einmal.
+here.official: Amtssprache
+here.note: Nur was es auf dieser Seite gibt, im Umkreis von etwa 30 km. Tippe auf etwas, um sein ganzes Gebiet zu sehen.
+here.north: N
+here.south: S
+here.east: O
+here.west: W
+
+share.button: Teilen
+share.link: Link teilen
+share.picture: Als Bild speichern
+share.pictureFailed: Das Bild konnte nicht erstellt werden. Mach stattdessen ein Bildschirmfoto.
+share.credits: "Karte: {site}. Quellen und Lizenzen: {url}"
+share.embed: Auf deiner Website zeigen
+share.embedHow: Kopiere diesen Code in deine Seite. Die Karte zeigt, was du jetzt siehst, und verlinkt auf diese Seite.
+share.copyCode: Code kopieren
+share.codeCopied: Code kopiert
+share.openMap: In {site} öffnen
+share.copied: Link kopiert
+share.failed: Kopiere die Adresse oben aus dem Browser.
+
+game.title: Errate die Karte
+game.short: Spielen
+game.intro: Eine Karte, vier Namen, einer stimmt. Jeden Tag fünf neue Fragen, für alle dieselben.
+game.playToday: Das Spiel von heute spielen
+game.today: Dein Ergebnis heute
+game.tomorrow: Morgen gibt es ein neues Spiel. Bis dahin kannst du üben, so lange du willst.
+game.practice: Üben
+game.round: Frage {n} von {all}
+game.question: Was zeigt diese Karte?
+game.picture: Karte mit dem markierten Gebiet
+game.next: Nächste Frage
+game.result: Mein Ergebnis zeigen
+game.right0: "Richtig: {name}. Der Honuman ist beeindruckt."
+game.right1: Ja, {name}! Du bekommst eine Banane.
+game.right2: "{name}, genau. Hast du vorher auf die Karte geschaut?"
+game.wrong0: Es ist {name}. Der Honuman hat auch falsch geraten.
+game.wrong1: Nein, {name}. Diesmal keine Banane.
+game.wrong2: Es war {name}. Keiner hat es gesehen, nur der Honuman.
+game.score: "{n} von {all}"
+game.all: Alles richtig! Der Honuman überlässt dir seinen Job.
+game.good: Gut! Du kennst dich in der Welt aus.
+game.poor: Die Welt ist groß. Auch der Honuman verläuft sich.
+game.share: Ergebnis teilen
+game.copied: Kopiert. Füge es ein, wo du willst.
+
+favourite.button: Merken
+favourite.list: Deine Lieblinge
+
+tour.title: Rundgänge
+tour.intro: Lehn dich zurück. Die Karte bewegt sich von selbst und erzählt an jedem Halt eine kurze Geschichte.
+tour.stops: "{n} Halte"
+tour.next: Weiter
+tour.back: Zurück
+tour.close: Rundgang verlassen
+tour.others: Weitere Rundgänge
+
+time.year: Jahr
+time.run: Die Zeit laufen lassen
+time.stop: Anhalten
+time.ce: "{year}"
+time.bce: "{year} v. Chr."
+
+risk.filter: Gefährdet
+risk.endangered: Stark gefährdet
+risk.threatened: Gefährdet
+risk.language.threatened: "Gefährdet: Nicht mehr jedes Kind lernt sie"
+risk.language.shifting: "Stark gefährdet: Die meisten Familien wechseln zu einer anderen Sprache"
+risk.language.nearly_extinct: "Fast verschwunden: Nur noch wenige alte Menschen sprechen sie"
+risk.note: "Die Markierung „gefährdet“ folgt der Liste des US-Artenschutzgesetzes (Endangered Species Act), weil andere Listen auf einer Seite mit Werbung nicht verwendet werden dürfen. Diese Liste hat Lücken: Auch ein Tier ohne Markierung kann gefährdet sein."
+risk.noteLanguage: Wie gefährdet die Sprache ist, stammt von Glottolog. Die Fachleute sind sich nicht bei jeder Sprache einig.
+
+sound.play: Abspielen
+sound.hello: Hallo
+sound.voice: Stimme
+sound.failed: Die Aufnahme konnte nicht geladen werden.
+
+item.more: Mehr lesen
+item.open: Auf der Karte öffnen
+item.zoom: Zum Gebiet
+item.legend: Was die Farben bedeuten
+item.photo: Foto
+item.places: Orte
+item.sources: Quellen
+item.studies: Zur Studie
+item.license: Lizenz
+item.about: Bitte beachten
+item.mapOf: "Karte: {name}"
+item.where: "{name}: Wo auf der Welt?"
+item.others: "Mehr: {name}"
+
+panel.fold: Weniger zeigen
+panel.unfold: Mehr zeigen
+
+# What a part of a shape means. The name after "tier." is the `tier:` in an item.
+tier.native: Hauptsprache im Alltag
+tier.official: Amtssprache (ganzes Land)
+tier.language-area: Gebiet ihrer Sprache
+tier.majority: Mehr als die Hälfte der Menschen
+tier.historical: Gebiet in diesem Jahr
+tier.sightings: Hier gesehen und erfasst
+tier.journey: Ungefähre Richtung der Wanderung
+tier.area: Gebiet
+
+# What a reader must know about such a map. Shown on the page of an item that has no `note:` of its own.
+tierNote.language-area: Es gibt keine offene Karte dieses Volkes, die eine Seite mit Werbung verwenden darf. Die Karte zeigt stattdessen das Gebiet seiner Sprache. Das ist ähnlich, aber nicht dasselbe.
+tierNote.majority: Markiert sind ganze Länder und Bundesstaaten, nach Volkszählungen oder Schätzungen. Darin leben viele Menschen anderer Religionen oder ohne Religion, und viele Anhänger dieser Religion leben außerhalb.
+tierNote.sightings: Die Karte markiert Orte, an denen jemand es seit 1980 gesehen und erfasst hat. An einem leeren Ort kann es auch leben, aber niemand hat eine Beobachtung geteilt. Einige Beobachtungen können falsch sein.
+tierNote.journey: Diese Linien haben wir für HonuMap nach den unten genannten Studien gezeichnet. Sie zeigen die ungefähre Richtung, nicht den genauen Weg. Echte Wanderungen ändern sich von Jahr zu Jahr und von Tier zu Tier.
+tierNote.historical: Alte Grenzen sind nie sicher. Oft hatten Staaten gar keine genaue Grenze, und die Fachleute sind sich uneinig. Die Karte zeigt eine vereinfachte Fassung, in Schritten von einigen Jahren.
+
+ad.label: Anzeige
+
+notFound.title: Der Honuman hat überall gesucht. Diese Seite gibt es hier nicht.
+notFound.text: Vielleicht hat die Adresse einen Tippfehler, oder die Seite ist umgezogen.

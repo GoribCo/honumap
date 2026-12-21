@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Thai
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 71 Millionen
+description: |
+  Thai ist die Amtssprache Thailands. Die Karte markiert Zentralthailand als sein Kerngebiet; im Norden, Nordosten und Süden sprechen viele Menschen zu Hause verwandte Sprachen.

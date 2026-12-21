@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Persisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 82 Millionen
+description: |
+  Persisch oder Farsi ist die Hauptsprache Irans. Dari in Afghanistan und Tadschikisch in Tadschikistan sind enge Verwandte und nicht auf dieser Karte.
+
+  Jahrhundertelang war Persisch auch in Indien die Sprache der Höfe, und Bangla hat viele Wörter daraus.

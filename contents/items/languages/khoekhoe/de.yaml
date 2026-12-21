@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Khoekhoe (Nama)
+facts:
+  - label: Sprecher
+    value: mehr als 200.000
+description: |
+  Khoekhoe ist die größte der Klicksprachen des südlichen Afrika. Die Nama, die Damara und die Haiǁom sprechen es in Namibia, wo es Schulunterricht und Radiosendungen darin gibt.
+
+  Die Zeichen ǀ ǁ ǃ ǂ stehen für vier verschiedene Klicklaute.

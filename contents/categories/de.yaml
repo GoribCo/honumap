@@ -1,0 +1,60 @@
+version: 1 # the version of en.yaml that this translation follows
+languages:
+  name: Sprachen
+  groups: # der Teil der Welt, aus dem die Sprache kommt
+    south-asia: Südasien
+    east-asia: Ost- und Südostasien
+    west-asia: West- und Zentralasien
+    europe: Europa
+    africa: Afrika
+    americas: Amerika und der Pazifik
+peoples:
+  name: Völker
+  groups:
+    south-asia: Südasien
+    east-asia: Ost- und Südostasien
+    west-asia: West- und Zentralasien
+    europe: Europa
+    africa: Afrika
+    americas: Amerika und die Arktis
+religions:
+  name: Religionen
+history:
+  name: Geschichte
+  groups:
+    south-asia: Südasien
+    east-asia: Ost- und Südostasien
+    west: Europa und Westasien
+    africa-americas: Afrika und Amerika
+animals:
+  name: Tiere
+  groups:
+    cats: Großkatzen
+    monkeys: Affen und Menschenaffen
+    large: Pflanzenfresser
+    bears: Bären
+    water: In Flüssen und Meeren
+    reptiles: Schlangen und Krokodile
+birds:
+  name: Vögel
+  groups:
+    land: Städte, Felder und Wälder
+    water: Wasservögel
+    prey: Adler, Eulen und Geier
+    flightless: Vögel, die nicht fliegen
+fish:
+  name: Fische
+  groups:
+    rivers: Flüsse
+    both: Zwischen Fluss und Meer
+    sea: Meer
+trees:
+  name: Bäume
+  groups:
+    warm: Warme Länder
+    cool: Kühle Länder
+journeys:
+  name: Wanderungen
+  groups:
+    nature: Tiere unterwegs
+    people: Menschen unterwegs

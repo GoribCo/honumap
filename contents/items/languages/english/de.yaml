@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Englisch
+facts:
+  - label: Sprecher (Erst- und Zweitsprache)
+    value: etwa 1,5 Milliarden
+description: |
+  Englisch begann in England und verbreitete sich mit dem Britischen Weltreich. Heute haben die meisten Menschen, die es sprechen, es als Zweitsprache gelernt.
+
+  Das dunklere Gebiet ist dort, wo Englisch die Hauptsprache im Alltag ist. Das hellere zeigt Länder, in denen es Amtssprache ist, obwohl die meisten Menschen dort zu Hause etwas anderes sprechen.

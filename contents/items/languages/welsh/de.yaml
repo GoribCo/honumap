@@ -1,0 +1,10 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Walisisch
+facts:
+  - label: Sprecher
+    value: etwa 540.000 in Wales
+description: |
+  Walisisch ist in Britannien älter als Englisch. Im Norden und Westen von Wales sprechen die Menschen es zu Hause, im Laden und im Pub.
+
+  Früher bestraften Schulen Kinder, die es sprachen. Heute gibt es walisische Schulen, walisisches Fernsehen und einen Plan der Regierung, eine Million Sprecher zu erreichen.
+sound_means: das Land um den Snowdon, den höchsten Berg von Wales

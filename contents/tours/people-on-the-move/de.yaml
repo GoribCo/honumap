@@ -1,0 +1,14 @@
+version: 1 # the version of en.yaml that this translation follows
+name: Menschen unterwegs
+intro: Niemand hat schon immer dort gelebt, wo er heute lebt. Fünf Wanderungen, die die Welt von heute geformt haben.
+steps:
+  - title: Wir alle kommen aus Afrika
+    text: Unsere gemeinsamen Vorfahren lebten in Afrika. Vor einigen Zehntausend Jahren zogen einige von ihnen fort, und ihre Nachkommen erreichten das ferne Ende Südamerikas.
+  - title: Seefahrer des Pazifiks
+    text: Mit Kanus, Sternen und Vögeln als Wegweisern besiedelten Menschen aus Taiwan Inseln über den halben Globus, von Madagaskar bis zur Osterinsel.
+  - title: Bauern Afrikas
+    text: Bauern aus Westafrika trugen ihre Sprachen über den halben Kontinent. Swahili und Zulu liegen auf der Karte weit auseinander, aber sie sind verwandt.
+  - title: Eine Sprache, die sich erinnert
+    text: Die Roma verließen Indien vor etwa 1.500 Jahren. Sie hatten keine geschriebene Geschichte, aber die Wörter, die sie unterwegs gesammelt haben, zeigen, wo sie gewesen sind.
+  - title: Schiffe aus Kalkutta
+    text: Nicht jede Reise war freiwillig. Schiffe brachten mehr als eine Million Inder auf Zuckerplantagen auf anderen Kontinenten. Viele kamen nie zurück und bauten sich stattdessen ein neues Zuhause.

@@ -1,0 +1,9 @@
+version: 1 # the version of en.yaml that this translation follows
+name: "Buckelwal: von der Antarktis nach Mittelamerika"
+facts:
+  - label: Längster Weg in der Studie
+    value: etwa 8.300 km, eine Richtung
+description: |
+  Im Südsommer fressen diese Wale Krill im kalten Meer vor der Antarktis. Dann schwimmen sie an Südamerika entlang, überqueren den Äquator und bekommen ihre Kälber im warmen Wasser vor Costa Rica und Panama.
+
+  Nach einigen Monaten schwimmen sie mit den Kälbern zurück.
