@@ -1,0 +1,6 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Koala
+description: |
+  Koalas live in the eucalyptus forests of eastern Australia. They eat almost nothing but eucalyptus leaves and sleep most of the day.
+
+  People also brought them to places such as Kangaroo Island; those are on the map too.

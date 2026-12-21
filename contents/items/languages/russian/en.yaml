@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Russian
+facts:
+  - label: Speakers (first and second language)
+    value: about 210 million
+description: |
+  Russian is spoken across Russia and by many people in neighbouring countries that were part of the Soviet Union.
+
+  Large parts of Siberia have very few inhabitants, and many other languages are spoken there too.

@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: जापानी
+facts:
+  - label: बोलने वाले (पहली और दूसरी भाषा)
+    value: लगभग 12.6 करोड़
+description: |
+  जापानी जापान में बोली जाती है। इसे चीनी अक्षरों के साथ अपनी दो लिपियों, हिरागाना और काताकाना, में लिखा जाता है।

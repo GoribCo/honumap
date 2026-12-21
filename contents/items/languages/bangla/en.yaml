@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Bangla
+facts:
+  - label: Speakers (first and second language)
+    value: about 274 million
+description: |
+  Bangla, also called Bengali, is spoken mainly in Bangladesh and in eastern India: West Bengal, Tripura and the Barak Valley of Assam.
+
+  The map includes the areas of Chittagonian and Sylheti. Many people count them as dialects of Bangla, while many linguists describe them as separate languages.

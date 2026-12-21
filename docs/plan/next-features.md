@@ -41,7 +41,7 @@ A second mode on the Play page: a name appears, such as "Snow leopard", and the 
 
 A small link on every item page: "Something wrong? Tell us".
 
-- **How:** a link that opens an email (or a GitHub issue) with the item name and address already filled in. The address is set in `content/site.yaml`; without one, the link is hidden.
+- **How:** a link that opens an email (or a GitHub issue) with the item name and address already filled in. The address is set in `contents/site.yaml`; without one, the link is hidden.
 - **Nothing is stored** and no form is sent by the site itself, so the Privacy page only needs one line.
 - **Done when:** the link opens a filled-in message from every item page in all languages.
 
@@ -132,7 +132,7 @@ A print view of any map: the map, a short text and three questions, on one A4 pa
 
 ## Rules for every feature
 
-- **Licenses:** only data that allows commercial use, named in `content/sources.yaml`. Not the IUCN Red List, GeoEPR or xeno-canto.
+- **Licenses:** only data that allows commercial use, named in `contents/sources.yaml`. Not the IUCN Red List, GeoEPR or xeno-canto.
 - **All site languages:** every new text in English, Bangla and Hindi. A native reader checks the Hindi.
 - **Privacy:** anything new stored in the browser or sent to another service goes on the Privacy page in every language.
 - **Checks:** a rule in `scripts/check-content.mjs` for each new mistake an editor could make.

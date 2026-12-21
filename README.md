@@ -1,11 +1,11 @@
 # HonuMap
 
-One world map that shows where languages are spoken, where peoples live, and where animals, birds, fish and trees are found, how far old empires reached and which way animals and people travelled. Static Next.js site: no server and no database. Everything you edit is in `content/` (YAML).
+One world map that shows where languages are spoken, where peoples live, and where animals, birds, fish and trees are found, how far old empires reached and which way animals and people travelled. Static Next.js site: no server and no database. Everything you edit is in `contents/` (YAML).
 
 ```bash
 npm install
 npm run dev      # http://localhost:3015
-npm run check    # looks for mistakes in content/
+npm run check    # looks for mistakes in contents/
 npm run build    # the finished site, in out/
 ```
 
@@ -14,40 +14,49 @@ npm run build    # the finished site, in out/
 Each part of the content is a folder with one file per language, so a new language only adds files:
 
 ```
-content/items/animals/lion/
+contents/items/animals/lion/
   data.yaml   the same in every language: shape, group, at_risk, links
   en.yaml     name, description, notes in English
   bn.yaml     the same texts in Bangla
   hi.yaml     … in Hindi
 ```
 
-A language file has the same lines as `en.yaml`. A text, or a whole file, that is missing shows in the first language, and `npm run check` lists it. Lists such as `facts:`, `places:` and the `steps:` of a tour go by position: the third step in `hi.yaml` is the third step in `data.yaml`. A line is either a text (in the language files) or the same everywhere (in `data.yaml`), never both.
+A language file has the same lines as `en.yaml`, and starts with a version:
+
+```yaml
+version: 2   # in en.yaml: raise it when the meaning of a text here changes
+version: 1   # in hi.yaml: the version of en.yaml this translation follows
+```
+
+When `en.yaml` is at version 2 and `hi.yaml` still says 1, `npm run check` names `hi.yaml` as out of date. Update the translation, then set its version to 2. For a typo fix in English that changes nothing for the translations, leave the version as it is.
+
+ A text, or a whole file, that is missing shows in the first language, and `npm run check` lists it. Lists such as `facts:`, `places:` and the `steps:` of a tour go by position: the third step in `hi.yaml` is the third step in `data.yaml`. A line is either a text (in the language files) or the same everywhere (in `data.yaml`), never both.
 
 | Folder or file | What it is |
 |---|---|
-| `content/items/{category}/{id}/` | One thing on the map. The folder name is its address: `bangla/` → `/en/languages/bangla/` and `?show=bangla` |
-| `content/categories/` | The types in the top bar (Languages, Animals …) and their groups (Big cats …) |
-| `content/site/` | Name, tagline, site languages, what the map shows first |
-| `content/ui/` | Every button and label |
-| `content/pages/{id}/` | About, Sources, Privacy |
-| `content/tours/{id}/` | A guided tour: steps with a text, what to show and where to look |
-| `content/ads/` | Your own ads and their pictures |
-| `content/sources.yaml` | Where the shapes come from, with licenses |
-| `content/photos.yaml` | The photo of each animal, bird, fish and tree, written by `npm run photos` |
-| `content/sounds.yaml` | A spoken word for each language, completed by `npm run sounds` |
+| `contents/items/{category}/{id}/` | One thing on the map. The folder name is its address: `bangla/` → `/en/languages/bangla/` and `?show=bangla` |
+| `contents/categories/` | The types in the top bar (Languages, Animals …) and their groups (Big cats …) |
+| `contents/site/` | Name, tagline, site languages, what the map shows first |
+| `contents/ui/` | Every button and label |
+| `contents/pages/{id}/` | About, Sources, Privacy |
+| `contents/tours/{id}/` | A guided tour: steps with a text, what to show and where to look |
+| `contents/ads/` | Your own ads and their pictures |
+| `contents/sources.yaml` | Where the shapes come from, with licenses |
+| `contents/photos.yaml` | The photo of each animal, bird, fish and tree, written by `npm run photos` |
+| `contents/sounds.yaml` | A spoken word for each language, completed by `npm run sounds` |
 
 ### Add an item
 
-1. Copy a folder that is like it, for example `content/items/animals/baboons/`, and change the texts.
+1. Copy a folder that is like it, for example `contents/items/animals/baboons/`, and change the texts.
 2. `npm run shapes` makes its map shape in `public/shapes/`.
 3. Animals, birds, fish and trees: `npm run photos` fetches a photo.
 4. `npm run dev` to look at it, then commit all files. The menu, the search, the pages and the sitemap follow by themselves.
 
 `draft: true` in an item shows it in `npm run dev` only. An item without a shape is left out there, and `npm run check` names it.
 
-Groups (Big cats, Europe …) are in `content/categories/en.yaml` and the other language files; `cover:` is in its `data.yaml`. It is the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
+Groups (Big cats, Europe …) are in `contents/categories/en.yaml` and the other language files; `cover:` is in its `data.yaml`. It is the item whose map stands for the type on the page "All items". When a type has groups, each of its items needs a `group:`.
 
-The `tierNote.…` texts in `content/ui/` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
+The `tierNote.…` texts in `contents/ui/` explain the limits of each kind of map on the item page. A `note:` in an item replaces them.
 
 `at_risk:` puts the red mark on an item and in the filter "At risk". For languages it follows [Glottolog](https://glottolog.org/langdoc/status) (`threatened`, `shifting`, `nearly_extinct`), for animals the [US Endangered Species Act](https://ecos.fws.gov/ecp/) (`threatened`, `endangered`). The IUCN Red List may not be used on a site with ads.
 
@@ -55,12 +64,12 @@ The `tierNote.…` texts in `content/ui/` explain the limits of each kind of map
 
 Both come from Wikimedia Commons, only with licenses that allow commercial use, and always with the name of the maker. The scripts are slow on purpose: Wikimedia limits how fast one may ask.
 
-- `npm run photos` takes the standard picture of the species. For another one, change `file:` in `content/photos.yaml` and run `npm run photos -- {id}`. Look at each new photo.
-- For a recording, write `file:` and `says:` in `content/sounds.yaml`, then `npm run sounds`. If the word is not a greeting, write what it means as `sound_means:` in the language files of the item.
+- `npm run photos` takes the standard picture of the species. For another one, change `file:` in `contents/photos.yaml` and run `npm run photos -- {id}`. Look at each new photo.
+- For a recording, write `file:` and `says:` in `contents/sounds.yaml`, then `npm run sounds`. If the word is not a greeting, write what it means as `sound_means:` in the language files of the item.
 
 ### Shapes
 
-`shape:` is a list of parts. Each has a `tier` (what it means: the `tier.…` texts in `content/ui/`) and one source:
+`shape:` is a list of parts. Each has a `tier` (what it means: the `tier.…` texts in `contents/ui/`) and one source:
 
 ```yaml
 shape:
@@ -73,7 +82,7 @@ shape:
   - tier: majority
     regions: [NP, IN-WB]        # countries and states by ISO code
   - tier: area
-    file: my-area.geojson       # your own drawing, in content/shapes/ (draw it on geojson.io)
+    file: my-area.geojson       # your own drawing, in contents/shapes/ (draw it on geojson.io)
   - tier: historical
     url: https://…/rome.geojson
     source: awmc                # a key of sources.yaml
@@ -93,8 +102,8 @@ shape:
 
 ### Add a site language
 
-1. Add it to `languages:` in `content/site/data.yaml`, for example `ta: தமிழ்`. The site has its pages at once, in the first language.
-2. Copy each `en.yaml` to `ta.yaml` and translate it, a few at a time. `npm run check` says how many files are still missing.
+1. Add it to `languages:` in `contents/site/data.yaml`, for example `ta: தமிழ்`. The site has its pages at once, in the first language.
+2. Copy each `en.yaml` to `ta.yaml` and translate it, a few at a time; keep its `version:`. `npm run check` says how many files are still missing.
 3. A new script (Tamil, Thai …) also needs fonts: in `src/components/Document.tsx`, `globals.css` and `src/lib/mapImage.ts`, which now have Latin, Bangla and Devanagari letters. Right-to-left languages also need the layout mirrored.
 
 A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is लंगूर, because हनुमान there means only the god.
@@ -109,7 +118,7 @@ A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is
 
 ## Publish on GitHub Pages
 
-Push to `main` on GitHub, then choose **Settings → Pages → Source: GitHub Actions**. `.github/workflows/deploy.yml` checks, builds and publishes on every push. A mistake in `content/` stops it, and the old version stays online.
+Push to `main` on GitHub, then choose **Settings → Pages → Source: GitHub Actions**. `.github/workflows/deploy.yml` checks, builds and publishes on every push. A mistake in `contents/` stops it, and the old version stays online.
 
 Own domain: set it in **Settings → Pages → Custom domain** and run the workflow again. All addresses follow.
 
@@ -128,7 +137,7 @@ With 188 items in three languages the site is about 145 MB, so roughly 0.7 MB fo
 
 ## Ads
 
-**Your own:** put the picture in `content/ads/`, the link and dates in `content/ads/data.yaml` and the texts in `en.yaml`, `bn.yaml` …. They appear in the panel on the map and on item pages, and take turns by day.
+**Your own:** put the picture in `contents/ads/`, the link and dates in `contents/ads/data.yaml` and the texts in `en.yaml`, `bn.yaml` …. They appear in the panel on the map and on item pages, and take turns by day.
 
 **Google AdSense** (on text pages only, never over the map; needs your own domain):
 

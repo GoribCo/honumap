@@ -1,0 +1,10 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Irish
+facts:
+  - label: Speakers
+    value: about 72,000 use it every day outside school
+description: |
+  Every child in Ireland learns Irish at school, and it stands first on every road sign. But only some areas, mostly on the west coast, use it in daily life. They are called the Gaeltacht.
+
+  English rule and the great famine of the 1840s pushed the language back. Today there are Irish radio, films and city schools again.
+sound_means: the city of Galway

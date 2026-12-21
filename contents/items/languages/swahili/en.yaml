@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Swahili
+facts:
+  - label: Speakers (first and second language)
+    value: about 95 million
+description: |
+  Swahili comes from the coast and islands of East Africa. Today many millions of people there use it as a second language, and it is official in several countries.
+
+  Trade across the Indian Ocean brought many Arabic words into it.

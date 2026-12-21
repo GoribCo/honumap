@@ -1,4 +1,4 @@
-// Makes public/shapes/{id}.geojson from the `shape:` part of each item in content/items/ (its data.yaml).
+// Makes public/shapes/{id}.geojson from the `shape:` part of each item in contents/items/ (its data.yaml).
 //   npm run shapes                  only the items that have no shape yet
 //   npm run shapes -- bangla tiger  these items again
 //   npm run shapes -- --all         every item again
@@ -200,7 +200,7 @@ async function build(item) {
 const args = process.argv.slice(2)
 const items = itemFiles()
 const unknown = args.filter(a => a !== '--all' && !items.some(i => i.id === a))
-if (unknown.length) { console.error(`No item named ${unknown.join(', ')} in content/items/`); process.exit(1) }
+if (unknown.length) { console.error(`No item named ${unknown.join(', ')} in contents/items/`); process.exit(1) }
 const todo = items.filter(i => args.includes('--all') || (args.length ? args.includes(i.id) : !fs.existsSync(path.join(shapesDir, `${i.id}.geojson`))))
 if (!todo.length) console.log('Every item has its shape. To make one again: npm run shapes -- {id}')
 let failed = 0

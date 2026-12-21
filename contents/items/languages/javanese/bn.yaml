@@ -1,0 +1,8 @@
+version: 1 # the version of en.yaml that this translation follows
+name: জাভানি
+facts:
+  - label: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা)
+    value: প্রায় ৬ কোটি ৯০ লাখ
+description: |
+  জাভানি ইন্দোনেশিয়ার মধ্য ও পূর্ব জাভার মানুষের ঘরের ভাষা। কাকে কতটা সম্মান দেখানো হচ্ছে, তার ওপর শব্দ বদলে যায়।
+sound_means: সুপ্রভাত

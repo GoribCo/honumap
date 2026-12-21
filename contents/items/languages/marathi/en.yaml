@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Marathi
+facts:
+  - label: Speakers (first and second language)
+    value: about 99 million
+description: |
+  Marathi is the language of Maharashtra in western India, the state of Mumbai and Pune. It is written in Devanagari, the script also used for Hindi.

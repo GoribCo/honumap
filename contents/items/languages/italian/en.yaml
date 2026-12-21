@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Italian
+facts:
+  - label: Speakers (first and second language)
+    value: about 66 million
+description: |
+  Italian is spoken in Italy and in the south of Switzerland. The written language grew out of the Tuscan of Florence, the language of the poet Dante.

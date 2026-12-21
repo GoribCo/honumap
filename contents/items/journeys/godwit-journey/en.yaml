@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: "Bar-tailed godwit: across the Pacific without a stop"
+facts:
+  - label: Longest flight in the study
+    value: about 11,700 km without landing
+description: |
+  In autumn this wading bird flies from Alaska to New Zealand in one go. It does not eat, drink or land on the way.
+
+  In spring it goes back another way and rests on the mudflats of the Yellow Sea, between China and Korea.

@@ -1,8 +1,8 @@
 // Fetches a photo from Wikimedia Commons for each animal, bird, fish and tree into public/photos/ and writes who took it
-// to content/photos.yaml. Only licenses that allow commercial use and changes of size.
+// to contents/photos.yaml. Only licenses that allow commercial use and changes of size.
 //   npm run photos                 only the items that have no photo yet
 //   npm run photos -- lion         this item again
-// To use another photo, write `file: 'Name of the file on Commons.jpg'` for the item in content/photos.yaml and run it for this item.
+// To use another photo, write `file: 'Name of the file on Commons.jpg'` for the item in contents/photos.yaml and run it for this item.
 import fs from 'fs'
 import path from 'path'
 import sharp from 'sharp'

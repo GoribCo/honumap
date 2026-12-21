@@ -1,0 +1,14 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: People on the move
+intro: Nobody has always lived where they live now. Five journeys that made the world of today.
+steps:
+  - title: We all come from Africa
+    text: Our common ancestors lived in Africa. Some tens of thousands of years ago a few of them walked out, and their descendants reached the far end of South America.
+  - title: Sailors of the Pacific
+    text: With canoes, stars and birds as their guides, people from Taiwan settled islands across half of the globe, from Madagascar to Easter Island.
+  - title: Farmers of Africa
+    text: Farmers from West Africa carried their languages across half of the continent. Swahili and Zulu are far apart on the map, but they are relatives.
+  - title: A language that remembers
+    text: The Roma left India about 1,500 years ago. They had no written history, but the words that they collected on the way show where they had been.
+  - title: Ships from Calcutta
+    text: Not every journey was free. Ships took more than a million Indians to sugar plantations on other continents. Many never came back, and built a new home instead.

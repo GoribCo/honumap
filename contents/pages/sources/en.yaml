@@ -1,0 +1,21 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+title: Sources
+description: Where the areas on HonuMap come from, and under which licenses.
+sections:
+  - text: |
+      HonuMap uses open data only. The areas were made simpler, joined and cut, so that they load fast. Each item also names its own sources on its page.
+  - heading: Numbers of speakers
+    text: |
+      The numbers of speakers are rounded figures of Ethnologue (2026), as quoted in the [list of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers).
+  - heading: Religions
+    text: |
+      A country is marked when the lists of [Islam](https://en.wikipedia.org/wiki/Islam_by_country), [Christianity](https://en.wikipedia.org/wiki/Christianity_by_country) or [Buddhism](https://en.wikipedia.org/wiki/Buddhism_by_country) by country give more than 50 percent. The states of India follow the census of 2011. Where the lists disagree, nothing is marked.
+  - heading: History and journeys
+    text: |
+      Most of the old borders come from Cliopatria. For this map they were made simpler and put in steps of some years. The lines of journeys were drawn for HonuMap after published studies, which are named on the page of each journey.
+  - heading: Photos and recordings
+    text: |
+      The photos and the recorded words come from [Wikimedia Commons](https://commons.wikimedia.org), many of the words from its project [Lingua Libre](https://lingualibre.org). The name of the person who made them and the license are next to each one. The photos were made smaller, and some are cut at the edges.
+  - heading: Base map
+    text: |
+      [OpenFreeMap](https://openfreemap.org) with data of [OpenMapTiles](https://openmaptiles.org) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. The map is drawn with [MapLibre](https://maplibre.org).

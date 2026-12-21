@@ -1,0 +1,8 @@
+version: 1 # the version of en.yaml that this translation follows
+name: जावाई
+facts:
+  - label: बोलने वाले (पहली और दूसरी भाषा)
+    value: लगभग 6.9 करोड़
+description: |
+  जावाई इंडोनेशिया में जावा द्वीप के मध्य और पूर्व की घरेलू भाषा है। सामने वाले को कितना आदर देना है, उसी हिसाब से बोलने वाले अलग-अलग शब्द चुनते हैं।
+sound_means: सुप्रभात

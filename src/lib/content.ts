@@ -6,8 +6,8 @@ import type { Bounds, Category, Dict, ItemPage, OwnAd, Page, Photo, Sound, Sourc
 import config from '@/config'
 import { readUnit } from './units.mjs'
 
-// Every loader of content/. Runs at build time only.
-const dir = path.join(process.cwd(), 'content')
+// Every loader of contents/. Runs at build time only.
+const dir = path.join(process.cwd(), 'contents')
 const shapes = path.join(process.cwd(), 'public/shapes')
 /** Drafts (`draft: true`) show up in `npm run dev` only. */
 const drafts = process.env.NODE_ENV !== 'production'
@@ -18,7 +18,7 @@ const load = <T>(file: string): T => {
   if (cache.get(file)?.at !== at) cache.set(file, { at, value: parse(fs.readFileSync(path.join(dir, file), 'utf-8')) ?? {} })
   return cache.get(file)!.value as T
 }
-/** A folder of content/: its data.yaml and the texts of each site language, together. */
+/** A folder of contents/: its data.yaml and the texts of each site language, together. */
 const unit = <T>(folder: string, languages = getLanguages().map(l => l.code)): T =>
   readUnit(path.join(dir, folder), languages, (file: string) => load(path.relative(dir, file))) as T
 
@@ -90,7 +90,7 @@ function soundOf(id: string, lang: string, means?: Text): Sound | null {
 }
 
 const itemsCache = new Map<string, ItemPage[]>()
-/** Every item in the order of content/categories/, then by name. */
+/** Every item in the order of contents/categories/, then by name. */
 export function getItems(lang: string): ItemPage[] {
   if (drafts) return readItems(lang)
   if (!itemsCache.has(lang)) itemsCache.set(lang, readItems(lang))
@@ -150,7 +150,7 @@ export function getCategories(lang: string): Category[] {
 /** The small part of each item that the lists outside the map need. */
 export const getRows = (lang: string) => getItems(lang).map(({ id, category, group, name, localName, words, risk, url }) => ({ id, category, group, name, localName, words, risk, url }))
 
-/** The ready-made tours of content/tours/. */
+/** The ready-made tours of contents/tours/. */
 export function getTours(lang: string): Tour[] {
   return fs.readdirSync(path.join(dir, 'tours'), { withFileTypes: true }).filter(d => d.isDirectory()).map(({ name: f }) => {
     const raw = unit<{ name: Text; intro: Text; cover: string; steps: { title: Text; text: Text; show: string[]; at: [number, number]; zoom: number }[] }>(`tours/${f}`)

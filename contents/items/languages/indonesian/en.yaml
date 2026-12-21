@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Indonesian
+facts:
+  - label: Speakers (first and second language)
+    value: about 255 million
+description: |
+  Indonesian is the shared language of Indonesia. It developed from Malay.
+
+  Most people learn it as a second language next to one of hundreds of local languages, such as Javanese or Sundanese. That is why the whole country has the lighter colour.

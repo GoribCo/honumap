@@ -1,0 +1,172 @@
+# Every text of the interface in one language. A key missing here is shown in the first language.
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+nav.menu: Menu
+nav.close: Close
+nav.main: Main pages
+nav.map: Map
+nav.browse: All items
+nav.about: About
+nav.sources: Sources
+nav.privacy: Privacy
+nav.skip: Skip to the content
+
+install.button: Install the app
+install.ios: In Safari, tap Share (perhaps behind the ••• button) and then “Add to Home Screen”.
+
+offline.title: The honuman has no internet here.
+offline.text: This page is not saved on your device yet. Open it again when you are online.
+
+settings.language: Language of the site
+settings.theme: Colours
+
+theme.system: Device
+theme.light: Light
+theme.dark: Dark
+
+settings.view: Map view
+
+view.flat: Flat
+view.globe: Globe
+
+pick.type: Type
+pick.group: Group
+pick.all: Everything
+pick.allOf: "All: {name}"
+pick.search: "Search: Bangla, tiger, hilsa"
+pick.searchIn: Search in {name}
+pick.more: Show {n} more
+pick.clear: Clear the search
+pick.none: The honuman looked everywhere. No luck.
+pick.noneHint: Try another word or choose Everything.
+
+map.label: World map
+map.loading: The honuman is looking for it…
+map.failed: Could not load {name}. Check your connection and choose it again.
+map.noWebgl: This browser cannot draw the map. You can still read about everything on the list.
+map.shown: On the map
+map.empty: Choose something above, or tap the map to see what is there.
+map.remove: Remove {name}
+map.full: The map shows {n} things at most. Remove one first.
+map.zoomIn: Zoom in
+map.zoomOut: Zoom out
+map.surprise: Surprise me
+map.noPlace: Your browser did not give your place. Tap the map instead.
+map.locate: Show my place
+
+here.title: What is here?
+here.none: The honuman has nothing for this place yet. Try a place on land nearby.
+here.failed: The list could not be loaded. Check your connection and tap again.
+here.official: official language
+here.note: Only things that are on this site, within about 30 km. Tap one to see its whole area.
+here.north: N
+here.south: S
+here.east: E
+here.west: W
+
+share.button: Share
+share.link: Share the link
+share.picture: Save as a picture
+share.pictureFailed: The picture could not be made. Take a screenshot instead.
+share.credits: "Map: {site}. Sources and licenses: {url}"
+share.embed: Put it on your website
+share.embedHow: Copy this code into your page. The map shows what you see now and links back to this site.
+share.copyCode: Copy the code
+share.codeCopied: Code copied
+share.openMap: Open in {site}
+share.copied: Link copied
+share.failed: Copy the address from the top of the browser.
+
+game.title: Guess the map
+game.short: Play
+game.intro: A map, four names, one is right. Five new questions every day, the same for everybody.
+game.playToday: Play today’s game
+game.today: Your result today
+game.tomorrow: A new game comes tomorrow. Until then you can practise as long as you like.
+game.practice: Practice
+game.round: Question {n} of {all}
+game.question: What is on this map?
+game.picture: Map with the marked area
+game.next: Next question
+game.result: Show my result
+game.right0: "Right: {name}. The honuman is impressed."
+game.right1: Yes, {name}! You have a banana.
+game.right2: "{name}, exactly. Did you look at the map before?"
+game.wrong0: It is {name}. The honuman guessed wrong too.
+game.wrong1: No, {name}. No banana this time.
+game.wrong2: It was {name}. Nobody saw that, only the honuman.
+game.score: "{n} of {all}"
+game.all: All right! The honuman gives up his job to you.
+game.good: Good! You know your way around the world.
+game.poor: The world is big. The honuman gets lost too.
+game.share: Share the result
+game.copied: Copied. Paste it wherever you like.
+
+favourite.button: Favourite
+favourite.list: Your favourites
+
+tour.title: Tours
+tour.intro: Sit back. The map moves by itself and tells a short story at every stop.
+tour.stops: "{n} stops"
+tour.next: Next
+tour.back: Back
+tour.close: Leave the tour
+tour.others: Other tours
+
+time.year: Year
+time.run: Let the time run
+time.stop: Stop
+time.ce: "{year}"
+time.bce: "{year} BCE"
+
+risk.filter: At risk
+risk.endangered: Endangered
+risk.threatened: Threatened
+risk.language.threatened: "Threatened: not every child learns it any more"
+risk.language.shifting: "Endangered: most families are changing to another language"
+risk.language.nearly_extinct: "Almost gone: only a few old speakers are left"
+risk.note: "The mark “at risk” follows the list of the US Endangered Species Act, because other lists may not be used on a site with ads. That list has gaps: an animal without the mark can be at risk too."
+risk.noteLanguage: How endangered the language is comes from Glottolog. Researchers do not agree on every language.
+
+sound.play: Play
+sound.hello: Hello
+sound.voice: Voice
+sound.failed: The recording could not be loaded.
+
+item.more: Read more
+item.open: Open on the map
+item.zoom: Go to the area
+item.legend: What the colours mean
+item.photo: Photo
+item.places: Places
+item.sources: Sources
+item.studies: Read the study
+item.license: License
+item.about: Please note
+item.mapOf: "Map: {name}"
+item.where: "{name}: where in the world?"
+item.others: "More: {name}"
+
+panel.fold: Show less
+panel.unfold: Show more
+
+# What a part of a shape means. The name after "tier." is the `tier:` in an item.
+tier.native: Main language of daily life
+tier.official: Official language (whole country)
+tier.language-area: Area of their language
+tier.majority: More than half of the people
+tier.historical: Area in that year
+tier.sightings: Seen and recorded here
+tier.journey: Rough direction of the journey
+tier.area: Area
+
+# What a reader must know about such a map. Shown on the page of an item that has no `note:` of its own.
+tierNote.language-area: There is no open map of this people that a site with ads may use. The map shows the area of their language instead, which is close but not the same.
+tierNote.majority: Whole countries and states are marked, by census results or estimates. Inside them live many people of other religions or of none, and many followers of this religion live outside them.
+tierNote.sightings: The map marks places where somebody has seen and recorded it since 1980. In an empty place it may also live, but nobody has shared a record. A few records can be wrong.
+tierNote.journey: We drew these lines for HonuMap after the studies below. They show the rough direction, not the exact path, and real journeys differ from year to year and from one traveller to the next.
+tierNote.historical: Old borders are never certain. States often had no exact border at all, and researchers disagree. The map shows one simplified version, in steps of some years.
+
+ad.label: Advertisement
+
+notFound.title: The honuman looked everywhere. This page is not here.
+notFound.text: The address may have a typing mistake, or the page has moved.

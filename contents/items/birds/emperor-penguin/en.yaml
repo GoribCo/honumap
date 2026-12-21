@@ -1,0 +1,6 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Emperor penguin
+description: |
+  The emperor penguin is the largest penguin. It lives only around Antarctica and breeds on the sea ice in winter.
+
+  The map also shows places at sea, where the birds swim to find fish, squid and krill.

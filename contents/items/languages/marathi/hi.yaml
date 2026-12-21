@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: मराठी
+facts:
+  - label: बोलने वाले (पहली और दूसरी भाषा)
+    value: लगभग 9.9 करोड़
+description: |
+  मराठी पश्चिमी भारत के महाराष्ट्र की भाषा है, जहाँ मुंबई और पुणे हैं। यह देवनागरी में लिखी जाती है, जो हिन्दी की भी लिपि है।

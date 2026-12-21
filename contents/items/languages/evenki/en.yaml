@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Evenki
+facts:
+  - label: Speakers
+    value: about 15,000, most of them in China
+description: |
+  The Evenki are hunters and reindeer herders. Their small groups live in the forests of Siberia and northern China, over an area larger than India.
+
+  The word “shaman” comes from a language of this family. Many families have changed to Russian or Chinese.

@@ -1,0 +1,21 @@
+# The types in the top bar, in this order. The name is the folder in contents/items/.
+# `cover` is the item whose map is the picture of the type on the page "All items".
+# Names and `groups` are in en.yaml, bn.yaml …: groups are optional, and with groups each item of the type needs a `group:`.
+languages:
+  cover: bangla
+peoples:
+  cover: quechua
+religions:
+  cover: hindus
+history:
+  cover: roman-empire
+animals:
+  cover: lion
+birds:
+  cover: common-kingfisher
+fish:
+  cover: whale-shark
+trees:
+  cover: olive
+journeys:
+  cover: godwit-journey

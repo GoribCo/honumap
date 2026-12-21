@@ -1,4 +1,4 @@
-// Developer settings only. Everything editors may change lies in content/.
+// Developer settings only. Everything editors may change lies in contents/.
 const config = {
   url: {
     site: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3015', // with the base path, without a slash at the end

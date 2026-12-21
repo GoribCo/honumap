@@ -4,7 +4,7 @@ import SourceList from './SourceList'
 import TextPage, { Paragraphs } from './TextPage'
 import { getDict, getPage, getSite, getSources, type PageId } from '@/lib/content'
 
-/** A page with a text of content/pages/. */
+/** A page with a text of contents/pages/. */
 export const contentMetadata = (id: PageId) => async ({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> => {
   const { lang } = await params
   const { title, description } = getPage(id, lang)

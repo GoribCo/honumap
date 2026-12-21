@@ -1,0 +1,14 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Life in the Sundarbans
+intro: The largest mangrove forest in the world, where land and sea take turns twice a day.
+steps:
+  - title: Where three rivers meet the sea
+    text: The Ganges, the Brahmaputra and the Meghna carry mud from the Himalayas to this coast. Mangroves hold it together with their stilt roots. They can live in salt water, which kills most other trees.
+  - title: Tigers that swim
+    text: The Sundarbans are the only mangrove forest where tigers live. They swim from island to island, and they hunt deer and wild boar on the mudflats.
+  - title: The blind dolphin
+    text: The river water is so full of mud that eyes are of little use. The Ganges river dolphin has almost lost its sight and finds fish by sound.
+  - title: The fish that comes from the sea
+    text: In the monsoon hilsa swim up the rivers to lay their eggs. Thousands of fishing families wait for them, and so does every kitchen in Bengal.
+  - title: The people beside the forest
+    text: Millions of people live along the edge of the forest. They fish, collect honey and farm behind earth walls. When a cyclone comes, the forest takes the first blow and protects them.

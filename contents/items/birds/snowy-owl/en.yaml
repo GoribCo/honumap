@@ -1,0 +1,4 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Snowy owl
+description: |
+  The snowy owl breeds on the treeless plains of the Arctic. In some winters many fly far south, so the map also shows places where it is only a guest.

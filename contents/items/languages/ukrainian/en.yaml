@@ -1,0 +1,4 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Ukrainian
+description: |
+  Ukrainian is the official language of Ukraine. It is an East Slavic language, related to Belarusian and Russian, and is written in Cyrillic letters.

@@ -1,4 +1,4 @@
-// Checks content/ before a build. Errors stop the build; warnings are printed only.
+// Checks contents/ before a build. Errors stop the build; warnings are printed only.
 // Run: npm run check   (also runs by itself before npm run build)
 import fs from 'fs'
 import path from 'path'
@@ -8,22 +8,25 @@ import { textFiles } from '../src/lib/units.mjs'
 const errors = []
 const warnings = []
 const load = name => {
-  try { return readYaml(path.join(contentDir, name)) ?? {} } catch (e) { errors.push(`content/${name}: ${e.message}`); return {} }
+  try { return readYaml(path.join(contentDir, name)) ?? {} } catch (e) { errors.push(`contents/${name}: ${e.message}`); return {} }
 }
 const site = load('site/data.yaml')
 const languages = Object.keys(site.languages ?? {})
+/** Translations older than the text of the first language, by language. */
+const behind = new Map(languages.map(l => [l, []]))
 /** A folder: data.yaml and one file per language. Only site languages may have a file. */
 const folder = name => {
   const dir = path.join(contentDir, name)
-  if (!fs.existsSync(dir)) { errors.push(`content/${name}/ is missing`); return {} }
-  for (const l of textFiles(dir)) if (!languages.includes(l)) errors.push(`content/${name}/${l}.yaml: "${l}" is not a site language (see languages: in content/site/data.yaml)`)
-  for (const f of fs.readdirSync(dir)) if (/\.yml$/.test(f)) errors.push(`content/${name}/${f}: name it .yaml`)
-  try { return unit(name) } catch (e) { errors.push(e.message.replace(contentDir, 'content')); return {} }
+  if (!fs.existsSync(dir)) { errors.push(`contents/${name}/ is missing`); return {} }
+  for (const l of textFiles(dir)) if (!languages.includes(l)) errors.push(`contents/${name}/${l}.yaml: "${l}" is not a site language (see languages: in contents/site/data.yaml)`)
+  for (const f of fs.readdirSync(dir)) if (/\.yml$/.test(f)) errors.push(`contents/${name}/${f}: name it .yaml`)
+  versions(name, dir)
+  try { return unit(name) } catch (e) { errors.push(e.message.replace(contentDir, 'contents')); return {} }
 }
 const categories = folder('categories'), sources = load('sources.yaml'), ui = folder('ui')
 for (const f of ['site', 'ads']) folder(f)
 const tiers = Object.keys(ui).filter(k => k.startsWith('tier.')).map(k => k.slice(5))
-if (!languages.length) errors.push('content/site.yaml: no languages')
+if (!languages.length) errors.push('contents/site.yaml: no languages')
 
 /** A text must be there in the first site language; in the others it is shown in the first one until it is written. */
 const localized = (file, name, v) => {
@@ -32,35 +35,49 @@ const localized = (file, name, v) => {
   for (const k of Object.keys(v)) if (!languages.includes(k)) errors.push(`${file}: ${name} has "${k}", which is not a site language`)
   for (const l of languages) if (!v[l]) l === languages[0] ? errors.push(`${dir}${l}.yaml has no ${name}:`) : missing.set(`${dir}${l}.yaml`, [...(missing.get(`${dir}${l}.yaml`) ?? []), name])
 }
+/** The first language's file has a version; each translation says which version it follows. Older ones are out of date. */
+function versions(name, dir) {
+  const version = l => { try { return readYaml(path.join(dir, `${l}.yaml`))?.version } catch { return undefined } }
+  const [first, ...others] = languages
+  if (!fs.existsSync(path.join(dir, `${first}.yaml`))) return
+  const v = version(first)
+  if (!Number.isInteger(v) || v < 1) return errors.push(`contents/${name}/${first}.yaml: the first line must be "version: 1" (a whole number, raised when the meaning of a text changes)`)
+  for (const l of others.filter(l => fs.existsSync(path.join(dir, `${l}.yaml`)))) {
+    const w = version(l), file = `contents/${name}/${l}.yaml`
+    if (!Number.isInteger(w)) warnings.push(`${file}: needs "version: …", the version of ${first}.yaml it was translated from (now ${v})`)
+    else if (w > v) errors.push(`${file}: version ${w} is higher than in ${first}.yaml (${v})`)
+    else if (w < v) behind.get(l).push(`${file} follows version ${w} of ${first}.yaml, which is now ${v}`)
+  }
+}
 /** Texts not translated yet, by file. They show in the first language, so they are warnings only. */
 const missing = new Map()
 for (const [id, s] of Object.entries(load('sounds.yaml'))) {
-  if (!fs.existsSync(path.join(contentDir, 'items/languages', id))) errors.push(`content/sounds.yaml: ${id} is not a language`)
-  if (!s.file || !s.says) errors.push(`content/sounds.yaml: ${id} needs file: and says:`)
-  if (s.means) errors.push(`content/sounds.yaml: ${id}: what the word means goes in content/items/languages/${id}/{language}.yaml, as sound_means:`)
-  if (!s.author || !fs.existsSync(path.join(root, 'public/sounds', `${id}.mp3`))) warnings.push(`content/sounds.yaml: ${id} has no recording yet, run npm run sounds`)
+  if (!fs.existsSync(path.join(contentDir, 'items/languages', id))) errors.push(`contents/sounds.yaml: ${id} is not a language`)
+  if (!s.file || !s.says) errors.push(`contents/sounds.yaml: ${id} needs file: and says:`)
+  if (s.means) errors.push(`contents/sounds.yaml: ${id}: what the word means goes in contents/items/languages/${id}/{language}.yaml, as sound_means:`)
+  if (!s.author || !fs.existsSync(path.join(root, 'public/sounds', `${id}.mp3`))) warnings.push(`contents/sounds.yaml: ${id} has no recording yet, run npm run sounds`)
 }
-for (const [k, v] of Object.entries(ui)) localized('content/ui/', k, v)
+for (const [k, v] of Object.entries(ui)) localized('contents/ui/', k, v)
 for (const [id, c] of Object.entries(categories)) {
-  localized('content/categories/', `${id}: name`, c.name)
-  for (const [g, name] of Object.entries(c.groups ?? {})) localized('content/categories/', `${id}: groups: ${g}`, name)
+  localized('contents/categories/', `${id}: name`, c.name)
+  for (const [g, name] of Object.entries(c.groups ?? {})) localized('contents/categories/', `${id}: groups: ${g}`, name)
 }
 
 const seen = new Map()
 const KEYS = ['name', 'local_name', 'group', 'shape', 'places', 'facts', 'description', 'search', 'note', 'draft', 'studies', 'at_risk', 'sound_means']
 for (const { id, category, file, data, error } of itemFiles()) {
-  if (error) { errors.push(error.replace(contentDir, 'content')); continue }
-  folder(file.slice(8, -1))
+  if (error) { errors.push(error.replace(contentDir, 'contents')); continue }
+  folder(file.slice('contents/'.length, -1))
   if (!/^[a-z0-9-]+$/.test(id)) errors.push(`${file}: the folder name may only have a-z, 0-9 and "-", because it is in the address of the page`)
   if (seen.has(id)) errors.push(`${file}: ${seen.get(id)} has the same folder name; names must differ across all categories`)
   seen.set(id, file)
   for (const k of Object.keys(data)) if (!KEYS.includes(k)) errors.push(`${file}: unknown line "${k}:" in data.yaml or a language file (known: ${KEYS.join(', ')})`)
-  if (!categories[category]) errors.push(`${file}data.yaml: the folder "${category}" is not in content/categories/data.yaml`)
+  if (!categories[category]) errors.push(`${file}data.yaml: the folder "${category}" is not in contents/categories/data.yaml`)
   const groups = Object.keys(categories[category]?.groups ?? {})
   if (data.group ? !groups.includes(data.group) : groups.length) errors.push(`${file}data.yaml: group must be one of ${groups.join(', ') || '(none)'} (got "${data.group ?? ''}")`)
   localized(file, 'name', data.name)
   localized(file, 'description', data.description)
-  if (data.at_risk && !ui[`risk.${category === 'languages' ? 'language.' : ''}${data.at_risk}`]) errors.push(`${file}data.yaml: at_risk: "${data.at_risk}" has no risk.… text in content/ui/`)
+  if (data.at_risk && !ui[`risk.${category === 'languages' ? 'language.' : ''}${data.at_risk}`]) errors.push(`${file}data.yaml: at_risk: "${data.at_risk}" has no risk.… text in contents/ui/`)
   if (data.note) localized(file, 'note', data.note)
   if (data.sound_means) localized(file, 'sound_means', data.sound_means)
   for (const [i, f] of (data.facts ?? []).entries()) { localized(file, `facts ${i + 1} label`, f.label); localized(file, `facts ${i + 1} value`, f.value) }
@@ -89,13 +106,13 @@ for (const { id, category, file, data, error } of itemFiles()) {
   if (!fs.existsSync(shape)) { if (!data.draft) errors.push(`${file}data.yaml: no map shape yet. Run: npm run shapes`) }
   else if (fs.statSync(shape).size > 1_500_000) warnings.push(`public/shapes/${id}.geojson is larger than 1.5 MB and slow on phones; raise "detail" in ${file}`)
 }
-for (const [c, { cover }] of Object.entries(categories)) if (cover && !seen.get(cover)?.includes(`/${c}/`)) errors.push(`content/categories/data.yaml: ${c}: cover: there is no item "${cover}" in this type`)
-for (const id of site.start ?? []) if (!seen.has(id)) errors.push(`content/site/data.yaml: start: there is no item "${id}"`)
+for (const [c, { cover }] of Object.entries(categories)) if (cover && !seen.get(cover)?.includes(`/${c}/`)) errors.push(`contents/categories/data.yaml: ${c}: cover: there is no item "${cover}" in this type`)
+for (const id of site.start ?? []) if (!seen.has(id)) errors.push(`contents/site/data.yaml: start: there is no item "${id}"`)
 
 for (const [id, s] of Object.entries(sources)) for (const k of ['name', 'url', 'license', 'license_url'])
-  if (!s[k]) errors.push(`content/sources.yaml: ${id}: missing ${k}`)
+  if (!s[k]) errors.push(`contents/sources.yaml: ${id}: missing ${k}`)
 for (const f of subdirs(path.join(contentDir, 'pages'))) {
-  const page = folder(`pages/${f}`), file = `content/pages/${f}/`
+  const page = folder(`pages/${f}`), file = `contents/pages/${f}/`
   localized(file, 'title', page.title)
   localized(file, 'description', page.description)
   for (const [i, s] of (page.sections ?? []).entries()) {
@@ -105,7 +122,7 @@ for (const f of subdirs(path.join(contentDir, 'pages'))) {
 }
 
 for (const f of subdirs(path.join(contentDir, 'tours'))) {
-  const file = `content/tours/${f}/`
+  const file = `contents/tours/${f}/`
   const tour = folder(`tours/${f}`)
   localized(file, 'name', tour.name)
   localized(file, 'intro', tour.intro)
@@ -124,16 +141,17 @@ for (const f of subdirs(path.join(contentDir, 'tours'))) {
 
 const ads = unit('ads')
 for (const [id, ad] of Object.entries(ads)) {
-  const where = `content/ads/data.yaml: ${id}`
-  localized('content/ads/', `${id}: title`, ad.title)
+  const where = `contents/ads/data.yaml: ${id}`
+  localized('contents/ads/', `${id}: title`, ad.title)
   if (!/^https:\/\//.test(ad.link ?? '')) errors.push(`${where}: link must start with https://`)
-  if (!ad.image || !fs.existsSync(path.join(contentDir, 'ads', ad.image))) errors.push(`${where}: no picture content/ads/${ad.image ?? ''}`)
+  if (!ad.image || !fs.existsSync(path.join(contentDir, 'ads', ad.image))) errors.push(`${where}: no picture contents/ads/${ad.image ?? ''}`)
   else if (!/\.(svg|png|jpe?g|webp|avif|gif)$/i.test(ad.image)) errors.push(`${where}: ${ad.image} is not a picture the site can show (svg, png, jpg, webp, avif, gif)`)
   for (const k of ['from', 'until']) if (ad[k] && !/^\d{4}-\d{2}-\d{2}$/.test(ad[k])) errors.push(`${where}: ${k} must be a date such as 2027-12-31`)
-  for (const c of ad.categories ?? []) if (!categories[c]) errors.push(`${where}: "${c}" is not in content/categories/data.yaml`)
+  for (const c of ad.categories ?? []) if (!categories[c]) errors.push(`${where}: "${c}" is not in contents/categories/data.yaml`)
 }
 
 for (const l of languages.slice(1)) {
+  for (const b of behind.get(l)) warnings.push(`${b}: check the translation, then raise its version`)
   const files = [...missing].filter(([f]) => f.endsWith(`/${l}.yaml`))
   const absent = files.filter(([f]) => !fs.existsSync(path.join(root, f.replace(/: $/, ''))))
   if (absent.length > 5) warnings.push(`${l}: ${absent.length} files are not written yet, such as ${absent[0][0]}; their texts show in ${languages[0]}`)

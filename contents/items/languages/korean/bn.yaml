@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: কোরীয়
+facts:
+  - label: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা)
+    value: প্রায় ৮ কোটি ২০ লাখ
+description: |
+  উত্তর ও দক্ষিণ কোরিয়া, দুই দেশেরই ভাষা কোরীয়। এর বর্ণমালা হাঙ্গুল তৈরি হয়েছিল পনেরো শতকে, রাজা সেজংয়ের সময়।

@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Yoruba
+facts:
+  - label: Speakers (first and second language)
+    value: about 53 million
+description: |
+  Yoruba is spoken in the south-west of Nigeria and in Benin. The tone of a syllable changes the meaning of a word.

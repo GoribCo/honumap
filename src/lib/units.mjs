@@ -1,6 +1,7 @@
-// Shared by src/lib/content.ts and the scripts. Every part of content/ is a folder: `data.yaml` holds what is the same in
+// Shared by src/lib/content.ts and the scripts. Every part of contents/ is a folder: `data.yaml` holds what is the same in
 // every language, `{lang}.yaml` (en.yaml, bn.yaml …) the texts in one language, in the same shape. Both are optional.
-// readUnit puts them together as one object, every text as { en: …, bn: … }.
+// readUnit puts them together as one object, every text as { en: …, bn: … }. `version:` in a language file is for
+// scripts/check-content.mjs only: it shows which translations are older than the text of the first language.
 import fs from 'fs'
 import path from 'path'
 import { parse } from 'yaml'
@@ -13,7 +14,10 @@ export const textFiles = dir => fs.readdirSync(dir).filter(f => f.endsWith('.yam
 /** @param {string} dir @param {string[]} languages @param {(file: string) => any} [read] @returns {any} */
 export function readUnit(dir, languages, read = readFile) {
   const data = fs.existsSync(path.join(dir, 'data.yaml')) ? structuredClone(read(path.join(dir, 'data.yaml'))) : {}
-  for (const lang of languages) if (fs.existsSync(path.join(dir, `${lang}.yaml`))) addTexts(data, read(path.join(dir, `${lang}.yaml`)), lang, `${dir}/${lang}.yaml`)
+  for (const lang of languages) if (fs.existsSync(path.join(dir, `${lang}.yaml`))) {
+    const { version, ...texts } = read(path.join(dir, `${lang}.yaml`))
+    addTexts(data, texts, lang, `${dir}/${lang}.yaml`)
+  }
   return data
 }
 

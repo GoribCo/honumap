@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: তেলুগু
+facts:
+  - label: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা)
+    value: প্রায় ৯ কোটি ৬০ লাখ
+description: |
+  তেলুগু মূলত ভারতের দুই রাজ্য অন্ধ্রপ্রদেশ ও তেলেঙ্গানায় চলে। তামিল ও কন্নড়ের মতো এটিও দ্রাবিড় ভাষা।

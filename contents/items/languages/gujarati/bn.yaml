@@ -1,0 +1,7 @@
+version: 1 # the version of en.yaml that this translation follows
+name: গুজরাটি
+facts:
+  - label: মোট ভাষী (মাতৃভাষা ও দ্বিতীয় ভাষা)
+    value: প্রায় ৬ কোটি ২০ লাখ
+description: |
+  গুজরাটি পশ্চিম ভারতের গুজরাটের ভাষা। মহাত্মা গান্ধীর মাতৃভাষা ছিল গুজরাটি।

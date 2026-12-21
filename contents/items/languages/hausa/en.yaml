@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Hausa
+facts:
+  - label: Speakers (first and second language)
+    value: about 94 million
+description: |
+  Hausa is spoken in northern Nigeria and southern Niger. It is also a language of trade in much of West Africa.

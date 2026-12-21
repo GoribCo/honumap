@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Telugu
+facts:
+  - label: Speakers (first and second language)
+    value: about 96 million
+description: |
+  Telugu is spoken mainly in two states of India, Andhra Pradesh and Telangana. It belongs to the Dravidian languages, like Tamil and Kannada.

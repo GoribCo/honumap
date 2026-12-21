@@ -1,0 +1,5 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+example:
+  title: Your ad here
+  text: One short sentence about what you offer.
+  button: Visit the shop

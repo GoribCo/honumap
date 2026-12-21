@@ -1,0 +1,7 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Turkish
+facts:
+  - label: Speakers (first and second language)
+    value: about 94 million
+description: |
+  Turkish is the language of Turkey and of northern Cyprus. Since 1928 it has been written in Latin letters instead of Arabic ones.

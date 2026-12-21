@@ -1,0 +1,9 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: Hindi
+facts:
+  - label: Speakers (first and second language)
+    value: about 611 million
+description: |
+  Hindi is spoken across northern and central India. Nearby languages such as Bhojpuri, Awadhi and Haryanvi are close to it, and where Hindi ends is a matter of debate.
+
+  It is an official language of the Indian government, so the lighter colour covers all of India. Many people in the south and the east speak other languages.

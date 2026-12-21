@@ -1,0 +1,5 @@
+version: 1 # the version of en.yaml that this translation follows
+example:
+  title: आपका विज्ञापन यहाँ
+  text: आप क्या देते हैं, एक छोटे वाक्य में।
+  button: दुकान देखें

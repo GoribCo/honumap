@@ -1,0 +1,14 @@
+version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+name: The greatest travellers
+intro: They have no map, no ticket and no luggage, and they still arrive.
+steps:
+  - title: From pole to pole
+    text: The Arctic tern weighs about as much as an apple. Every year it flies from Greenland to Antarctica and back, and sees two summers.
+  - title: A week without landing
+    text: The bar-tailed godwit crosses the whole Pacific in one flight. Before it leaves, it eats until half of its weight is fat.
+  - title: Over the Himalayas
+    text: Bar-headed geese cross the highest mountains in the world with their own wings. Their blood holds on to oxygen better than that of other geese.
+  - title: A butterfly that has never been there
+    text: Monarch butterflies find the same few forests in Mexico where their great-grandparents spent the winter. Nobody has shown them the way.
+  - title: The eel and its secret
+    text: European eels swim across the Atlantic to lay their eggs in the Sargasso Sea. Nobody has ever seen them do it.
