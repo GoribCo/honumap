@@ -1,4 +1,5 @@
 local_name: "Gàidhlig"
+codes: [gd]
 group: europe
 at_risk: shifting
 shape:

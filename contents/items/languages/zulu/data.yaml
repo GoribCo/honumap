@@ -1,4 +1,5 @@
 local_name: isiZulu
+codes: [zu]
 group: africa
 shape:
   - tier: native

@@ -6,6 +6,7 @@ import HerePanel from './HerePanel'
 import Icon from './Icon'
 import Picker from './Picker'
 import { rememberMap } from './MapLink'
+import { startHere } from '@/lib/startHere'
 import SiteMenu from './SiteMenu'
 import OwnAdCard from './OwnAdCard'
 import WorldMap, { type Camera, type MapHandle } from './WorldMap'
@@ -58,7 +59,17 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
       last.current = { center: [s.at[1], s.at[0]], zoom: s.zoom - (innerWidth < 768 ? 1 : 0) }
       return setCamera(last.current)
     }
-    const ids = [...new Set((q.get('show')?.split(',') ?? site.start).filter(id => byId.has(id)))].slice(0, site.max)
+    // Without a link, the map starts with the language of the visitor's browser or place
+    if (!q.has('show') && !embed) {
+      let gone = false
+      startHere().then(id => { if (!gone) begin(q, id && byId.has(id) ? [id] : site.start) })
+      return () => { gone = true }
+    }
+    begin(q, q.get('show')?.split(',') ?? site.start)
+  }, [byId, site, tours, embed])
+
+  function begin(q: URLSearchParams, wanted: string[]) {
+    const ids = [...new Set(wanted.filter(id => byId.has(id)))].slice(0, site.max)
     const [lat, lng] = (q.get('at') ?? '').split(',').map(Number)
     const zoom = Number(q.get('zoom'))
     const at = q.has('at') && Math.abs(lat) <= 85 && Math.abs(lng) <= 180
@@ -69,7 +80,7 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
     const from = at ? { center: [lng, lat] as [number, number], zoom: zoom >= 1 && zoom <= 14 ? zoom : 4 } : null
     last.current = from
     setCamera(from)
-  }, [byId, site, tours])
+  }
 
   // The credits of the base map stand on top of the panel on phones
   const root = useRef<HTMLDivElement>(null)

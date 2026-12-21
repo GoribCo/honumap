@@ -1,4 +1,5 @@
 local_name: ગુજરાતી
+codes: [gu]
 group: south-asia
 shape:
   - tier: native

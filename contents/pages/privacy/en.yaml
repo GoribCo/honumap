@@ -1,4 +1,4 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 title: Privacy
 description: What HonuMap stores and which other services it uses.
 sections:
@@ -11,6 +11,8 @@ sections:
       So that the site also opens without internet, your browser keeps its pages and the items, photos, recordings and parts of the map that you have looked at. You can remove all of this in your browser by deleting the data of this site.
 
       If you press “Show my place”, your browser asks for permission first. Your position is used only to move the map on your device.
+
+      Without a link, the map starts with a language of your browser or of your time zone, such as Bangla for Asia/Dhaka. Your browser tells these to every website; HonuMap looks at them on your device only and sends them nowhere.
   - heading: Other services
     text: |
       The site is served by GitHub Pages and the base map by OpenFreeMap. As with every website, they receive your IP address and which files your browser asks for. The photos and recordings are stored on this site itself.

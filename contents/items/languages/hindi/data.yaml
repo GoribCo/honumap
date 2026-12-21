@@ -1,4 +1,5 @@
 local_name: हिन्दी
+codes: [hi]
 group: south-asia
 shape:
   - tier: native

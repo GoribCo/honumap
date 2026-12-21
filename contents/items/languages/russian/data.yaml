@@ -1,4 +1,5 @@
 local_name: Русский
+codes: [ru]
 group: europe
 shape:
   - tier: native

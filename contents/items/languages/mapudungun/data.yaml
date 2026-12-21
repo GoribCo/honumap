@@ -1,4 +1,5 @@
 local_name: "Mapudungun"
+codes: [arn]
 group: americas
 at_risk: shifting
 shape:

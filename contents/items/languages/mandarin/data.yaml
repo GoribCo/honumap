@@ -1,4 +1,5 @@
 local_name: 普通话
+codes: [zh, cmn]
 group: east-asia
 shape:
   - tier: native

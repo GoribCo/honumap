@@ -1,4 +1,5 @@
 local_name: አማርኛ
+codes: [am]
 group: africa
 shape:
   - tier: native

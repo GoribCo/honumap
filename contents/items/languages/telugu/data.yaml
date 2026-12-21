@@ -1,4 +1,5 @@
 local_name: తెలుగు
+codes: [te]
 group: south-asia
 shape:
   - tier: native

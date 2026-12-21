@@ -1,4 +1,5 @@
 local_name: Kurdî, کوردی
+codes: [ku, ckb, kmr]
 group: west-asia
 shape:
   - tier: native

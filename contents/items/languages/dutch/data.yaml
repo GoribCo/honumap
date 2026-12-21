@@ -1,4 +1,5 @@
 local_name: Nederlands
+codes: [nl]
 group: europe
 shape:
   - tier: native

@@ -1,4 +1,5 @@
 local_name: Українська
+codes: [uk]
 group: europe
 shape:
   - tier: native

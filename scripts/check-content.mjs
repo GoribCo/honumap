@@ -64,7 +64,9 @@ for (const [id, c] of Object.entries(categories)) {
 }
 
 const seen = new Map()
-const KEYS = ['name', 'local_name', 'group', 'shape', 'places', 'facts', 'description', 'search', 'note', 'draft', 'studies', 'at_risk', 'sound_means']
+/** Language code → the language that has it, for the start of the map. */
+const codes = new Map()
+const KEYS = ['name', 'local_name', 'group', 'shape', 'places', 'facts', 'description', 'search', 'note', 'draft', 'studies', 'at_risk', 'sound_means', 'codes']
 for (const { id, category, file, data, error } of itemFiles()) {
   if (error) { errors.push(error.replace(contentDir, 'contents')); continue }
   folder(file.slice('contents/'.length, -1))
@@ -78,6 +80,11 @@ for (const { id, category, file, data, error } of itemFiles()) {
   localized(file, 'name', data.name)
   localized(file, 'description', data.description)
   if (data.at_risk && !ui[`risk.${category === 'languages' ? 'language.' : ''}${data.at_risk}`]) errors.push(`${file}data.yaml: at_risk: "${data.at_risk}" has no risk.… text in contents/ui/`)
+  if (data.codes !== undefined) {
+    if (category !== 'languages') errors.push(`${file}data.yaml: codes: is only for languages`)
+    else if (!Array.isArray(data.codes) || !data.codes.every(c => typeof c === 'string' && /^[a-z]{2,3}$/.test(c))) errors.push(`${file}data.yaml: codes: must be a list of language codes such as [de] or [bn]: two or three small letters (ISO 639)`)
+    else for (const c of data.codes) { if (codes.has(c)) errors.push(`${file}data.yaml: the code "${c}" is also in ${codes.get(c)}`); codes.set(c, file) }
+  }
   if (data.note) localized(file, 'note', data.note)
   if (data.sound_means) localized(file, 'sound_means', data.sound_means)
   for (const [i, f] of (data.facts ?? []).entries()) { localized(file, `facts ${i + 1} label`, f.label); localized(file, `facts ${i + 1} value`, f.value) }

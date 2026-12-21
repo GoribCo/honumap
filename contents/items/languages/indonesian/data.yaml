@@ -1,4 +1,5 @@
 local_name: Bahasa Indonesia
+codes: [id, in]
 group: east-asia
 shape:
   - tier: official

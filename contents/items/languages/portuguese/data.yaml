@@ -1,4 +1,5 @@
 local_name: Português
+codes: [pt]
 group: europe
 shape:
   - tier: native

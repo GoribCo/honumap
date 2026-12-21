@@ -1,4 +1,5 @@
 local_name: မြန်မာဘာသာ
+codes: [my]
 group: east-asia
 shape:
   - tier: native

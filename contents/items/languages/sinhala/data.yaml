@@ -1,4 +1,5 @@
 local_name: සිංහල
+codes: [si]
 group: south-asia
 shape:
   - tier: native

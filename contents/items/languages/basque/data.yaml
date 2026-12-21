@@ -1,4 +1,5 @@
 local_name: "Euskara"
+codes: [eu]
 group: europe
 at_risk: threatened
 shape:

@@ -1,4 +1,5 @@
 local_name: Italiano
+codes: [it]
 group: europe
 shape:
   - tier: native

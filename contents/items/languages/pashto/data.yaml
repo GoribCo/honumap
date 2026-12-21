@@ -1,4 +1,5 @@
 local_name: پښتو
+codes: [ps]
 group: west-asia
 shape:
   - tier: native

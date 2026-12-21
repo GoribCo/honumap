@@ -1,4 +1,5 @@
 local_name: বাংলা
+codes: [bn]
 group: south-asia
 shape:
   - tier: native

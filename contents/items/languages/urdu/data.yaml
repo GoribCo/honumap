@@ -1,4 +1,5 @@
 local_name: اردو
+codes: [ur]
 group: south-asia
 shape:
   - tier: native

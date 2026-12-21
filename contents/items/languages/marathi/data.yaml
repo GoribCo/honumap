@@ -1,4 +1,5 @@
 local_name: मराठी
+codes: [mr]
 group: south-asia
 shape:
   - tier: native

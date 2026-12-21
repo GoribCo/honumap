@@ -1,4 +1,5 @@
 local_name: 日本語
+codes: [ja]
 group: east-asia
 shape:
   - tier: native

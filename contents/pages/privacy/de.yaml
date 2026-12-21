@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 title: Datenschutz
 description: Was HonuMap speichert und welche anderen Dienste es nutzt.
 sections:
@@ -11,6 +11,8 @@ sections:
       Damit die Seite auch ohne Internet öffnet, behält dein Browser ihre Seiten und die Einträge, Fotos, Aufnahmen und Kartenteile, die du angesehen hast. Du kannst all das in deinem Browser entfernen, indem du die Daten dieser Seite löschst.
 
       Wenn du auf „Meinen Ort zeigen“ tippst, fragt dein Browser dich zuerst um Erlaubnis. Dein Standort wird nur verwendet, um die Karte auf deinem Gerät zu verschieben.
+
+      Ohne Link beginnt die Karte mit einer Sprache deines Browsers oder deiner Zeitzone, etwa Bangla für Asia/Dhaka. Dein Browser teilt beides jeder Website mit; HonuMap schaut es sich nur auf deinem Gerät an und schickt es nirgendwohin.
   - heading: Andere Dienste
     text: |
       Die Seite wird von GitHub Pages ausgeliefert, die Grundkarte von OpenFreeMap. Wie bei jeder Website erhalten sie deine IP-Adresse und welche Dateien dein Browser anfordert. Fotos und Aufnahmen liegen auf dieser Seite selbst.

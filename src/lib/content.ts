@@ -23,7 +23,7 @@ const unit = <T>(folder: string, languages = getLanguages().map(l => l.code)): T
   readUnit(path.join(dir, folder), languages, (file: string) => load(path.relative(dir, file))) as T
 
 interface RawItem {
-  name: Text; local_name?: string; group?: string; at_risk?: string; draft?: boolean; description: Text; note?: Text; search?: string[]; sound_means?: Text
+  name: Text; local_name?: string; group?: string; at_risk?: string; draft?: boolean; description: Text; note?: Text; search?: string[]; sound_means?: Text; codes?: string[]
   shape: ({ tier: string; source?: string; gbif?: { taxon: number | number[] }; cliopatria?: { year: number } } & Record<string, unknown>)[]
   places?: { name: Text; at: [number, number] }[]
   facts?: { label: Text; value: Text }[]
@@ -132,6 +132,7 @@ function readItems(lang: string): ItemPage[] {
           return [s.gbif ? { ...source, url: `https://www.gbif.org/occurrence/search?${[s.gbif.taxon].flat().map(k => `taxon_key=${k}`).join('&')}&license=CC0_1_0&license=CC_BY_4_0` } : source]
         }).concat(raw.at_risk ? sources.filter(s => s.id === (category === 'languages' ? 'glottolog' : 'esa')) : []).filter((s, i, all) => all.findIndex(x => x.url === s.url) === i),
         studies: raw.studies ?? [],
+        codes: raw.codes ?? [],
         date: new Date(Math.max(...fs.readdirSync(path.join(folder, id)).map(x => fs.statSync(path.join(folder, id, x)).mtimeMs))).toISOString().slice(0, 10),
       }]
     }).sort((a, b) => a.name.localeCompare(b.name, lang))

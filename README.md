@@ -61,6 +61,8 @@ The `tierNote.…` texts in `contents/ui/` explain the limits of each kind of ma
 
 `at_risk:` puts the red mark on an item and in the filter "At risk". For languages it follows [Glottolog](https://glottolog.org/langdoc/status) (`threatened`, `shifting`, `nearly_extinct`), for animals the [US Endangered Species Act](https://ecos.fws.gov/ecp/) (`threatened`, `endangered`). The IUCN Red List may not be used on a site with ads.
 
+A language has `codes:`, the codes browsers use for it (ISO 639, such as `[de]` or `[zh, cmn]`). They decide where the map starts, see below.
+
 ### Photos and recordings
 
 Both come from Wikimedia Commons, only with licenses that allow commercial use, and always with the name of the maker. The scripts are slow on purpose: Wikimedia limits how fast one may ask.
@@ -112,6 +114,7 @@ A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is
 ## What people can do
 
 - **Links:** `?show=a,b` with `&zoom=`, `&at=`, `&year=`, and `?tour={id}&step=2`.
+- **Start:** without a link the map starts with the visitor's browser language, if it is on the map (English is skipped, because so many people everywhere use it). Otherwise it starts with the main language around the city of their time zone (`Asia/Dhaka` → Bangla), else with `start:` in `contents/site/data.yaml`. All of it happens in the browser with `start.json`, made at build time from `src/assets/zones.json`. `npm run zones` writes that file again from the tz database of macOS or Linux, after a new tz release. India has one time zone, `Asia/Kolkata`, so the time zone alone gives Bangla anywhere in India.
 - **What is here?** A click on an empty place lists everything there. It uses `here.json`, a grid of 0.25° made at build time.
 - **Guess the map** (`/en/play/`): each day the same five maps for everybody.
 - **Favourites** are kept in the browser only.

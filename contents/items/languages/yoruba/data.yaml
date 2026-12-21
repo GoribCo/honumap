@@ -1,4 +1,5 @@
 local_name: Yorùbá
+codes: [yo]
 group: africa
 shape:
   - tier: native

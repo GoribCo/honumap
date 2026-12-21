@@ -1,4 +1,5 @@
 local_name: ಕನ್ನಡ
+codes: [kn]
 group: south-asia
 shape:
   - tier: native

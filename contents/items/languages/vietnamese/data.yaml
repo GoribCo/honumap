@@ -1,4 +1,5 @@
 local_name: Tiếng Việt
+codes: [vi]
 group: east-asia
 shape:
   - tier: native

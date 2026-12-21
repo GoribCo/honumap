@@ -11,7 +11,8 @@ languages:
   hi: हिन्दी
   de: Deutsch
 
-# What the map shows to somebody who opens the site without a shared link.
+# What the map shows to somebody who opens the site without a shared link, when neither the language of their browser
+# nor their time zone points to a language on the map. See `codes:` in the languages and `npm run zones`.
 start: [ bangla ]
 
 # How many things can be on the map at once. There are 5 colours.

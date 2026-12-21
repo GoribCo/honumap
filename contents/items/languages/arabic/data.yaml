@@ -1,4 +1,5 @@
 local_name: العربية
+codes: [ar]
 group: west-asia
 shape:
   - tier: native

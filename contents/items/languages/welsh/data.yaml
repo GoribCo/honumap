@@ -1,4 +1,5 @@
 local_name: "Cymraeg"
+codes: [cy]
 group: europe
 at_risk: threatened
 shape:

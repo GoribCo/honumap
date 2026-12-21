@@ -1,4 +1,5 @@
 local_name: नेपाली
+codes: [ne]
 group: south-asia
 shape:
   - tier: native

@@ -13,6 +13,7 @@ World map of languages, peoples, history, journeys, animals, birds, fish and tre
 
 - `src/lib/content.ts`: every loader, build time only. `src/lib/types.ts` has the colours of the things on the map.
 - The site language is in the address: `/` is the first language, `/bn/` the map in Bangla, everything else is `/{lang}/…`. Two root layouts (`app/(home)`, `app/[lang]`) share `components/Document.tsx`, so `<html lang>` is right in the static files; hence `global-not-found.tsx`.
+- Without `?show=`, the map starts with the visitor's browser language or time zone (`lib/startHere.ts`, `/start.json` from `lib/start.ts`), only on the device.
 - `components/MapApp.tsx` holds what is chosen and writes it to the address (`?show=&zoom=&at=`). `WorldMap.tsx` is the only file that touches MapLibre. A new base map style drops our layers, so they are drawn again after each `style.load`.
 - Ad pictures lie in `contents/ads/` and are served as `/ads/…` by `app/ads/[file]/route.ts`.
 - MapLibre's worker is copied to `public/maplibre/` before dev and build.

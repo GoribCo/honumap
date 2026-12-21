@@ -1,4 +1,5 @@
 local_name: ภาษาไทย
+codes: [th]
 group: east-asia
 shape:
   - tier: native

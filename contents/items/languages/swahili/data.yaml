@@ -1,4 +1,5 @@
 local_name: Kiswahili
+codes: [sw]
 group: africa
 shape:
   - tier: native
