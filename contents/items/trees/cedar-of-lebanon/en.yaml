@@ -1,6 +1,8 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Cedar of Lebanon
 description: |
   The cedar of Lebanon is on the flag of Lebanon. It grows in the mountains of Lebanon, Syria and southern Turkey.
 
   In ancient times ships and temples were built from its wood.
+
+  The map also marks Cyprus, where a very close relative grows, the Cyprus cedar.

@@ -3,4 +3,4 @@ codes: [yo]
 group: africa
 shape:
   - tier: native
-    atlas: [ yoru1245 ]
+    atlas: [ yoru1245, 1521 ] # the number: Eko, the Yoruba of Lagos

@@ -1,5 +1,5 @@
 # Every text of the interface in one language. A key missing here is shown in the first language.
-version: 2 # the version of en.yaml that this translation follows
+version: 3 # the version of en.yaml that this translation follows
 nav.menu: मेन्यू
 nav.close: बंद करें
 nav.main: मुख्य पन्ने
@@ -150,7 +150,7 @@ panel.fold: कम दिखाएँ
 panel.unfold: ज़्यादा दिखाएँ
 
 # What a part of a shape means. The name after "tier." is the `tier:` in an item.
-tier.native: रोज़ के जीवन की मुख्य भाषा
+tier.native: यहाँ घर पर बोली जाती है, अक्सर दूसरी भाषाओं के साथ
 tier.official: राजभाषा (पूरा देश)
 tier.language-area: उनकी भाषा का इलाका
 tier.majority: आधे से ज़्यादा लोग

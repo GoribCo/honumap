@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 title: स्रोत
 description: HonuMap के इलाके कहाँ से आते हैं और किन लाइसेंसों के तहत।
 sections:
@@ -12,7 +12,7 @@ sections:
       देश तब चिह्नित होता है जब देशों के हिसाब से [इस्लाम](https://en.wikipedia.org/wiki/Islam_by_country), [ईसाई धर्म](https://en.wikipedia.org/wiki/Christianity_by_country) या [बौद्ध धर्म](https://en.wikipedia.org/wiki/Buddhism_by_country) की सूची में 50 प्रतिशत से ज़्यादा लिखा हो। भारत के राज्य 2011 की जनगणना के हिसाब से हैं। जहाँ सूचियाँ मेल नहीं खातीं, वहाँ कुछ चिह्नित नहीं है।
   - heading: इतिहास और यात्राएँ
     text: |
-      पुरानी सीमाओं में से ज़्यादातर Cliopatria से ली गई हैं। इस नक्शे के लिए उन्हें सरल किया गया और कुछ-कुछ सालों के क़दमों में रखा गया। यात्राओं की रेखाएँ प्रकाशित अध्ययनों के आधार पर HonuMap के लिए बनाई गईं; हर यात्रा के पन्ने पर अध्ययन का नाम है।
+      पुरानी सीमाओं में से ज़्यादातर Cliopatria से ली गई हैं। इस नक्शे के लिए उन्हें सरल किया गया। यात्राओं की रेखाएँ प्रकाशित अध्ययनों के आधार पर HonuMap के लिए बनाई गईं; हर यात्रा के पन्ने पर अध्ययन का नाम है।
   - heading: तस्वीरें और रिकॉर्डिंग
     text: |
       तस्वीरें और बोले गए शब्द [Wikimedia Commons](https://commons.wikimedia.org) से आते हैं, कई शब्द उसकी परियोजना [Lingua Libre](https://lingualibre.org) से। हर एक के साथ बनाने वाले का नाम और लाइसेंस लिखा है। तस्वीरें छोटी की गई हैं, और कुछ किनारों से काटी गई हैं।

@@ -1,4 +1,4 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Arabic
 facts:
   - label: Speakers (first and second language)
@@ -6,4 +6,4 @@ facts:
 description: |
   Arabic is spoken from Morocco and Mauritania to Iraq and Oman. Everyday Arabic differs a lot from place to place, while Standard Arabic is shared in writing, news and schools.
 
-  The lighter colour shows more countries where Arabic is an official language, such as Somalia. The atlas has a gap in the north of Sudan: most people there do speak Arabic at home.
+  The lighter colour shows more countries where Arabic is an official language, such as Somalia. The atlas has a gap in the north of Sudan: most people there do speak Arabic at home. In the desert of Niger and Mali only some groups speak Arabic, next to the Tuareg and others.

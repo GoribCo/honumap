@@ -4,6 +4,7 @@ group: europe
 shape:
   - tier: native
     atlas: [ russ1263 ]
+    without: [ "NO" ] # the area in the atlas runs over the border
     detail: 5000 # metres; a higher number makes a smaller file
   - tier: official
     official: [ russ1263 ]

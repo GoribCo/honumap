@@ -1,5 +1,8 @@
 local_name: Carcharodon carcharias
 group: sea
 shape:
+  # Two boxes: the records from the North Sea are fossils and mistakes
   - tier: sightings
-    gbif: { taxon: 2420694, within: [ -180, -60, 180, 62 ], size: 2 }
+    gbif: { taxon: 2420694, within: [ -180, -60, -30, 62 ], size: 2 }
+  - tier: sightings
+    gbif: { taxon: 2420694, within: [ -30, -60, 180, 47 ], size: 2 }

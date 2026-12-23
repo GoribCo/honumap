@@ -1,5 +1,5 @@
 # Every text of the interface in one language. A key missing here is shown in the first language.
-version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 3 # raise it when the meaning of a text here changes; the other languages then show as out of date
 nav.menu: Menu
 nav.close: Close
 nav.main: Main pages
@@ -150,7 +150,7 @@ panel.fold: Show less
 panel.unfold: Show more
 
 # What a part of a shape means. The name after "tier." is the `tier:` in an item.
-tier.native: Main language of daily life
+tier.native: Spoken at home here, often next to other languages
 tier.official: Official language (whole country)
 tier.language-area: Area of their language
 tier.majority: More than half of the people

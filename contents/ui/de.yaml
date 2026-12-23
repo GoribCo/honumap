@@ -1,5 +1,5 @@
 # Every text of the interface in one language. A key missing here is shown in the first language.
-version: 2 # the version of en.yaml that this translation follows
+version: 3 # the version of en.yaml that this translation follows
 nav.menu: Menü
 nav.close: Schließen
 nav.main: Hauptseiten
@@ -150,7 +150,7 @@ panel.fold: Weniger zeigen
 panel.unfold: Mehr zeigen
 
 # What a part of a shape means. The name after "tier." is the `tier:` in an item.
-tier.native: Hauptsprache im Alltag
+tier.native: Wird hier zu Hause gesprochen, oft neben anderen Sprachen
 tier.official: Amtssprache (ganzes Land)
 tier.language-area: Gebiet ihrer Sprache
 tier.majority: Mehr als die Hälfte der Menschen

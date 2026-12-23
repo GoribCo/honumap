@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: Arabisch
 facts:
   - label: Sprecher (Erst- und Zweitsprache)
@@ -6,4 +6,4 @@ facts:
 description: |
   Arabisch wird von Marokko und Mauretanien bis in den Irak und Oman gesprochen. Das Alltagsarabisch unterscheidet sich stark von Ort zu Ort, während das Hocharabische in Schrift, Nachrichten und Schulen gemeinsam ist.
 
-  Die hellere Farbe zeigt weitere Länder, in denen Arabisch Amtssprache ist, etwa Somalia. Der Atlas hat eine Lücke im Norden des Sudan: Die meisten Menschen dort sprechen zu Hause sehr wohl Arabisch.
+  Die hellere Farbe zeigt weitere Länder, in denen Arabisch Amtssprache ist, etwa Somalia. Der Atlas hat eine Lücke im Norden des Sudan: Die meisten Menschen dort sprechen zu Hause sehr wohl Arabisch. In der Wüste von Niger und Mali sprechen nur einige Gruppen Arabisch, neben den Tuareg und anderen.

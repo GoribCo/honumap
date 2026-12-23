@@ -4,3 +4,5 @@ group: africa
 shape:
   - tier: native
     atlas: [ amha1245 ]
+  - tier: official
+    official: [ amha1245 ]

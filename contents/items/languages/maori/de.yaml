@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: Māori
 facts:
   - label: Sprecher
@@ -7,4 +7,6 @@ description: |
   Polynesische Seefahrer brachten diese Sprache um 1300 nach Neuseeland. Im 20. Jahrhundert verschwand sie fast, weil in der Schule nur Englisch erlaubt war.
 
   Dann gründeten Großeltern „Sprachnester“, in denen kleine Kinder nichts als Māori hörten. Seit 1987 ist es Amtssprache, und viele Länder haben die Idee übernommen.
+
+  Der Atlas markiert fast das ganze Land. Die meisten Menschen dort sprechen zu Hause Englisch; am stärksten ist Māori im Norden und Osten der Nordinsel.
 sound_means: der Hafen von Wellington

@@ -7,5 +7,6 @@ shape:
     detail: 5000 # metres; a higher number makes a smaller file
   - tier: official
     official: [ stan1288 ]
+    without: [ EH ] # the constitution of the Sahrawi Republic names only Arabic
     detail: 5000 # metres; a higher number makes a smaller file
 search: [ Castilian, Español ]

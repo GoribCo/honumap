@@ -1,6 +1,6 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Christians
 description: |
   The map marks the countries where Christians are more than half of the people: most of the Americas, much of Europe and the southern half of Africa. In India, Nagaland, Mizoram and Meghalaya are marked.
 
-  In Germany, Britain, France and Australia fewer than half now say in surveys or censuses that they are Christian, but Christians are still the largest religious group there.
+  In Germany, Britain, France and Australia fewer than half now say in surveys or censuses that they are Christian, but Christians are still the largest religious group there. In Uruguay, more than half now have no religion.

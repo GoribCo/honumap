@@ -21,6 +21,9 @@ const DATA = {
   states: `${NE}/ne_10m_admin_1_states_provinces.geojson`,
 }
 
+/** Kinds of GBIF records that show where it lives. Left out: FOSSIL_SPECIMEN, and LIVING_SPECIMEN (zoos, gardens, planted trees). */
+const RECORDS = ['HUMAN_OBSERVATION', 'MACHINE_OBSERVATION', 'OBSERVATION', 'OCCURRENCE', 'PRESERVED_SPECIMEN', 'MATERIAL_SAMPLE', 'MATERIAL_CITATION']
+
 const get = async url => {
   for (let i = 0; ; i++) {
     const res = await fetch(url).catch(e => ({ ok: false, status: e.message }))
@@ -95,7 +98,7 @@ const read = {
    */
   async gbif({ taxon, countries = [], within = [-180, -85, 180, 85], since = 1980, size = 3, min = 1 }) {
     const query = new URLSearchParams([['srs', 'EPSG:4326'], ['bin', 'square'], ['squareSize', size > 4 ? 8 : 16], ...[taxon].flat().map(k => ['taxonKey', k]),
-      ['license', 'CC0_1_0'], ['license', 'CC_BY_4_0'], ['hasGeospatialIssue', 'false'], ['year', `${since},${new Date().getFullYear()}`],
+      ['license', 'CC0_1_0'], ['license', 'CC_BY_4_0'], ['hasGeospatialIssue', 'false'], ...RECORDS.map(b => ['basisOfRecord', b]), ['year', `${since},${new Date().getFullYear()}`],
       ...countries.map(c => ['country', c])])
     const z = size > 4 ? 5 : 4
     const deg = 180 / 2 ** z
@@ -189,12 +192,15 @@ async function build(item) {
     const source = SOURCES.find(s => s in part)
     const list = await read[source](part[source])
     input[`part${i}.json`] = collection(list)
+    // `without:` takes whole countries away, where the source is wrong
+    if (part.without) input[`without${i}.json`] = collection(await read.regions(part.without))
+    const without = part.without ? `-erase without${i}.json` : ''
     // Less detail than the source has: enough down to the zoom level of a district
     const detail = source === 'gbif' ? '' : `-simplify interval=${part.detail ?? 1500} keep-shapes -clean`
     // Where two parts overlap, the first one wins, so that their colours do not add up
     const cut = layers.map(l => `-erase target=part${i} ${l}`).join(' ')
     layers.push(`part${i}`)
-    input[i] = `-i part${i}.json name=part${i} ${detail} -dissolve2 ${cut} -each 'tier="${part.tier}"'`
+    input[i] = `-i part${i}.json name=part${i} ${without} ${detail} -dissolve2 ${cut} -each 'tier="${part.tier}"'`
   }
   const steps = layers.map((_, i) => { const s = input[i]; delete input[i]; return s }).join(' ')
   const merge = layers.length > 1 ? `-merge-layers target=${layers.join(',')} force` : ''

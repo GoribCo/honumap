@@ -336,13 +336,13 @@ banyan:
   width: 1200
   height: 847
 blue-gum:
-  file: Gippsland Blue Gum (6280838477).jpg
-  author: John Tann from Sydney, Australia
-  license: CC BY 2.0
-  license_url: https://creativecommons.org/licenses/by/2.0
-  page: https://commons.wikimedia.org/wiki/File:Gippsland_Blue_Gum_(6280838477).jpg
-  width: 1200
-  height: 675
+  file: Eucalyptus globulus globulus.jpg
+  author: Murray Fagg
+  license: CC BY 3.0 au
+  license_url: https://creativecommons.org/licenses/by/3.0/au/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Eucalyptus_globulus_globulus.jpg
+  width: 563
+  height: 750
 cedar-of-lebanon:
   file: Cèdre du Liban Barouk 2005.jpg
   author: Olivier BEZES

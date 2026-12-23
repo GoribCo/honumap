@@ -1,6 +1,8 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: Libanon-Zeder
 description: |
   Die Libanon-Zeder ist auf der Flagge des Libanon. Sie wächst in den Bergen des Libanon, Syriens und der südlichen Türkei.
 
   Im Altertum wurden aus ihrem Holz Schiffe und Tempel gebaut.
+
+  Die Karte markiert auch Zypern. Dort wächst eine sehr nahe Verwandte, die Zypern-Zeder.

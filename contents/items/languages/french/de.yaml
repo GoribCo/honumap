@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: Französisch
 facts:
   - label: Sprecher (Erst- und Zweitsprache)
@@ -7,3 +7,5 @@ description: |
   Französisch ist die Hauptsprache Frankreichs, von Teilen Belgiens und der Schweiz und von Québec in Kanada.
 
   In vielen afrikanischen Ländern ist es Amtssprache und wird in Schulen und Verwaltung verwendet, neben einheimischen Sprachen.
+
+  Im Atlas fehlt Montreal, wo ebenfalls die meisten Menschen Französisch sprechen.

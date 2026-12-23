@@ -95,10 +95,11 @@ shape:
     route: [[[22.9, 89.2], [24.1, 89.0]]]   # lines of [latitude, longitude]; the last point gets the arrow
 ```
 
-- `gbif`: `taxon` is the number in the address of the species on gbif.org. `countries` or `within: [west, south, east, north]` keep zoos and gardens out. `size` is the size of the hexagons, from 2 (large) to 5 (small). `min` is the number of records a hexagon needs.
+- `gbif`: `taxon` is the number in the address of the species on gbif.org. `countries` or `within: [west, south, east, north]` keep zoos and gardens out. `size` is the size of the hexagons, from 2 (large) to 5 (small). `min` is the number of records a hexagon needs. Fossils and living collections are left out.
   `taxon: [1, 2]` puts several species together. Always look at the new map: zoo animals and planted trees are common mistakes.
 - `cliopatria`: `name` as in the [Cliopatria data](https://github.com/Seshat-Global-History-Databank/cliopatria), `year` is shown first. The map changes in every year in which the data changes. `first` and `last` (the last year shown) cut off years, because Cliopatria rounds some ends: it shows the Tang until 910, but they ended in 907. Years before our era are negative.
 - `route`: a longitude over 180 crosses the Pacific. Name the study behind the line with `studies:` (`title`, `url`).
+- `without: [HT, IN-WB]` next to a source takes countries or states away where the source is wrong. Write the reason behind it. Norway needs quotes: `"NO"`.
 - `detail: 5000` next to a source makes a smaller file with less detail (metres).
 - After a change: `npm run shapes -- {id}`. Everything again: `npm run shapes -- --all`.
 - Use only sources that allow commercial use, because the site may have ads. GeoEPR and the IUCN range maps do **not**.

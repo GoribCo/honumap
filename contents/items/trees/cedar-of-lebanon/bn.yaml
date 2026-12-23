@@ -1,6 +1,8 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: লেবাননের সিডার
 description: |
   লেবাননের পতাকায় এই গাছের ছবি আছে। জন্মায় লেবানন, সিরিয়া ও দক্ষিণ তুরস্কের পাহাড়ে।
 
   প্রাচীনকালে এর কাঠ দিয়ে জাহাজ ও মন্দির তৈরি হতো।
+
+  মানচিত্রে সাইপ্রাসও আছে; সেখানে জন্মায় এর খুব কাছের আত্মীয়, সাইপ্রাস সিডার।

@@ -4,5 +4,7 @@ group: europe
 shape:
   - tier: native
     atlas: [ stan1290 ]
+    without: [ HT, GY, AD ] # the atlas draws French there too, but people speak Haitian Creole, English and Catalan
   - tier: official
     official: [ stan1290 ]
+    without: [ NE ] # only a working language since 2025

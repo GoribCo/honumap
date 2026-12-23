@@ -1,4 +1,4 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 title: Quellen
 description: Woher die Gebiete auf HonuMap stammen und unter welchen Lizenzen.
 sections:
@@ -12,7 +12,7 @@ sections:
       Ein Land ist markiert, wenn die Listen zu [Islam](https://en.wikipedia.org/wiki/Islam_by_country), [Christentum](https://en.wikipedia.org/wiki/Christianity_by_country) oder [Buddhismus](https://en.wikipedia.org/wiki/Buddhism_by_country) nach Ländern (englisch) mehr als 50 Prozent angeben. Die Bundesstaaten Indiens folgen der Volkszählung von 2011. Wo sich die Listen widersprechen, ist nichts markiert.
   - heading: Geschichte und Wanderungen
     text: |
-      Die meisten alten Grenzen stammen von Cliopatria. Für diese Karte wurden sie vereinfacht und in Schritte von einigen Jahren gebracht. Die Linien der Wanderungen wurden für HonuMap nach veröffentlichten Studien gezeichnet, die auf der Seite jeder Wanderung genannt sind.
+      Die meisten alten Grenzen stammen von Cliopatria. Für diese Karte wurden sie vereinfacht. Die Linien der Wanderungen wurden für HonuMap nach veröffentlichten Studien gezeichnet, die auf der Seite jeder Wanderung genannt sind.
   - heading: Fotos und Aufnahmen
     text: |
       Die Fotos und die gesprochenen Wörter stammen von [Wikimedia Commons](https://commons.wikimedia.org), viele der Wörter aus dessen Projekt [Lingua Libre](https://lingualibre.org). Neben jedem stehen der Name der Person, die es gemacht hat, und die Lizenz. Die Fotos wurden verkleinert, und einige sind am Rand beschnitten.

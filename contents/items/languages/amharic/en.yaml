@@ -1,7 +1,9 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Amharic
 facts:
   - label: Speakers (first and second language)
     value: about 78 million
 description: |
   Amharic comes from the highlands of Ethiopia and is used across the country. It is related to Arabic and Hebrew and has its own script, in which each sign is a syllable.
+
+  The lighter colour shows the rest of Ethiopia, where the government works in Amharic and other languages. The atlas leaves out the capital, Addis Ababa, where most people speak Amharic too.

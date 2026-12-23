@@ -1,4 +1,4 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Māori
 facts:
   - label: Speakers
@@ -7,4 +7,6 @@ description: |
   Polynesian sailors brought this language to New Zealand around 1300. In the 20th century it almost disappeared, because only English was allowed at school.
 
   Then grandparents started “language nests”, where small children heard nothing but Māori. Since 1987 it has been an official language, and many countries have copied the idea.
+
+  The atlas marks nearly the whole country. Most people there speak English at home, and Māori is strongest in the north and east of the North Island.
 sound_means: the harbour of Wellington

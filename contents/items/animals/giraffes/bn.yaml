@@ -1,6 +1,8 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: জিরাফ
 description: |
   জিরাফ সবচেয়ে লম্বা প্রাণী। আফ্রিকার সাভানায় থাকে এবং এমন উঁচু ডালের পাতা খায়, যা আর কোনো প্রাণী নাগাল পায় না।
 
   জিরাফের গলায় হাড় সাতটি, মানুষের সমান।
+
+  সেনেগাল ও গাম্বিয়ায় জিরাফ বিলুপ্ত হয়েছিল। মানচিত্রে সেখানকার জিরাফগুলো ব্যক্তিগত সংরক্ষিত বনে এনে ছাড়া।

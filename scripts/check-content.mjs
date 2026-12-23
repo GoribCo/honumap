@@ -104,6 +104,7 @@ for (const { id, category, file, data, error } of itemFiles()) {
   for (const [i, part] of data.shape.entries()) {
     const kinds = SOURCES.filter(s => s in part)
     if (kinds.length !== 1) errors.push(`${file}data.yaml: shape ${i + 1} needs exactly one of ${SOURCES.join(', ')}`)
+    if (part.without && !(Array.isArray(part.without) && part.without.length && part.without.every(c => typeof c === 'string'))) errors.push(`${file}data.yaml: shape ${i + 1}: without needs a list of ISO codes, such as [HT, "NO"]`)
     if (!tiers.includes(part.tier)) errors.push(`${file}data.yaml: shape ${i + 1}: tier must be one of ${tiers.join(', ')}`)
     if (part.cliopatria && (data.shape.length > 1 || !part.cliopatria.name || !Number.isInteger(part.cliopatria.year) || part.cliopatria.year < (part.cliopatria.first ?? -Infinity) || part.cliopatria.year > (part.cliopatria.last ?? Infinity))) errors.push(`${file}data.yaml: cliopatria needs name and year (shown first, not before first: or after last:), and no other shape beside it`)
     const source = part.source ?? kinds[0]

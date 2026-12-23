@@ -5,6 +5,9 @@ shape:
   - tier: native
     atlas: [ stan1293 ]
     detail: 5000 # metres; a higher number makes a smaller file
+  - tier: native
+    regions: [ NZ ] # the atlas shows only Māori there
+    detail: 5000
   - tier: official
     official: [ stan1293 ]
     detail: 5000 # metres; a higher number makes a smaller file

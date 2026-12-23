@@ -1,4 +1,4 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: French
 facts:
   - label: Speakers (first and second language)
@@ -7,3 +7,5 @@ description: |
   French is the main language of France, of parts of Belgium and Switzerland, and of Quebec in Canada.
 
   In many African countries it is an official language used in schools and government, next to local languages.
+
+  The atlas leaves out Montreal, where most people speak French too.
