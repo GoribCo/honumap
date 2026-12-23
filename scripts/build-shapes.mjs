@@ -130,10 +130,11 @@ const read = {
 const collection = list => JSON.stringify({ type: 'FeatureCollection', features: list.map(f => ({ type: 'Feature', properties: {}, geometry: f.geometry })) })
 
 /**
- * The borders of one state in steps of some years. Each feature is true `from` a year and until before the year `to`.
- * `also` adds a part that Cliopatria lists as a state of its own, before the year `until`.
+ * The borders of one state through time, with every change in the year that Cliopatria gives. Each part of the state is
+ * stored once: true `from` a year and until before the year `to`. `also` adds a part that Cliopatria lists as a state of
+ * its own, before the year `until`. `first` and `last` cut off years, because Cliopatria rounds some ends to its next map.
  */
-async function buildTimes(item, { name, step, year, also, detail = 4000 }) {
+async function buildTimes(item, { name, also, first = -Infinity, last = Infinity, detail = 4000 }) {
   const file = path.join(root, '.data/cliopatria/cliopatria.geojson')
   if (!fs.existsSync(file)) {
     console.log('  downloading Cliopatria')
@@ -142,24 +143,34 @@ async function buildTimes(item, { name, step, year, also, detail = 4000 }) {
     execFileSync('unzip', ['-oq', `${file}.zip`, '-d', path.dirname(file)])
   }
   loaded.cliopatria ??= JSON.parse(fs.readFileSync(file, 'utf-8')).features
-  const rows = loaded.cliopatria.filter(f => f.properties.Name === name)
+  const rowsOf = n => loaded.cliopatria.filter(f => f.properties.Name === n && f.properties.Area >= 1)
+  const rows = rowsOf(name), more = also ? rowsOf(also.name) : []
   if (!rows.length) throw new Error(`Cliopatria has no state named "${name}"`)
-  const first = Math.min(...rows.map(r => r.properties.FromYear)), last = Math.max(...rows.map(r => r.properties.ToYear))
-  const times = [...new Set([first, year, ...Array.from({ length: Math.ceil((last - first) / step) }, (_, i) => first + (i + 1) * step)])].filter(t => t <= last).sort((a, b) => a - b)
-  const features = []
-  times.forEach((t, i) => {
-    const row = rows.find(r => r.properties.FromYear <= t && r.properties.ToYear >= t)
-    const to = times[i + 1] ?? last + 1
-    if (!row) return
-    const more = also && t < also.until && loaded.cliopatria.find(r => r.properties.Name === also.name && r.properties.FromYear <= t && r.properties.ToYear >= t)
-    if (features.at(-1)?.row === row && features.at(-1).to === t && features.at(-1).more === more) features.at(-1).to = to
-    else features.push({ row, more, from: t, to })
+  const find = (list, t) => list.find(r => r.properties.FromYear <= t && r.properties.ToYear >= t)
+  const years = [...new Set([first, also?.until, ...[...rows, ...more].flatMap(r => [r.properties.FromYear, r.properties.ToYear + 1])])]
+    .filter(t => Number.isFinite(t) && t >= first && t <= last).sort((a, b) => a - b)
+  const times = years.flatMap((from, i) => {
+    const row = find(rows, from)
+    return row ? [{ from, to: years[i + 1] ?? last + 1, list: [row, from < (also?.until ?? 0) && find(more, from)].filter(Boolean) }] : []
   })
-  const input = {}
-  features.forEach((f, i) => { input[`t${i}.json`] = collection([f.row, f.more].filter(Boolean)) })
-  const steps = features.map((f, i) => `-i t${i}.json name=t${i} -simplify interval=${detail} keep-shapes -clean -dissolve2 -each 'tier="${item.data.shape[0].tier}", from=${f.from}, to=${f.to}'`).join(' ')
-  const out = await mapshaper.applyCommands(`${steps} -merge-layers target=${features.map((_, i) => `t${i}`).join(',')} force -o out.json format=geojson precision=0.01`, input)
-  const text = String(out['out.json'])
+  // A gap of a few years is a gap in the data, not the end of the state
+  times.forEach((t, i) => { const next = times[i + 1]; if (next && next.from - t.to <= 5) t.to = next.from })
+  const input = Object.fromEntries(times.map((t, i) => [`t${i}.json`, collection(t.list)]))
+  const steps = times.map((_, i) => `-i t${i}.json name=t${i} -simplify interval=${detail} keep-shapes -clean -dissolve2 -o t${i}.out.json format=geojson precision=0.01`).join(' ')
+  const out = await mapshaper.applyCommands(steps, input)
+  // The same part in years that follow each other becomes one part with a longer time
+  const parts = new Map(), done = []
+  times.forEach((t, i) => {
+    const { geometries, features } = JSON.parse(out[`t${i}.out.json`])
+    for (const g of geometries ?? features.map(f => f.geometry)) for (const polygon of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) {
+      const key = JSON.stringify(polygon), part = parts.get(key)
+      if (part?.to === t.from) part.to = t.to
+      else { const fresh = { from: t.from, to: t.to, polygon }; parts.set(key, fresh); done.push(fresh) }
+    }
+  })
+  const groups = Map.groupBy(done, p => `${p.from} ${p.to}`)
+  const features = [...groups.values()].map(g => ({ type: 'Feature', properties: { tier: item.data.shape[0].tier, from: g[0].from, to: g[0].to }, geometry: { type: 'MultiPolygon', coordinates: g.map(p => p.polygon) } }))
+  const text = JSON.stringify({ type: 'FeatureCollection', features })
   fs.writeFileSync(path.join(shapesDir, `${item.id}.geojson`), text)
   return Math.round(text.length / 1024)
 }

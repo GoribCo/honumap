@@ -1,4 +1,4 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "(Delhi Sultanate)", step: 25, year: 1335 }
+    cliopatria: { name: "(Delhi Sultanate)", year: 1335, last: 1526 }

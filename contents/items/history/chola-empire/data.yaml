@@ -1,4 +1,4 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Chola Empire", step: 30, year: 1030 }
+    cliopatria: { name: "Chola Empire", year: 1030 }

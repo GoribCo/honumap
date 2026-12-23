@@ -1,5 +1,5 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Maurya Empire", step: 15, year: -250 }
+    cliopatria: { name: "Maurya Empire", year: -250, last: -185 }
 search: [ "Ashoka", "অশোক" ]

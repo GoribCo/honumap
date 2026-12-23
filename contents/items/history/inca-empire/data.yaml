@@ -2,4 +2,4 @@ local_name: "Tawantinsuyu"
 group: africa-americas
 shape:
   - tier: historical
-    cliopatria: { name: "Inca Empire", step: 10, year: 1515 }
+    cliopatria: { name: "Inca Empire", year: 1515 }

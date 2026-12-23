@@ -105,7 +105,7 @@ for (const { id, category, file, data, error } of itemFiles()) {
     const kinds = SOURCES.filter(s => s in part)
     if (kinds.length !== 1) errors.push(`${file}data.yaml: shape ${i + 1} needs exactly one of ${SOURCES.join(', ')}`)
     if (!tiers.includes(part.tier)) errors.push(`${file}data.yaml: shape ${i + 1}: tier must be one of ${tiers.join(', ')}`)
-    if (part.cliopatria && (data.shape.length > 1 || !part.cliopatria.name || !(part.cliopatria.step > 0) || !Number.isInteger(part.cliopatria.year))) errors.push(`${file}data.yaml: cliopatria needs name, step (years between two maps) and year (shown first), and no other shape beside it`)
+    if (part.cliopatria && (data.shape.length > 1 || !part.cliopatria.name || !Number.isInteger(part.cliopatria.year) || part.cliopatria.year < (part.cliopatria.first ?? -Infinity) || part.cliopatria.year > (part.cliopatria.last ?? Infinity))) errors.push(`${file}data.yaml: cliopatria needs name and year (shown first, not before first: or after last:), and no other shape beside it`)
     const source = part.source ?? kinds[0]
     if (!sources[source]) errors.push(`${file}data.yaml: shape ${i + 1}: source "${source}" is not in sources.yaml`)
   }

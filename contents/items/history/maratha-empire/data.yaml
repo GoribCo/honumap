@@ -1,5 +1,5 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Maratha Empire", step: 12, year: 1773 }
+    cliopatria: { name: "Maratha Empire", year: 1773, last: 1818 }
 search: [ "Borgi", "বর্গি", "Shivaji" ]

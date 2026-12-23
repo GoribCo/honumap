@@ -1,5 +1,5 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Pala Empire", step: 30, year: 827 }
+    cliopatria: { name: "Pala Empire", year: 827 }
 search: [ "Paharpur", "পাহাড়পুর" ]

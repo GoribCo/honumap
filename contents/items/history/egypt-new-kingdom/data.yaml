@@ -1,4 +1,4 @@
 group: africa-americas
 shape:
   - tier: historical
-    cliopatria: { name: "New Kingdom of Egypt", step: 50, year: -1350 }
+    cliopatria: { name: "New Kingdom of Egypt", year: -1350, last: -1070 }

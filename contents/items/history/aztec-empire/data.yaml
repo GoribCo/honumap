@@ -1,4 +1,4 @@
 group: africa-americas
 shape:
   - tier: historical
-    cliopatria: { name: "Aztec Triple Alliance", step: 10, year: 1512 }
+    cliopatria: { name: "Aztec Triple Alliance", year: 1512 }

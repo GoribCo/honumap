@@ -1,9 +1,9 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: Languages of India
 intro: From north to south, two great language families share one country.
 steps:
   - title: Hindi in the north
-    text: Hindi is the mother tongue of northern and central India. The whole country uses it in government, together with English.
+    text: Hindi is the mother tongue of northern and central India. The central government uses it together with English; most states also have an official language of their own.
   - title: Its sisters in the west
     text: Punjabi, Gujarati and Marathi are relatives of Hindi. All of them come from languages close to Sanskrit, but each has its own script or its own way to use one.
   - title: Bangla, Assamese and Odia

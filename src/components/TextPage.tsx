@@ -28,6 +28,7 @@ export default function TextPage({ lang, children }: { lang: string; children: R
             {[['all', 'nav.browse'], ['tours', 'tour.title'], ['play', 'game.title'], ['about', 'nav.about'], ['sources', 'nav.sources'], ['privacy', 'nav.privacy']].map(([p, key]) => <Link key={p} href={`/${lang}/${p}/`} className="hover:underline">{t(key)}</Link>)}
           </nav>
         </div>
+        <p className="mx-auto max-w-5xl px-4 pb-8 text-sm text-dim sm:px-6">© {new Date().getFullYear()} <a href="https://goribco.github.io/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">GoribCo</a> · <a href="https://github.com/GoribCo/honumap" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">GitHub</a></p>
       </footer>
     </div>
   )

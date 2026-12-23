@@ -1,5 +1,5 @@
 # Every text of the interface in one language. A key missing here is shown in the first language.
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 nav.menu: Menu
 nav.close: Close
 nav.main: Main pages
@@ -164,7 +164,7 @@ tierNote.language-area: There is no open map of this people that a site with ads
 tierNote.majority: Whole countries and states are marked, by census results or estimates. Inside them live many people of other religions or of none, and many followers of this religion live outside them.
 tierNote.sightings: The map marks places where somebody has seen and recorded it since 1980. In an empty place it may also live, but nobody has shared a record. A few records can be wrong.
 tierNote.journey: We drew these lines for HonuMap after the studies below. They show the rough direction, not the exact path, and real journeys differ from year to year and from one traveller to the next.
-tierNote.historical: Old borders are never certain. States often had no exact border at all, and researchers disagree. The map shows one simplified version, in steps of some years.
+tierNote.historical: Old borders are never certain. States often had no exact border at all, and researchers disagree. The map shows one simplified version, and a change can be a few years off.
 
 ad.label: Advertisement
 

@@ -1,4 +1,4 @@
 group: west
 shape:
   - tier: historical
-    cliopatria: { name: "Achaemenid Empire", step: 20, year: -480 }
+    cliopatria: { name: "Achaemenid Empire", year: -480, last: -330 }

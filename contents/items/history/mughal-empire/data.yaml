@@ -1,5 +1,5 @@
 group: south-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Mughal Empire", step: 25, year: 1702 }
+    cliopatria: { name: "Mughal Empire", year: 1702, last: 1857 }
 search: [ "Taj Mahal", "Akbar", "তাজমহল", "আকবর" ]

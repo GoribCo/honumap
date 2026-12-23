@@ -1,5 +1,5 @@
 # Every text of the interface in one language. A key missing here is shown in the first language.
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 nav.menu: Menü
 nav.close: Schließen
 nav.main: Hauptseiten
@@ -164,7 +164,7 @@ tierNote.language-area: Es gibt keine offene Karte dieses Volkes, die eine Seite
 tierNote.majority: Markiert sind ganze Länder und Bundesstaaten, nach Volkszählungen oder Schätzungen. Darin leben viele Menschen anderer Religionen oder ohne Religion, und viele Anhänger dieser Religion leben außerhalb.
 tierNote.sightings: Die Karte markiert Orte, an denen jemand es seit 1980 gesehen und erfasst hat. An einem leeren Ort kann es auch leben, aber niemand hat eine Beobachtung geteilt. Einige Beobachtungen können falsch sein.
 tierNote.journey: Diese Linien haben wir für HonuMap nach den unten genannten Studien gezeichnet. Sie zeigen die ungefähre Richtung, nicht den genauen Weg. Echte Wanderungen ändern sich von Jahr zu Jahr und von Tier zu Tier.
-tierNote.historical: Alte Grenzen sind nie sicher. Oft hatten Staaten gar keine genaue Grenze, und die Fachleute sind sich uneinig. Die Karte zeigt eine vereinfachte Fassung, in Schritten von einigen Jahren.
+tierNote.historical: Alte Grenzen sind nie sicher. Oft hatten Staaten gar keine genaue Grenze, und die Fachleute sind sich uneinig. Die Karte zeigt eine vereinfachte Fassung, und eine Änderung kann um ein paar Jahre danebenliegen.
 
 ad.label: Anzeige
 

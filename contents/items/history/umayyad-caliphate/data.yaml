@@ -1,4 +1,4 @@
 group: west
 shape:
   - tier: historical
-    cliopatria: { name: "Umayyad Caliphate", step: 10, year: 735 }
+    cliopatria: { name: "Umayyad Caliphate", year: 735, first: 661, last: 750 }

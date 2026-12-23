@@ -1,6 +1,8 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 name: British Empire
 description: |
   After the First World War the British Empire covered almost a quarter of the land on Earth. It grew with trade, war and settlers, and it moved people across the oceans, many of them by force.
 
   Bengal came under the East India Company after the battle of Plassey in 1757. India and Pakistan became independent in 1947, and most of the empire followed within twenty-five years. English is spoken around the world because of it.
+
+  The last years on the slider show what was left: many African colonies until the 1960s, Hong Kong until 1997. Ireland leaves the map in 1922, when it became the Irish Free State. Canada and South Africa leave in 1932 and Australia in 1942, after their parliaments had become equal to the British one.

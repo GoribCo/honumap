@@ -2,4 +2,4 @@ local_name: "漢"
 group: east-asia
 shape:
   - tier: historical
-    cliopatria: { name: "Han Dynasty", step: 30, year: 100 }
+    cliopatria: { name: "Han Dynasty", year: 100, last: 220 }

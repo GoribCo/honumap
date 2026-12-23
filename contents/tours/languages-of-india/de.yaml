@@ -1,9 +1,9 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 name: Die Sprachen Indiens
 intro: Von Nord nach Süd teilen sich zwei große Sprachfamilien ein Land.
 steps:
   - title: Hindi im Norden
-    text: Hindi ist die Muttersprache Nord- und Zentralindiens. Das ganze Land verwendet es in der Verwaltung, zusammen mit Englisch.
+    text: Hindi ist die Muttersprache Nord- und Zentralindiens. Die Zentralregierung verwendet es zusammen mit Englisch; die meisten Bundesstaaten haben auch eine eigene Amtssprache.
   - title: Seine Schwestern im Westen
     text: Punjabi, Gujarati und Marathi sind Verwandte des Hindi. Alle stammen von Sprachen ab, die dem Sanskrit nahestehen, aber jede hat ihre eigene Schrift oder ihre eigene Art, eine zu verwenden.
   - title: Bangla, Assamesisch und Oriya
