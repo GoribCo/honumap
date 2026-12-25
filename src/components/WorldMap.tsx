@@ -43,14 +43,29 @@ function arrow(color: string) {
   return g.getImageData(0, 0, 44, 44)
 }
 
+/** How far a place may be from the middle of a town to be "near" it, in km. */
+const REACH: Record<string, number> = { city: 30, town: 15, village: 6 }
+/** The nearest town to a place, among those that the base map has loaded. */
+function townAt(m: GLMap, [lng, lat]: [number, number], lang: string) {
+  let best = '', least = Infinity
+  for (const { properties: p, geometry: g } of m.getSource('openmaptiles') ? m.querySourceFeatures('openmaptiles', { sourceLayer: 'place' }) : []) {
+    if (g.type !== 'Point' || !(p.class in REACH)) continue
+    const x = ((g.coordinates[0] - lng + 540) % 360) - 180
+    const km = 111.2 * Math.hypot(x * Math.cos((lat * Math.PI) / 180), g.coordinates[1] - lat)
+    if (km <= REACH[p.class] && km < least) { least = km; best = p[`name:${lang}`] ?? p.name_en ?? p['name:latin'] ?? p.name ?? '' }
+  }
+  return best
+}
+
 const middle = (): [number, number] => { const p = padding(); return [(p.left - p.right) / 2, (p.top - p.bottom) / 2] }
 
-export default function WorldMap({ shown, start, label, hereText, here, year, framed, onReady, onMove, onPick, onHere, onFail, onBusy, onBroken }: {
+export default function WorldMap({ shown, start, label, hereText, here, year, framed, onReady, onMove, onPick, onHere, onNear, onFail, onBusy, onBroken }: {
   shown: Shown[]; start: Camera | null; label: string; hereText: string
   here: [lng: number, lat: number] | null // the place of "What is here?"
   year: number | null // for shapes whose borders change
   framed?: boolean // on another website: scrolling the page must not zoom the map
   onHere: (at: [lng: number, lat: number]) => void
+  onNear: (town: string) => void // the town next to `here`, or ''
   onReady: (h: MapHandle) => void; onMove: (c: Camera) => void; onPick: (id: string) => void
   onFail: (item: Item) => void; onBusy: (busy: boolean) => void; onBroken: () => void
 }) {
@@ -185,6 +200,17 @@ export default function WorldMap({ shown, start, label, hereText, here, year, fr
     marker.current?.remove()
     marker.current = here && map.current && MarkerClass.current ? new MarkerClass.current({ color: '#0b6b50' }).setLngLat(here).addTo(map.current) : null
   }, [here, styled])
+
+  // Its town: from what is loaded now, and again when the map has come to rest there
+  useEffect(() => {
+    const m = map.current
+    onNear('')
+    if (!here || !m || !styled) return
+    const find = () => { const town = townAt(m, here, document.documentElement.lang); if (town) onNear(town) }
+    find()
+    m.once('idle', find)
+    return () => { m.off('idle', find) }
+  }, [here, styled, onNear])
 
   useEffect(() => { if (styled) map.current?.setProjection({ type: view === 'globe' ? 'globe' : 'mercator' }) }, [view, styled])
 

@@ -55,6 +55,9 @@ map.noPlace: Dein Browser hat deinen Ort nicht verraten. Tippe stattdessen auf d
 map.locate: Meinen Ort zeigen
 
 here.title: Was ist hier?
+here.near: "nahe {name}"
+here.sea: Offenes Meer
+here.disputed: Umstrittenes Gebiet
 here.none: Der Honuman hat für diesen Ort noch nichts. Versuch einen Ort an Land in der Nähe.
 here.failed: Die Liste konnte nicht geladen werden. Prüfe deine Verbindung und tippe noch einmal.
 here.official: Amtssprache

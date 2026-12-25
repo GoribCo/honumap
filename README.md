@@ -116,7 +116,7 @@ A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is
 
 - **Links:** `?show=a,b` with `&zoom=`, `&at=`, `&year=`, and `?tour={id}&step=2`.
 - **Start:** without a link the map starts with the visitor's browser language, if it is on the map (English is skipped, because so many people everywhere use it). Otherwise it starts with the main language around the city of their time zone (`Asia/Dhaka` → Bangla), else with `start:` in `contents/site/data.yaml`. All of it happens in the browser with `start.json`, made at build time from `src/assets/zones.json`. `npm run zones` writes that file again from the tz database of macOS or Linux, after a new tz release. India has one time zone, `Asia/Kolkata`, so the time zone alone gives Bangla anywhere in India.
-- **What is here?** A click on an empty place lists everything there. It uses `here.json`, a grid of 0.25° made at build time.
+- **What is here?** A click on an empty place lists everything there. It uses `here.json`, a grid of 0.25° made at build time. Above the list stands the country, from `public/borders.json` (`npm run borders`, Natural Earth), and the nearest town that the base map has loaded. Where Natural Earth marks an area as disputed, no country is named.
 - **Guess the map** (`/en/play/`): each day the same five maps for everybody.
 - **Favourites** are kept in the browser only.
 - **Share** gives the link, a picture, or code to show the map on another website (`/en/embed/`).

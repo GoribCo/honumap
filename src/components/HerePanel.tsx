@@ -5,14 +5,15 @@ import Icon from './Icon'
 import { useI18n } from './I18n'
 import { colOf, covers, rowOf, type Grid } from '@/lib/grid'
 import type { Category, Item } from '@/lib/types'
+import { countryAt, countryName } from '@/lib/place'
 import { asset } from '@/lib/url'
 
 let grid: Promise<Grid> | undefined
 const loadGrid = () => (grid ??= fetch(asset('/here.json')).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json() }).catch(e => { grid = undefined; throw e }))
 
 /** "What is here?": everything of the site that is found around one place. */
-export default function HerePanel({ at, items, categories, shown, onToggle, onClose }: {
-  at: [lng: number, lat: number]; items: Item[]; categories: Category[]; shown: { id: string; color: string }[]; onToggle: (id: string) => void; onClose: () => void
+export default function HerePanel({ at, near, items, categories, shown, onToggle, onClose }: {
+  at: [lng: number, lat: number]; near: string /* the next town, or '' */; items: Item[]; categories: Category[]; shown: { id: string; color: string }[]; onToggle: (id: string) => void; onClose: () => void
 }) {
   const { t, lang } = useI18n()
   const [data, setData] = useState<Grid | null>()
@@ -21,6 +22,15 @@ export default function HerePanel({ at, items, categories, shown, onToggle, onCl
     loadGrid().then(g => { if (!gone) setData(g) }, () => { if (!gone) setData(null) })
     return () => { gone = true }
   }, [at])
+  const [country, setCountry] = useState('')
+  useEffect(() => {
+    let gone = false
+    setCountry('')
+    countryAt(at).then(c => { if (!gone) setCountry(c) }, () => {}) // without it, the coordinates are still there
+    return () => { gone = true }
+  }, [at])
+  const land = country === 'sea' || country === 'disputed' ? t(`here.${country}`) : country && countryName(country, lang)
+  const place = [land, near && t('here.near', { name: near })].filter(Boolean).join(', ')
   const [lng, lat] = at
   const row = rowOf(lat), col = colOf(lng)
   const here = data ? items.flatMap(item => {
@@ -34,6 +44,7 @@ export default function HerePanel({ at, items, categories, shown, onToggle, onCl
       <div className="flex items-center gap-2 border-b border-line py-2 ps-4 pe-2">
         <div className="min-w-0 flex-1">
           <h2 className="text-xl font-bold leading-tight">{t('here.title')}</h2>
+          {place && <p className="font-bold">{place}</p>}
           <p className="text-sm text-dim">{degrees(lat, 'here.north', 'here.south')}, {degrees(lng, 'here.east', 'here.west')}</p>
         </div>
         <button type="button" className="icon-button" aria-label={t('nav.close')} onClick={onClose}><Icon name="close" /></button>

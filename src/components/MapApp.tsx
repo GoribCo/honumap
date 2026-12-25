@@ -40,6 +40,7 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
   const [broken, setBroken] = useState(false)
   const [message, setMessage] = useState('')
   const [here, setHere] = useState<[lng: number, lat: number] | null>(null)
+  const [near, setNear] = useState('') // the town next to `here`
   const [tour, setTour] = useState<{ id: string; step: number } | null>(null)
   const guide = tour && tours.find(x => x.id === tour.id)
   const [wanted, setYear] = useState<number | null>(null)
@@ -178,7 +179,7 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
   return (
     <div ref={root} className={`${embed ? '' : 'has-panel '}fixed inset-x-0 top-0 overflow-hidden bg-soft ${embed ? 'bottom-0' : 'bottom-(--bar)'}`}>
       {camera !== undefined && !broken && (
-        <WorldMap shown={shown} start={camera} label={t('map.label')} hereText={t('here.title')} here={here} year={year} framed={embed} onHere={embed ? () => {} : setHere} onBusy={setBusy} onBroken={() => setBroken(true)}
+        <WorldMap shown={shown} start={camera} label={t('map.label')} hereText={t('here.title')} here={here} year={year} framed={embed} onHere={embed ? () => {} : setHere} onNear={setNear} onBusy={setBusy} onBroken={() => setBroken(true)}
           onFail={i => { setMessage(t('map.failed', { name: i.name })); setPicks(ps => ps.filter(p => p.id !== i.id)) }}
           onPick={id => { setHere(null); setActive(id) }} onMove={c => { last.current = c; write(picksNow.current) }}
           onReady={h => { handle.current = h; const trip = tourNow.current; if (trip) { const s = tours.find(x => x.id === trip.id)!.steps[trip.step]; return h.goTo([s.at[1], s.at[0]], s.zoom - (innerWidth < 768 ? 1 : 0)) } if (!camera && picksNow.current.length) h.fit(union(picksNow.current.map(p => byId.get(p.id)!.bounds))) }} />
@@ -214,7 +215,7 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
 
       {/* What is on the map, and the chosen one in detail. At the bottom on phones, on the left on big screens */}
       <div ref={panel} className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex flex-col gap-2 md:inset-x-auto md:bottom-4 md:start-[max(0.75rem,env(safe-area-inset-left))] md:top-20 md:w-80 lg:bottom-8 lg:w-90">
-        {here && <HerePanel at={here} items={items} categories={categories} shown={shown.map(s => ({ id: s.item.id, color: s.color }))} onToggle={id => toggle(id, false)} onClose={() => setHere(null)} />}
+        {here && <HerePanel at={here} near={near} items={items} categories={categories} shown={shown.map(s => ({ id: s.item.id, color: s.color }))} onToggle={id => toggle(id, false)} onClose={() => setHere(null)} />}
         {guide && !here && <TourPanel slider={span && <TimeSlider from={span.from} to={span.to} year={year!} onYear={setYear} />} tour={guide} step={tour.step} shown={shown} onStep={goStep} onClose={endTour} />}
         {!here && !guide && <section aria-label={item?.name ?? t('map.shown')} className="card pointer-events-auto flex max-h-[55dvh] flex-col rounded-b-none md:max-h-full md:rounded-b-xl">
           {/* Big screens: names use the whole width and Share follows the last one. Phones: names scroll beside Share.

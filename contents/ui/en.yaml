@@ -55,6 +55,9 @@ map.noPlace: Your browser did not give your place. Tap the map instead.
 map.locate: Show my place
 
 here.title: What is here?
+here.near: "near {name}"
+here.sea: Open sea
+here.disputed: Disputed area
 here.none: The honuman has nothing for this place yet. Try a place on land nearby.
 here.failed: The list could not be loaded. Check your connection and tap again.
 here.official: official language
