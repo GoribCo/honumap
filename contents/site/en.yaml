@@ -1,3 +1,17 @@
-version: 1 # raise it when the meaning of a text here changes; the other languages then show as out of date
+version: 2 # raise it when the meaning of a text here changes; the other languages then show as out of date
 tagline: A whole world of information, mapped by one honuman
-description: See on one world map where languages are spoken, where peoples live, and where animals, birds, fish and trees are found.
+# After the name, in search results and shared links. About 60 letters are shown.
+title: "Interactive World Map of Languages, Peoples, History & Wildlife"
+# Under the title in search results. About 160 letters are shown.
+description: "Free interactive world map of languages, peoples, religions, history, animals, birds, fish, trees and journeys, and which are at risk. With tours and a daily map game."
+# In the menu of the map, for readers without JavaScript, for search engines and in llms.txt.
+intro: "HonuMap is a free interactive world map. It shows where languages are spoken, where peoples live and which religion most people follow, how far old empires reached, where animals, birds, fish and trees have been recorded, and which way animals and people travelled."
+features:
+  - text: "Compare up to five things on one map, across country borders"
+  - text: "Flat map or globe"
+  - text: "Guided tours that move the map and tell a short story at every stop"
+  - text: "“Guess the map”, a game with five new questions every day"
+  - text: "A year slider for the changing borders of old empires"
+  - text: "“What is here?”: tap a place to see everything on the site that is found there"
+  - text: "An “At risk” filter for endangered languages and wildlife"
+  - text: "Free and without an account"

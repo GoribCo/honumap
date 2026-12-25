@@ -37,7 +37,7 @@ When `en.yaml` is at version 2 and `hi.yaml` still says 1, `npm run check` names
 |---|---|
 | `contents/items/{category}/{id}/` | One thing on the map. The folder name is its address: `bangla/` → `/en/languages/bangla/` and `?show=bangla` |
 | `contents/categories/` | The types in the top bar (Languages, Animals …) and their groups (Big cats …) |
-| `contents/site/` | Name, tagline, site languages, what the map shows first |
+| `contents/site/` | Name, tagline, site languages, what the map shows first, and the texts for search engines |
 | `contents/ui/` | Every button and label |
 | `contents/pages/{id}/` | About, Sources, Privacy |
 | `contents/tours/{id}/` | A guided tour: steps with a text, what to show and where to look |
@@ -126,6 +126,13 @@ A text with a colon and a space (`: `) needs quotes. In Hindi the joke animal is
 Push to `main` on GitHub, then choose **Settings → Pages → Source: GitHub Actions**. `.github/workflows/deploy.yml` checks, builds and publishes on every push. A mistake in `contents/` stops it, and the old version stays online.
 
 Own domain: set it in **Settings → Pages → Custom domain** and run the workflow again. All addresses follow.
+
+## Search engines and AI answer engines
+
+The title, description, `intro:` and `features:` in `contents/site/` go into the search results, the structured data (JSON-LD), the menu of the map, the page without JavaScript and `llms.txt`. `sitemap.xml`, `robots.txt` and `llms.txt` are made at build time. The dates in the sitemap are those of the last commit of each content file, so the workflow fetches the whole git history; without it there are no dates.
+
+- **Google Search Console:** add the property as a "URL prefix" with the full address, choose "HTML tag", and put what stands in its `content="…"` into `google_verification:` in `contents/site/data.yaml`. After the next deployment, press Verify and submit `sitemap.xml`.
+- **`robots.txt` counts only at the root of a domain.** Under `goribco.github.io/honumap/` crawlers do not look for it; without one at `goribco.github.io/robots.txt` everything is allowed. So submit the sitemap by hand, or put a `robots.txt` with the `Sitemap:` line into the repository `goribco.github.io`. With an own domain it works by itself.
 
 ## As an app on phones and tablets
 

@@ -9,6 +9,7 @@ nav.about: परिचय
 nav.sources: स्रोत
 nav.privacy: निजता
 nav.skip: सीधे सामग्री पर जाएँ
+nav.logo: "{site} का लोगो"
 
 install.button: ऐप इंस्टॉल करें
 install.ios: Safari में शेयर दबाएँ (शायद ••• बटन के पीछे), फिर “Add to Home Screen” चुनें।

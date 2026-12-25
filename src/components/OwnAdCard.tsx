@@ -20,7 +20,7 @@ export default function OwnAdCard({ ads, category, className = '' }: { ads: OwnA
       <p className="mb-1.5 text-sm text-dim">{t('ad.label')}</p>
       {/* rel="sponsored": Google asks for it on paid links */}
       <a href={ad.link} target="_blank" rel="sponsored noopener" className="group block overflow-hidden rounded-lg border border-line">
-        <img src={asset(`/ads/${ad.image}`)} alt="" loading="lazy" className="aspect-video w-full object-cover" />
+        <img src={asset(`/ads/${ad.image}`)} alt={ad.title} loading="lazy" className="aspect-video w-full object-cover" />
         <span className="block p-3">
           <strong className="block leading-snug">{ad.title}</strong>
           {ad.text && <span className="mt-0.5 block text-dim">{ad.text}</span>}

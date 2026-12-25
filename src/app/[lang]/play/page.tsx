@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { alternates } from '@/components/Document'
+import { pageMetadata } from '@/components/Document'
 import Game from '@/components/Game'
 import TextPage from '@/components/TextPage'
 import { getCategories, getDict, getRows, getSite } from '@/lib/content'
@@ -9,7 +9,7 @@ type Props = { params: Promise<{ lang: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang } = await params
   const d = getDict(lang)
-  return { title: d['game.title'], description: d['game.intro'], alternates: alternates(lang, l => `/${l}/play/`) }
+  return pageMetadata(lang, l => `/${l}/play/`, { title: d['game.title'], description: d['game.intro'] })
 }
 
 export default async function Page({ params }: Props) {

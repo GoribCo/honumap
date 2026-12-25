@@ -4,6 +4,7 @@ import path from 'path'
 import { parse } from 'yaml'
 import type { Bounds, Category, Dict, ItemPage, OwnAd, Page, Photo, Sound, Source, Text, Tour } from './types'
 import config from '@/config'
+import { lastChange } from './changed'
 import { readUnit } from './units.mjs'
 
 // Every loader of contents/. Runs at build time only.
@@ -29,7 +30,7 @@ interface RawItem {
   facts?: { label: Text; value: Text }[]
   studies?: { title: string; url: string }[]
 }
-interface RawSite { name: string; tagline: Text; description: Text; languages: Text; start: string[]; max_shown: number; email?: string }
+interface RawSite { name: string; tagline: Text; title: Text; description: Text; intro: Text; features?: { text: Text }[]; google_verification?: string; languages: Text; start: string[]; max_shown: number; email?: string }
 
 const rawSite = () => unit<RawSite>('site', Object.keys(load<RawSite>('site/data.yaml').languages))
 export const getLanguages = () => Object.entries(load<RawSite>('site/data.yaml').languages).map(([code, name]) => ({ code, name }))
@@ -39,7 +40,7 @@ const tr = (v: Text | undefined, lang: string) => v?.[lang] || v?.[defaultLang()
 
 export function getSite(lang: string) {
   const s = rawSite()
-  return { name: s.name, tagline: tr(s.tagline, lang), description: tr(s.description, lang), start: s.start ?? [], max: Math.min(5, s.max_shown ?? 5), email: s.email ?? '' }
+  return { name: s.name, tagline: tr(s.tagline, lang), title: tr(s.title, lang), description: tr(s.description, lang), intro: tr(s.intro, lang), features: (s.features ?? []).map(f => tr(f.text, lang)), googleVerification: s.google_verification ?? '', start: s.start ?? [], max: Math.min(5, s.max_shown ?? 5), email: s.email ?? '' }
 }
 export const getDict = (lang: string): Dict => Object.fromEntries(Object.entries(unit<Record<string, Text>>('ui')).map(([k, v]) => [k, tr(v, lang)]))
 
@@ -133,7 +134,7 @@ function readItems(lang: string): ItemPage[] {
         }).concat(raw.at_risk ? sources.filter(s => s.id === (category === 'languages' ? 'glottolog' : 'esa')) : []).filter((s, i, all) => all.findIndex(x => x.url === s.url) === i),
         studies: raw.studies ?? [],
         codes: raw.codes ?? [],
-        date: new Date(Math.max(...fs.readdirSync(path.join(folder, id)).map(x => fs.statSync(path.join(folder, id, x)).mtimeMs))).toISOString().slice(0, 10),
+        date: lastChange(`contents/items/${f}/data.yaml`, `contents/items/${f}/${lang}.yaml`, `public/shapes/${id}.geojson`),
       }]
     }).sort((a, b) => a.name.localeCompare(b.name, lang))
   })

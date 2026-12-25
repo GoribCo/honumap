@@ -24,7 +24,7 @@ const folder = name => {
   try { return unit(name) } catch (e) { errors.push(e.message.replace(contentDir, 'contents')); return {} }
 }
 const categories = folder('categories'), sources = load('sources.yaml'), ui = folder('ui')
-for (const f of ['site', 'ads']) folder(f)
+folder('ads')
 const tiers = Object.keys(ui).filter(k => k.startsWith('tier.')).map(k => k.slice(5))
 if (!languages.length) errors.push('contents/site.yaml: no languages')
 
@@ -62,6 +62,11 @@ for (const [id, c] of Object.entries(categories)) {
   localized('contents/categories/', `${id}: name`, c.name)
   for (const [g, name] of Object.entries(c.groups ?? {})) localized('contents/categories/', `${id}: groups: ${g}`, name)
 }
+
+const about = folder('site')
+for (const k of ['tagline', 'title', 'description', 'intro']) localized('contents/site/', k, about[k])
+for (const [i, f] of (about.features ?? []).entries()) localized('contents/site/', `features ${i + 1}: text`, f.text)
+if (site.google_verification && !/^[\w-]+$/.test(site.google_verification)) errors.push('contents/site/data.yaml: google_verification: put only what stands in content="…" here, not the whole tag')
 
 const seen = new Map()
 /** Language code → the language that has it, for the start of the map. */

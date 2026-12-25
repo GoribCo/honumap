@@ -15,7 +15,7 @@ import { asset } from '@/lib/url'
 export const MENU_ID = 'site-menu'
 
 /** The ☰ button (big screens) and the menu that slides in from the side: pages, site language, colours and map view. */
-export default function SiteMenu({ siteName, home }: { siteName: string; home: string }) {
+export default function SiteMenu({ siteName, home, children }: { siteName: string; home: string; children?: React.ReactNode }) {
   const { t, lang, languages } = useI18n()
   const { preference, setPreference } = useTheme()
   const view = useMapView()
@@ -53,7 +53,7 @@ export default function SiteMenu({ siteName, home }: { siteName: string; home: s
         className="m-0 h-dvh max-h-none w-80 max-w-[85vw] overscroll-contain bg-page text-ink shadow-2xl backdrop:bg-black/40">
         <div className="flex min-h-full flex-col gap-6 p-4 pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))]">
           <div className="flex items-center justify-between">
-            <span className="flex items-center gap-2 font-head text-2xl font-bold"><img src={asset('/logo.svg')} alt="" width="36" height="36" />{siteName}</span>
+            <span className="flex items-center gap-2 font-head text-2xl font-bold"><img src={asset('/logo.svg')} alt={t('nav.logo', { site: siteName })} width="36" height="36" />{siteName}</span>
             <button type="button" className="icon-button" aria-label={t('nav.close')} onClick={() => dialog.current?.close()}><Icon name="close" /></button>
           </div>
           <nav className="flex flex-col">
@@ -72,6 +72,7 @@ export default function SiteMenu({ siteName, home }: { siteName: string; home: s
             {choice<ThemePreference>(t('settings.theme'), [['system', t('theme.system')], ['light', t('theme.light')], ['dark', t('theme.dark')]], preference, setPreference)}
             {choice<MapView>(t('settings.view'), [['flat', t('view.flat')], ['globe', t('view.globe')]], view, setMapView)}
           </div>
+          {children && <div className="border-t border-line pt-5">{children}</div>}
         </div>
       </dialog>
     </>

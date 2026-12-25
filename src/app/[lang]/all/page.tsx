@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 import Browse from '@/components/Browse'
-import { alternates } from '@/components/Document'
+import { pageMetadata } from '@/components/Document'
 import TextPage from '@/components/TextPage'
-import { getCategories, getDict, getRows, getSite } from '@/lib/content'
+import { getCategories, getDict, getRows } from '@/lib/content'
 
 type Props = { params: Promise<{ lang: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang } = await params
-  return { title: getDict(lang)['nav.browse'], description: getSite(lang).description, alternates: alternates(lang, l => `/${l}/all/`) }
+  return pageMetadata(lang, l => `/${l}/all/`, { title: getDict(lang)['nav.browse'] })
 }
 
 export default async function Page({ params }: Props) {

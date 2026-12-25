@@ -9,6 +9,7 @@ nav.about: Über uns
 nav.sources: Quellen
 nav.privacy: Datenschutz
 nav.skip: Zum Inhalt springen
+nav.logo: "Logo von {site}"
 
 install.button: App installieren
 install.ios: Tippe in Safari auf Teilen (vielleicht hinter der Taste •••) und dann auf „Zum Home-Bildschirm“.

@@ -20,3 +20,7 @@ max_shown: 5
 
 # Optional. Shown on the About page.
 email: ""
+
+# Optional. Proof for Google Search Console that the site is yours: choose "HTML tag" there and put only its content="…" here,
+# not the whole tag. It is then in the <head> of every page.
+google_verification: ""

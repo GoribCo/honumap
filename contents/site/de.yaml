@@ -1,3 +1,14 @@
-version: 1 # the version of en.yaml that this translation follows
+version: 2 # the version of en.yaml that this translation follows
 tagline: Eine ganze Welt voller Wissen, kartiert von einem Honuman
-description: Sieh auf einer Weltkarte, wo welche Sprachen gesprochen werden, wo Völker leben und wo Tiere, Vögel, Fische und Bäume vorkommen.
+title: "Interaktive Weltkarte der Sprachen, Völker, Geschichte und Tiere"
+description: "Kostenlose interaktive Weltkarte zu Sprachen, Völkern, Religionen, Geschichte, Tieren, Vögeln, Fischen, Bäumen und Wanderungen, und was davon bedroht ist. Mit Rundgängen und täglichem Kartenspiel."
+intro: "HonuMap ist eine kostenlose interaktive Weltkarte. Sie zeigt, wo welche Sprachen gesprochen werden, wo Völker leben und welcher Religion die meisten Menschen angehören, wie weit alte Reiche reichten, wo Tiere, Vögel, Fische und Bäume erfasst wurden und welche Wege Tiere und Menschen gezogen sind."
+features:
+  - text: "Bis zu fünf Dinge auf einer Karte vergleichen, über Ländergrenzen hinweg"
+  - text: "Flache Karte oder Globus"
+  - text: "Rundgänge, bei denen sich die Karte von selbst bewegt und an jedem Halt eine kurze Geschichte erzählt"
+  - text: "„Errate die Karte“, ein Spiel mit fünf neuen Fragen an jedem Tag"
+  - text: "Ein Jahresregler für die wechselnden Grenzen alter Reiche"
+  - text: "„Was ist hier?“: auf einen Ort tippen und alles sehen, was es dort von dieser Website gibt"
+  - text: "Der Filter „Gefährdet“ für bedrohte Sprachen, Tiere und Vögel"
+  - text: "Kostenlos und ohne Konto"

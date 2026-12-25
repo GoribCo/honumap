@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { alternates } from './Document'
+import { pageMetadata } from './Document'
 import SourceList from './SourceList'
 import TextPage, { Paragraphs } from './TextPage'
 import { getDict, getPage, getSite, getSources, type PageId } from '@/lib/content'
@@ -8,7 +8,7 @@ import { getDict, getPage, getSite, getSources, type PageId } from '@/lib/conten
 export const contentMetadata = (id: PageId) => async ({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> => {
   const { lang } = await params
   const { title, description } = getPage(id, lang)
-  return { title, description, alternates: alternates(lang, l => `/${l}/${id}/`) }
+  return pageMetadata(lang, l => `/${l}/${id}/`, { title, description })
 }
 
 export default function ContentPage({ id, lang }: { id: PageId; lang: string }) {

@@ -9,6 +9,7 @@ nav.about: About
 nav.sources: Sources
 nav.privacy: Privacy
 nav.skip: Skip to the content
+nav.logo: "{site} logo"
 
 install.button: Install the app
 install.ios: In Safari, tap Share (perhaps behind the ••• button) and then “Add to Home Screen”.

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { alternates, homeOf } from '@/components/Document'
+import { homeOf, MAKER, pageMetadata } from '@/components/Document'
 import Heart from '@/components/Heart'
 import GoogleAd from '@/components/GoogleAd'
 import Icon from '@/components/Icon'
@@ -23,9 +23,8 @@ export const generateStaticParams = () => getLanguages().flatMap(l => getItems(l
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, category: page, slug } = await params
   const item = getItems(lang).find(i => i.id === slug)!
-  const title = translator(getDict(lang), lang)('item.where', { name: item.name })
-  const images = [{ url: absUrl(`/og/${lang}/${slug}.png`), width: 1200, height: 630 }]
-  return { title, description: item.intro, alternates: alternates(lang, l => `/${l}/${page}/${slug}/`), openGraph: { title, description: item.intro, type: 'article', images } }
+  const t = translator(getDict(lang), lang)
+  return pageMetadata(lang, l => `/${l}/${page}/${slug}/`, { title: t('item.where', { name: item.name }), description: item.intro, type: 'article', image: slug, imageAlt: t('item.mapOf', { name: item.name }) })
 }
 
 export default async function Page({ params }: Props) {
@@ -41,7 +40,7 @@ export default async function Page({ params }: Props) {
   return (
     <TextPage lang={lang}>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
-        { '@type': 'Article', headline: t('item.where', { name: item.name }), description: item.intro, inLanguage: lang, image: absUrl(`/og/${lang}/${slug}.png`), url: absUrl(item.url), isPartOf: { '@id': absUrl('/#site') } },
+        { '@type': 'Article', headline: t('item.where', { name: item.name }), description: item.intro, inLanguage: lang, image: absUrl(`/og/${lang}/${slug}.png`), url: absUrl(item.url), isPartOf: { '@id': absUrl('/#site') }, author: { '@id': MAKER }, publisher: { '@id': MAKER }, isAccessibleForFree: true, ...(item.date && { dateModified: item.date }) },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: category.name, item: absUrl(`/${lang}/${page}/`) }, { '@type': 'ListItem', position: 2, name: item.name }] },
       ] }} />
       <p className="mb-1"><Link href={`/${lang}/${page}/`} className="link">{category.name}</Link></p>

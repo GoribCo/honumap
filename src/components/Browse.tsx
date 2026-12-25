@@ -14,12 +14,13 @@ export type BrowseItem = Pick<Item, 'id' | 'category' | 'group' | 'name' | 'loca
 const picture = (id: string) => asset(`/picture/${id}.webp`)
 
 function Rows({ items, under }: { items: BrowseItem[]; under: (i: BrowseItem) => string }) {
+  const { t } = useI18n()
   return (
     <ul className="grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
       {items.map(i => (
         <li key={i.id}>
           <Link href={i.url} prefetch={false} className="-mx-2 flex items-center gap-3 rounded-lg p-2 hover:bg-soft">
-            <img src={picture(i.id)} alt="" loading="lazy" width="1200" height="630" className="h-12 w-20 shrink-0 rounded border border-line object-cover" />
+            <img src={picture(i.id)} alt={t('item.mapOf', { name: i.name })} loading="lazy" width="1200" height="630" className="h-12 w-20 shrink-0 rounded border border-line object-cover" />
             <span className="min-w-0 leading-snug"><strong className="block">{i.name}</strong>{under(i) && <span className="block truncate text-sm text-dim">{under(i)}</span>}</span>
           </Link>
         </li>
@@ -75,7 +76,7 @@ export default function Browse({ items, categories, category }: { items: BrowseI
           {categories.map(c => (
             <li key={c.id}>
               <Link href={`/${lang}/${c.id}/`} className="block h-full overflow-hidden rounded-xl border border-line hover:bg-soft">
-                <img src={picture(c.cover)} alt="" width="1200" height="630" className="aspect-[1200/630] w-full border-b border-line object-cover" />
+                <img src={picture(c.cover)} alt={t('item.mapOf', { name: items.find(i => i.id === c.cover)!.name })} width="1200" height="630" className="aspect-[1200/630] w-full border-b border-line object-cover" />
                 <span className="block px-3 py-2.5">
                   <span className="flex items-baseline justify-between gap-2"><strong className="font-head text-lg leading-tight sm:text-xl">{c.name}</strong><span className="text-dim">{c.count.toLocaleString(lang)}</span></span>
                   <span className="mt-0.5 line-clamp-2 text-sm text-dim">{items.filter(i => i.category === c.id).slice(0, 5).map(i => i.name).join(', ')}</span>

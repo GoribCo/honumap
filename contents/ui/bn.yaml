@@ -9,6 +9,7 @@ nav.about: পরিচিতি
 nav.sources: তথ্যের উৎস
 nav.privacy: গোপনীয়তা
 nav.skip: মূল লেখায় যান
+nav.logo: "{site} লোগো"
 
 install.button: অ্যাপ হিসেবে রাখুন
 install.ios: সাফারিতে শেয়ার বোতামে চাপুন (••• বোতামের ভেতরেও থাকতে পারে), তারপর “Add to Home Screen” বেছে নিন।

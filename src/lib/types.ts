@@ -30,7 +30,7 @@ export interface Item {
   risk: string // '' or the key of a risk.… text
   url: string // /en/languages/bangla/
 }
-export interface ItemPage extends Item { description: string[]; note: string; sources: Source[]; studies: { title: string; url: string }[]; date: string; codes: string[] /* of a language, for browsers */ }
+export interface ItemPage extends Item { description: string[]; note: string; sources: Source[]; studies: { title: string; url: string }[]; date: string /* of the last change, '' when unknown */; codes: string[] /* of a language, for browsers */ }
 export interface Tour { id: string; name: string; intro: string; cover: string; steps: { title: string; text: string; show: string[]; at: [lat: number, lng: number]; zoom: number }[] }
 export interface OwnAd { id: string; title: string; text: string; button: string; image: string; link: string; categories: string[]; from: string; until: string }
 export interface Page { title: string; description: string; sections: { heading: string; text: string }[] }

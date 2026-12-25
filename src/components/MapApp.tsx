@@ -28,8 +28,8 @@ const toPicks = (ids: string[]) => ids.map((id, slot) => ({ id, slot }))
 const union = (list: Bounds[]): Bounds => list.reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])])
 
 /** The map with everything on it. What is shown and where is in the address: /?show=bangla,arabic&zoom=4&at=23.7,90.4 */
-export default function MapApp({ site, home, items, categories, ads, tours, embed }: {
-  site: { name: string; start: string[]; max: number }; home: string; items: Item[]; categories: Category[]; ads: OwnAd[]; tours: Tour[]; embed?: boolean
+export default function MapApp({ site, home, items, categories, ads, tours, embed, intro }: {
+  site: { name: string; title: string; start: string[]; max: number }; home: string; items: Item[]; categories: Category[]; ads: OwnAd[]; tours: Tour[]; embed?: boolean; intro?: React.ReactNode // in the menu
 }) {
   const { t, lang } = useI18n()
   const [picks, setPicks] = useState<Pick[]>([])
@@ -190,15 +190,16 @@ export default function MapApp({ site, home, items, categories, ads, tours, embe
           <ul className="card flex flex-wrap gap-x-4 gap-y-1 px-3 py-2">
             {shown.map(s => <li key={s.item.id} className="flex items-center gap-2"><span className="h-3 w-3 shrink-0 rounded-full" style={{ background: s.color }} />{s.item.name}</li>)}
           </ul>
-          <a href={`${asset(home)}?show=${picks.map(p => p.id).join(',')}`} target="_blank" rel="noopener" className="card pointer-events-auto ms-auto flex items-center gap-2 px-3 py-1.5 font-bold hover:bg-soft"><img src={asset('/logo.svg')} alt="" width="26" height="26" />{t('share.openMap', { site: site.name })}</a>
+          <a href={`${asset(home)}?show=${picks.map(p => p.id).join(',')}`} target="_blank" rel="noopener" className="card pointer-events-auto ms-auto flex items-center gap-2 px-3 py-1.5 font-bold hover:bg-soft"><img src={asset('/logo.svg')} alt={t('nav.logo', { site: site.name })} width="26" height="26" />{t('share.openMap', { site: site.name })}</a>
         </div>
       ) : <>
+      <h1 className="sr-only">{site.name}: {site.title}</h1>
       <div className="pointer-events-none absolute inset-x-0 top-0 z-20 p-3 ps-[max(0.75rem,env(safe-area-inset-left))] pt-[calc(0.75rem+env(safe-area-inset-top))]">
         <Picker items={items} categories={categories} shown={shown.map(s => ({ id: s.item.id, color: s.color }))} onToggle={id => { setHere(null); setTour(null); toggle(id) }}
           menu={<>
-            <SiteMenu siteName={site.name} home={home} />
-            <span className="hidden items-center gap-2 pe-2 md:flex"><img src={asset('/logo.svg')} alt="" width="34" height="34" /><h1 className="text-xl font-bold">{site.name}</h1></span>
-            <img src={asset('/logo.svg')} alt={site.name} width="32" height="32" className="md:hidden" />
+            <SiteMenu siteName={site.name} home={home}>{intro}</SiteMenu>
+            <span className="hidden items-center gap-2 pe-2 md:flex"><img src={asset('/logo.svg')} alt={t('nav.logo', { site: site.name })} width="34" height="34" /><strong className="font-head text-xl">{site.name}</strong></span>
+            <img src={asset('/logo.svg')} alt={t('nav.logo', { site: site.name })} width="32" height="32" className="md:hidden" />
           </>} />
       </div>
 

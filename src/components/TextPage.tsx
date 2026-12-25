@@ -16,7 +16,7 @@ export default function TextPage({ lang, children }: { lang: string; children: R
       <header className="sticky top-0 z-20 border-b border-line bg-page pt-[env(safe-area-inset-top)]">
         <div className="mx-auto flex h-15 max-w-5xl items-center gap-2 px-3">
           <SiteMenu siteName={site.name} home={homeOf(lang)} />
-          <MapLink home={homeOf(lang)} className="flex items-center gap-2 font-head text-xl font-bold"><img src={asset('/logo.svg')} alt="" width="34" height="34" />{site.name}</MapLink>
+          <MapLink home={homeOf(lang)} className="flex items-center gap-2 font-head text-xl font-bold"><img src={asset('/logo.svg')} alt={t('nav.logo', { site: site.name })} width="34" height="34" />{site.name}</MapLink>
           <MapLink home={homeOf(lang)} className="ms-auto rounded-lg bg-fill px-4 py-2 font-bold text-white hover:opacity-90 max-lg:hidden">{t('nav.map')}</MapLink>
         </div>
       </header>

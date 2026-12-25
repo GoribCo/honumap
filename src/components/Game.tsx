@@ -87,7 +87,7 @@ export default function Game({ items, categories, siteName, url }: { items: Brow
     return (
       <div className="rounded-xl border border-line p-5">
         <p className="flex items-center gap-4">
-          <img src={asset('/logo.svg')} alt="" width="72" height="72" />
+          <img src={asset('/logo.svg')} alt={t('nav.logo', { site: siteName })} width="72" height="72" />
           <span><strong className="block font-head text-3xl">{t('game.score', { n: number(right), all: number(ROUNDS) })}</strong>{t(right === ROUNDS ? 'game.all' : right >= 3 ? 'game.good' : 'game.poor')}</span>
         </p>
         <p className="mt-3 flex gap-1.5" aria-hidden>{r.map((x, i) => <span key={i} className={`flex h-8 w-8 items-center justify-center rounded-md text-white ${x ? 'bg-fill' : 'bg-bad'}`}><Icon name={x ? 'check' : 'close'} size={16} /></span>)}</p>
